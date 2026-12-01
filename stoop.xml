@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Mon, 30 Nov 2026 11:40:19 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 02:11:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -20,19 +20,6 @@ genre2: VINTAGE
 period: 1950s
 country: France]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/202609281.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Unformed Meaning : 6 by Akari Uragami]]></title>
-            <link>https://stoop.jp/collection/76354</link>
-            <guid>https://stoop.jp/collection/76354</guid>
-            <pubDate>Wed, 04 Nov 2026 23:58:48 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR
-artists: Akari Uragami
-focus_on: Unformed Meaning
-genre2: CONTEMPORARY
-period: Contemporary
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-212.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Kono Coffee Table by Lella and Massimo Vignelli for Casigliani in Marble , Copper and Glass]]></title>
@@ -82,19 +69,6 @@ genre2: MID-CENTURY MODERN, VINTAGE
 period: 1960s
 country: France]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/139.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The eye : 2 by Akari Uragami]]></title>
-            <link>https://stoop.jp/collection/76364</link>
-            <guid>https://stoop.jp/collection/76364</guid>
-            <pubDate>Wed, 04 Nov 2026 23:52:50 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR, OBJECT
-artists: Akari Uragami
-focus_on: Unformed Meaning
-genre2: CONTEMPORARY
-period: Contemporary
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-222114.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[ABCD F260 Sofa by Pierre Paulin for Artifort in Fabric]]></title>
@@ -922,19 +896,6 @@ country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/j6-2.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Unformed Meaning : 3 by Akari Uragami]]></title>
-            <link>https://stoop.jp/collection/79595</link>
-            <guid>https://stoop.jp/collection/79595</guid>
-            <pubDate>Wed, 30 Sep 2026 23:07:44 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR
-artists: Akari Uragami
-focus_on: Unformed Meaning
-genre2: CONTEMPORARY
-period: Contemporary
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/50-uragami.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Dr. Sonderbar Chair by Philippe Starck for XO in Steel]]></title>
             <link>https://stoop.jp/collection/76414</link>
             <guid>https://stoop.jp/collection/76414</guid>
@@ -1070,19 +1031,6 @@ country: Italy, Netherlands]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/mod.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Better Days by Akari Uragami]]></title>
-            <link>https://stoop.jp/collection/79634</link>
-            <guid>https://stoop.jp/collection/79634</guid>
-            <pubDate>Wed, 30 Sep 2026 20:52:54 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR, OBJECT
-artists: Akari Uragami
-focus_on: Unformed Meaning
-genre2: CONTEMPORARY
-period: Contemporary
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/ura-ob-8.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[LTE3 Alzabile Floor Lamp by Ignazio Gardella for Azucena in Marble , Brass and Metal]]></title>
             <link>https://stoop.jp/collection/76421</link>
             <guid>https://stoop.jp/collection/76421</guid>
@@ -1093,19 +1041,6 @@ genre2: Italian Modern Design, MID-CENTURY MODERN, VINTAGE
 period: 1950s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-222-22.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Local Ritual : 7 by Akari Uragami]]></title>
-            <link>https://stoop.jp/collection/79652</link>
-            <guid>https://stoop.jp/collection/79652</guid>
-            <pubDate>Wed, 30 Sep 2026 20:48:25 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR, OBJECT
-artists: Akari Uragami
-focus_on: Unformed Meaning
-genre2: CONTEMPORARY
-period: Contemporary
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/ura-ob30.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[CU01 Cabinet By Cees Braakman for Pastoe in Teak and Steel]]></title>
@@ -1192,19 +1127,6 @@ country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/007.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[A Way of Communication : 18 by Akari Uragami]]></title>
-            <link>https://stoop.jp/collection/79558</link>
-            <guid>https://stoop.jp/collection/79558</guid>
-            <pubDate>Wed, 30 Sep 2026 18:19:07 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR
-artists: Akari Uragami
-focus_on: Unformed Meaning
-genre2: CONTEMPORARY
-period: Contemporary
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/005.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Console Table in Glass and Travertine]]></title>
             <link>https://stoop.jp/collection/70553</link>
             <guid>https://stoop.jp/collection/70553</guid>
@@ -1214,6 +1136,80 @@ genre2: VINTAGE
 period: 1970s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-7222.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[DCW Chair by Charles & Ray Eames for Evans Products in Plywood]]></title>
+            <link>https://stoop.jp/collection/79299</link>
+            <guid>https://stoop.jp/collection/79299</guid>
+            <pubDate>Wed, 30 Sep 2026 17:54:30 GMT</pubDate>
+            <description><![CDATA[genre: CHAIR, SEATING
+creator: Charles & Ray Eames
+focus_on: ELEMENTS OF BLACK, Permanent Exhibition "Chair"
+genre2: MID-CENTURY MODERN, VINTAGE
+period: 1940s
+country: America]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/m2-2.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Liberation : 16 by Akari Uragami]]></title>
+            <link>https://stoop.jp/collection/79589</link>
+            <guid>https://stoop.jp/collection/79589</guid>
+            <pubDate>Wed, 30 Sep 2026 17:52:28 GMT</pubDate>
+            <description><![CDATA[genre: ART, DECOR
+artists: Akari Uragami
+focus_on: Unformed Meaning
+genre2: CONTEMPORARY
+period: Contemporary
+country: Japan]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/uragami301.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Heart : 3 by Akari Uragami]]></title>
+            <link>https://stoop.jp/collection/79646</link>
+            <guid>https://stoop.jp/collection/79646</guid>
+            <pubDate>Wed, 30 Sep 2026 17:29:44 GMT</pubDate>
+            <description><![CDATA[genre: ART, DECOR, OBJECT
+artists: Akari Uragami
+focus_on: Unformed Meaning
+genre2: CONTEMPORARY
+period: Contemporary
+country: Japan]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/ura-ob-19.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Dining Chair in Rattan and Bamboo]]></title>
+            <link>https://stoop.jp/collection/70514</link>
+            <guid>https://stoop.jp/collection/70514</guid>
+            <pubDate>Wed, 30 Sep 2026 17:26:46 GMT</pubDate>
+            <description><![CDATA[genre: CHAIR, SEATING
+genre2: MID-CENTURY MODERN, VINTAGE
+period: 1950s
+country: France]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/202609289.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Greene Street Armchair by Gaetano Pesce for Vitra in Resin, Steel and Rubber]]></title>
+            <link>https://stoop.jp/collection/76401</link>
+            <guid>https://stoop.jp/collection/76401</guid>
+            <pubDate>Wed, 30 Sep 2026 17:19:19 GMT</pubDate>
+            <description><![CDATA[genre: CHAIR, SEATING
+creator: Gaetano Pesce
+focus_on: ELEMENTS OF BLACK, Permanent Exhibition "Chair"
+genre2: VINTAGE
+period: 1980s
+country: Switzerland]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/202609282.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Coffee Table by Pucci de Rossi in Steel and Glass]]></title>
+            <link>https://stoop.jp/collection/80315</link>
+            <guid>https://stoop.jp/collection/80315</guid>
+            <pubDate>Wed, 30 Sep 2026 16:59:23 GMT</pubDate>
+            <description><![CDATA[genre: COFFEE TABLE
+genre2: VINTAGE
+period: 1980s
+country: Italy]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/ame3.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
