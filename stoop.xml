@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Sun, 06 Dec 2026 01:42:47 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 10:26:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -33,6 +33,94 @@ genre2: MID-CENTURY MODERN, VINTAGE
 period: 1940s
 country: America]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/m2-2.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tapestry in Wool and Acrylic]]></title>
+            <link>https://stoop.jp/collection/82131</link>
+            <guid>https://stoop.jp/collection/82131</guid>
+            <pubDate>Mon, 30 Nov 2026 19:05:05 GMT</pubDate>
+            <description><![CDATA[genre2: VINTAGE
+period: 1970s
+country: America]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/12/3.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tria114 Wall Shelf by JM Massana & JM Tremoleda for Mobles 114 in Steel]]></title>
+            <link>https://stoop.jp/collection/81937</link>
+            <guid>https://stoop.jp/collection/81937</guid>
+            <pubDate>Mon, 30 Nov 2026 16:17:23 GMT</pubDate>
+            <description><![CDATA[maker: Mobles 114
+creator: JM Massana & JM Tremoleda
+genre2: NEW EDITION
+period: 1970s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-31.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Sculpture in Wood]]></title>
+            <link>https://stoop.jp/collection/81650</link>
+            <guid>https://stoop.jp/collection/81650</guid>
+            <pubDate>Mon, 30 Nov 2026 01:30:34 GMT</pubDate>
+            <description><![CDATA[genre2: VINTAGE
+period: 1970s
+country: America]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-101.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Table Lamp in Fabric and Ceramic]]></title>
+            <link>https://stoop.jp/collection/82860</link>
+            <guid>https://stoop.jp/collection/82860</guid>
+            <pubDate>Mon, 30 Nov 2026 00:56:54 GMT</pubDate>
+            <description><![CDATA[genre2: VINTAGE
+period: 1970s
+country: America]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/11-2.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tong 1964 by André Ricard for Mobles 114 in Prastic]]></title>
+            <link>https://stoop.jp/collection/81947</link>
+            <guid>https://stoop.jp/collection/81947</guid>
+            <pubDate>Mon, 30 Nov 2026 00:46:52 GMT</pubDate>
+            <description><![CDATA[maker: Mobles 114
+creator: André Ricard
+genre2: NEW EDITION
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-04574.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Copenhaguen 1966 Ashtray by André Ricard for Mobles 114 in Melamine]]></title>
+            <link>https://stoop.jp/collection/81946</link>
+            <guid>https://stoop.jp/collection/81946</guid>
+            <pubDate>Mon, 30 Nov 2026 00:38:45 GMT</pubDate>
+            <description><![CDATA[maker: Mobles 114
+creator: André Ricard
+genre2: NEW EDITION
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-0457333.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ona Coat Hook by Montse Padrós & Carles Riart for Mobles 114 in Plywood]]></title>
+            <link>https://stoop.jp/collection/81944</link>
+            <guid>https://stoop.jp/collection/81944</guid>
+            <pubDate>Mon, 30 Nov 2026 00:37:34 GMT</pubDate>
+            <description><![CDATA[maker: Mobles 114
+creator: Carles Riart
+genre2: NEW EDITION
+period: 1990s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/2.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Sculpture in Wood]]></title>
+            <link>https://stoop.jp/collection/81656</link>
+            <guid>https://stoop.jp/collection/81656</guid>
+            <pubDate>Mon, 30 Nov 2026 00:37:23 GMT</pubDate>
+            <description><![CDATA[genre2: VINTAGE
+period: 1970s
+country: America]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-922.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Kono Coffee Table by Lella and Massimo Vignelli for Casigliani in Marble , Copper and Glass]]></title>
@@ -1114,105 +1202,6 @@ genre2: VINTAGE
 period: 1970s
 country: Brazil]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/132.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[In Flux : 2 by Akari Uragami]]></title>
-            <link>https://stoop.jp/collection/79553</link>
-            <guid>https://stoop.jp/collection/79553</guid>
-            <pubDate>Wed, 30 Sep 2026 19:00:11 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR
-artists: Akari Uragami
-focus_on: Unformed Meaning
-genre2: CONTEMPORARY
-period: Contemporary
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/007.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Console Table in Glass and Travertine]]></title>
-            <link>https://stoop.jp/collection/70553</link>
-            <guid>https://stoop.jp/collection/70553</guid>
-            <pubDate>Wed, 30 Sep 2026 18:15:36 GMT</pubDate>
-            <description><![CDATA[genre: CONSOLE TABLE, TABLE
-genre2: VINTAGE
-period: 1970s
-country: Italy]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-7222.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Liberation : 16 by Akari Uragami]]></title>
-            <link>https://stoop.jp/collection/79589</link>
-            <guid>https://stoop.jp/collection/79589</guid>
-            <pubDate>Wed, 30 Sep 2026 17:52:28 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR
-artists: Akari Uragami
-focus_on: Unformed Meaning
-genre2: CONTEMPORARY
-period: Contemporary
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/uragami301.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Heart : 3 by Akari Uragami]]></title>
-            <link>https://stoop.jp/collection/79646</link>
-            <guid>https://stoop.jp/collection/79646</guid>
-            <pubDate>Wed, 30 Sep 2026 17:29:44 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR, OBJECT
-artists: Akari Uragami
-focus_on: Unformed Meaning
-genre2: CONTEMPORARY
-period: Contemporary
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/ura-ob-19.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Dining Chair in Rattan and Bamboo]]></title>
-            <link>https://stoop.jp/collection/70514</link>
-            <guid>https://stoop.jp/collection/70514</guid>
-            <pubDate>Wed, 30 Sep 2026 17:26:46 GMT</pubDate>
-            <description><![CDATA[genre: CHAIR, SEATING
-genre2: MID-CENTURY MODERN, VINTAGE
-period: 1950s
-country: France]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/202609289.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Greene Street Armchair by Gaetano Pesce for Vitra in Resin, Steel and Rubber]]></title>
-            <link>https://stoop.jp/collection/76401</link>
-            <guid>https://stoop.jp/collection/76401</guid>
-            <pubDate>Wed, 30 Sep 2026 17:19:19 GMT</pubDate>
-            <description><![CDATA[genre: CHAIR, SEATING
-creator: Gaetano Pesce
-focus_on: ELEMENTS OF BLACK, Permanent Exhibition "Chair"
-genre2: VINTAGE
-period: 1980s
-country: Switzerland]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/202609282.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Desire for the Unknown : 7 by Akari Uragami]]></title>
-            <link>https://stoop.jp/collection/79583</link>
-            <guid>https://stoop.jp/collection/79583</guid>
-            <pubDate>Wed, 30 Sep 2026 16:05:04 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR
-artists: Akari Uragami
-focus_on: Unformed Meaning
-genre2: CONTEMPORARY
-period: Contemporary
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/uragami302.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ball Bubble Pendant Lamp by George Nelson for Herman Miller in Plastic Polymer and Steel]]></title>
-            <link>https://stoop.jp/collection/80333</link>
-            <guid>https://stoop.jp/collection/80333</guid>
-            <pubDate>Wed, 30 Sep 2026 16:04:52 GMT</pubDate>
-            <description><![CDATA[genre: CEILING LAMP, LIGHTING
-creator: George Nelson
-genre2: MID-CENTURY MODERN, VINTAGE
-period: 1950s
-country: America]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/ame-9.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
