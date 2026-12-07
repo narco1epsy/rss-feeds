@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Mon, 07 Dec 2026 01:53:30 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 11:37:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -15,7 +15,7 @@
             <pubDate>Mon, 30 Nov 2026 23:59:29 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
 creator: Paul McCobb
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0034_20261201-NEW-main-0277.jpg" length="0" type="image/jpg"/>
@@ -27,7 +27,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 23:55:11 GMT</pubDate>
             <description><![CDATA[genre: BED, SEATING, SOFA
 creator: Charlotte Perriand, Jean Prouvé
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1950s
 country: France]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/19.jpg" length="0" type="image/jpg"/>
@@ -38,7 +38,7 @@ country: France]]></description>
             <guid>https://stoop.jp/collection/81752</guid>
             <pubDate>Mon, 30 Nov 2026 23:45:56 GMT</pubDate>
             <description><![CDATA[genre: DINING TABLE, TABLE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-14-1.jpg" length="0" type="image/jpg"/>
@@ -50,7 +50,7 @@ country: Italy]]></description>
             <pubDate>Mon, 30 Nov 2026 23:22:12 GMT</pubDate>
             <description><![CDATA[genre: STORAGE
 creator: Charlotte Perriand
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1950s
 country: France]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0003_20261201-NEW-main-0966.jpg" length="0" type="image/jpg"/>
@@ -61,7 +61,7 @@ country: France]]></description>
             <guid>https://stoop.jp/collection/82076</guid>
             <pubDate>Mon, 30 Nov 2026 23:21:10 GMT</pubDate>
             <description><![CDATA[genre: ART, DECOR, OBJECT
-genre2: VINTAGE
+genre2: American Modern Design, Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-7.jpg" length="0" type="image/jpg"/>
@@ -74,7 +74,7 @@ country: United States]]></description>
             <description><![CDATA[genre: CHAIR, SEATING
 creator: Jean Prouvé
 focus_on: ELEMENTS OF BLACK, Permanent Exhibition "Chair"
-genre2: VINTAGE
+genre2: Vintage
 period: 1950s
 country: France]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/202609281.jpg" length="0" type="image/jpg"/>
@@ -85,7 +85,7 @@ country: France]]></description>
             <guid>https://stoop.jp/collection/81719</guid>
             <pubDate>Mon, 30 Nov 2026 23:05:16 GMT</pubDate>
             <description><![CDATA[genre: BENCH, SEATING
-genre2: VINTAGE
+genre2: Vintage
 period: 1980s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/15.jpg" length="0" type="image/jpg"/>
@@ -96,7 +96,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81704</guid>
             <pubDate>Mon, 30 Nov 2026 22:59:39 GMT</pubDate>
             <description><![CDATA[genre: STORAGE
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0004_20261201-NEW-main-0920.jpg" length="0" type="image/jpg"/>
@@ -108,7 +108,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 22:57:08 GMT</pubDate>
             <description><![CDATA[genre: LIGHTING, TABLE LAMP
 creator: George Nelson
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-622.jpg" length="0" type="image/jpg"/>
@@ -120,7 +120,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 22:53:56 GMT</pubDate>
             <description><![CDATA[genre: COFFEE TABLE, TABLE
 creator: Paul McCobb
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0029_20261201-NEW-main-0345.jpg" length="0" type="image/jpg"/>
@@ -131,7 +131,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82098</guid>
             <pubDate>Mon, 30 Nov 2026 22:52:54 GMT</pubDate>
             <description><![CDATA[genre: DECOR, OBJECT, TABLEWARE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-15.jpg" length="0" type="image/jpg"/>
@@ -143,7 +143,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 22:50:30 GMT</pubDate>
             <description><![CDATA[genre: CEILING LAMP, LIGHTING
 creator: George Nelson
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-3.jpg" length="0" type="image/jpg"/>
@@ -154,7 +154,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82199</guid>
             <pubDate>Mon, 30 Nov 2026 22:24:36 GMT</pubDate>
             <description><![CDATA[genre: DINING TABLE, TABLE
-genre2: VINTAGE
+genre2: Vintage
 period: 1980s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-045711.jpg" length="0" type="image/jpg"/>
@@ -165,7 +165,7 @@ country: Italy]]></description>
             <guid>https://stoop.jp/collection/81641</guid>
             <pubDate>Mon, 30 Nov 2026 22:16:48 GMT</pubDate>
             <description><![CDATA[genre: DECOR, MIRROR
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/5.jpg" length="0" type="image/jpg"/>
@@ -177,7 +177,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 22:15:54 GMT</pubDate>
             <description><![CDATA[genre: BED, BENCH, SEATING, SOFA
 creator: Charlotte Perriand
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1950s
 country: France]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/18.jpg" length="0" type="image/jpg"/>
@@ -188,7 +188,7 @@ country: France]]></description>
             <guid>https://stoop.jp/collection/81620</guid>
             <pubDate>Mon, 30 Nov 2026 22:13:15 GMT</pubDate>
             <description><![CDATA[genre: TABLEWARE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-11.jpg" length="0" type="image/jpg"/>
@@ -199,7 +199,7 @@ country: Italy]]></description>
             <guid>https://stoop.jp/collection/81659</guid>
             <pubDate>Mon, 30 Nov 2026 22:10:14 GMT</pubDate>
             <description><![CDATA[genre: COFFEE TABLE, TABLE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/13.jpg" length="0" type="image/jpg"/>
@@ -211,7 +211,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 21:59:30 GMT</pubDate>
             <description><![CDATA[genre: DECOR, OBJECT
 maker: IKEA
-genre2: VINTAGE
+genre2: Vintage
 period: 1990s
 country: Sweden]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-17.jpg" length="0" type="image/jpg"/>
@@ -222,7 +222,7 @@ country: Sweden]]></description>
             <guid>https://stoop.jp/collection/81701</guid>
             <pubDate>Mon, 30 Nov 2026 21:58:20 GMT</pubDate>
             <description><![CDATA[genre: DINING TABLE, TABLE
-genre2: VINTAGE
+genre2: American Modern Design, Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0015_20261201-NEW-main-0582.jpg" length="0" type="image/jpg"/>
@@ -235,7 +235,7 @@ country: United States]]></description>
             <description><![CDATA[genre: CHAIR, SEATING
 creator: Charles & Ray Eames
 focus_on: ELEMENTS OF BLACK, Permanent Exhibition "Chair"
-genre2: American Modern Design, MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1940s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/m2-2.jpg" length="0" type="image/jpg"/>
@@ -248,7 +248,7 @@ country: United States]]></description>
             <description><![CDATA[genre: ART, DECOR
 artists: Akari Uragami
 focus_on: Unformed Meaning
-genre2: CONTEMPORARY
+genre2: Contemporary
 period: Contemporary
 country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/uragami301.jpg" length="0" type="image/jpg"/>
@@ -259,7 +259,7 @@ country: Japan]]></description>
             <guid>https://stoop.jp/collection/82082</guid>
             <pubDate>Mon, 30 Nov 2026 21:52:59 GMT</pubDate>
             <description><![CDATA[genre: DECOR, OBJECT, TABLEWARE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-12.jpg" length="0" type="image/jpg"/>
@@ -270,7 +270,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81683</guid>
             <pubDate>Mon, 30 Nov 2026 21:52:05 GMT</pubDate>
             <description><![CDATA[genre: FLOOR LAMP, LIGHTING
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/14.jpg" length="0" type="image/jpg"/>
@@ -281,7 +281,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81737</guid>
             <pubDate>Mon, 30 Nov 2026 21:11:51 GMT</pubDate>
             <description><![CDATA[genre: SIDE TABLE, TABLE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-0457103.jpg" length="0" type="image/jpg"/>
@@ -292,7 +292,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81617</guid>
             <pubDate>Mon, 30 Nov 2026 20:57:37 GMT</pubDate>
             <description><![CDATA[genre: STORAGE
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0008_20261201-NEW-main-0789.jpg" length="0" type="image/jpg"/>
@@ -303,7 +303,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82107</guid>
             <pubDate>Mon, 30 Nov 2026 20:48:15 GMT</pubDate>
             <description><![CDATA[genre: DECOR, OBJECT, TABLEWARE
-genre2: VINTAGE
+genre2: Vintage
 period: 1980s
 country: Sweden]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-18.jpg" length="0" type="image/jpg"/>
@@ -314,7 +314,7 @@ country: Sweden]]></description>
             <guid>https://stoop.jp/collection/81668</guid>
             <pubDate>Mon, 30 Nov 2026 20:45:24 GMT</pubDate>
             <description><![CDATA[genre: FLOOR LAMP, LIGHTING
-genre2: VINTAGE
+genre2: Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0014_20261201-NEW-main-0599.jpg" length="0" type="image/jpg"/>
@@ -325,7 +325,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81756</guid>
             <pubDate>Mon, 30 Nov 2026 20:20:38 GMT</pubDate>
             <description><![CDATA[genre: STORAGE
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0020_20261201-NEW-main-05143.jpg" length="0" type="image/jpg"/>
@@ -336,7 +336,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81722</guid>
             <pubDate>Mon, 30 Nov 2026 20:06:26 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
-genre2: MINIMAL & POSTMODERN, VINTAGE
+genre2: Minimal & Postmodern, Vintage
 period: 1980s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0035_20261201-NEW-main-0249.jpg" length="0" type="image/jpg"/>
@@ -347,7 +347,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81710</guid>
             <pubDate>Mon, 30 Nov 2026 20:02:28 GMT</pubDate>
             <description><![CDATA[genre: COFFEE TABLE, TABLE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0019_20261201-NEW-main-0532.jpg" length="0" type="image/jpg"/>
@@ -358,7 +358,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82096</guid>
             <pubDate>Mon, 30 Nov 2026 19:57:03 GMT</pubDate>
             <description><![CDATA[genre: TABLEWARE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-14.jpg" length="0" type="image/jpg"/>
@@ -369,7 +369,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81695</guid>
             <pubDate>Mon, 30 Nov 2026 19:56:12 GMT</pubDate>
             <description><![CDATA[genre: COFFEE TABLE, TABLE
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0024_20261201-NEW-main-0444.jpg" length="0" type="image/jpg"/>
@@ -381,7 +381,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 19:56:00 GMT</pubDate>
             <description><![CDATA[genre: STORAGE
 creator: Paul McCobb
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1206f2.jpg" length="0" type="image/jpg"/>
@@ -392,7 +392,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81692</guid>
             <pubDate>Mon, 30 Nov 2026 19:55:18 GMT</pubDate>
             <description><![CDATA[genre: STORAGE
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0016_20261201-NEW-main-0572.jpg" length="0" type="image/jpg"/>
@@ -403,18 +403,18 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81674</guid>
             <pubDate>Mon, 30 Nov 2026 19:48:18 GMT</pubDate>
             <description><![CDATA[genre: LIGHTING, TABLE LAMP
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-4.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Coffee Table in Tile and Steel]]></title>
+            <title><![CDATA[Coffee Table in Resin and Steel]]></title>
             <link>https://stoop.jp/collection/81671</link>
             <guid>https://stoop.jp/collection/81671</guid>
             <pubDate>Mon, 30 Nov 2026 19:46:34 GMT</pubDate>
             <description><![CDATA[genre: COFFEE TABLE, TABLE
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0000_20261201-NEW-main-106911.jpg" length="0" type="image/jpg"/>
@@ -425,7 +425,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81662</guid>
             <pubDate>Mon, 30 Nov 2026 19:43:22 GMT</pubDate>
             <description><![CDATA[genre: DECOR, MIRROR
-genre2: VINTAGE
+genre2: Vintage
 period: 1980s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/6.jpg" length="0" type="image/jpg"/>
@@ -436,7 +436,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82074</guid>
             <pubDate>Mon, 30 Nov 2026 19:31:15 GMT</pubDate>
             <description><![CDATA[genre: DECOR, TABLEWARE
-genre2: VINTAGE
+genre2: Vintage
 period: 1980s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-13.jpg" length="0" type="image/jpg"/>
@@ -448,7 +448,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 19:29:13 GMT</pubDate>
             <description><![CDATA[genre: DINING TABLE, TABLE
 creator: Poul Cadovius
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: Denmark]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0036_20261201-NEW-main-0241.jpg" length="0" type="image/jpg"/>
@@ -459,7 +459,7 @@ country: Denmark]]></description>
             <guid>https://stoop.jp/collection/82070</guid>
             <pubDate>Mon, 30 Nov 2026 19:26:18 GMT</pubDate>
             <description><![CDATA[genre: ART, DECOR, OBJECT
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-21.jpg" length="0" type="image/jpg"/>
@@ -471,7 +471,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 19:23:06 GMT</pubDate>
             <description><![CDATA[genre: BED, BENCH, SEATING, SOFA
 creator: Charlotte Perriand
-genre2: VINTAGE
+genre2: Vintage
 period: 1950s
 country: France]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/17.jpg" length="0" type="image/jpg"/>
@@ -492,7 +492,7 @@ country: Italy]]></description>
             <guid>https://stoop.jp/collection/82155</guid>
             <pubDate>Mon, 30 Nov 2026 19:22:20 GMT</pubDate>
             <description><![CDATA[genre: ART, DECOR, OBJECT
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/111111.jpg" length="0" type="image/jpg"/>
@@ -504,7 +504,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 19:22:06 GMT</pubDate>
             <description><![CDATA[genre: STORAGE
 maker: Knoll
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0009_20261201-NEW-main-0751-1222.jpg" length="0" type="image/jpg"/>
@@ -515,7 +515,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81606</guid>
             <pubDate>Mon, 30 Nov 2026 19:15:18 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0030_20261201-NEW-main-0334.jpg" length="0" type="image/jpg"/>
@@ -526,7 +526,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81602</guid>
             <pubDate>Mon, 30 Nov 2026 19:09:33 GMT</pubDate>
             <description><![CDATA[genre: SIDE TABLE, TABLE
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0022_20261201-NEW-main-0480.jpg" length="0" type="image/jpg"/>
@@ -537,7 +537,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82131</guid>
             <pubDate>Mon, 30 Nov 2026 19:05:05 GMT</pubDate>
             <description><![CDATA[genre: Secondhand
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/12/3.jpg" length="0" type="image/jpg"/>
@@ -549,7 +549,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 18:51:39 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
 creator: Charles & Ray Eames
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1940s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0032_20261201-NEW-main-02971.jpg" length="0" type="image/jpg"/>
@@ -560,7 +560,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81707</guid>
             <pubDate>Mon, 30 Nov 2026 18:42:21 GMT</pubDate>
             <description><![CDATA[genre: COFFEE TABLE, TABLE
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: Denmark]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/113.jpg" length="0" type="image/jpg"/>
@@ -571,7 +571,7 @@ country: Denmark]]></description>
             <guid>https://stoop.jp/collection/81633</guid>
             <pubDate>Mon, 30 Nov 2026 18:41:40 GMT</pubDate>
             <description><![CDATA[genre: CEILING LAMP, LIGHTING
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-3032.jpg" length="0" type="image/jpg"/>
@@ -581,7 +581,7 @@ country: Italy]]></description>
             <link>https://stoop.jp/collection/81630</link>
             <guid>https://stoop.jp/collection/81630</guid>
             <pubDate>Mon, 30 Nov 2026 18:39:07 GMT</pubDate>
-            <description><![CDATA[genre2: VINTAGE
+            <description><![CDATA[genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/10.jpg" length="0" type="image/jpg"/>
@@ -592,7 +592,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81625</guid>
             <pubDate>Mon, 30 Nov 2026 18:30:54 GMT</pubDate>
             <description><![CDATA[genre: FLOOR LAMP, LIGHTING
-genre2: MINIMAL & POSTMODERN, VINTAGE
+genre2: American Modern Design, Minimal & Postmodern, Vintage
 period: 1990s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0011_20261201-NEW-main-06901.jpg" length="0" type="image/jpg"/>
@@ -604,7 +604,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 18:01:49 GMT</pubDate>
             <description><![CDATA[genre: ART, DECOR
 artists: MAKINO URUSHI DESIGN
-genre2: CONTEMPORARY
+genre2: Contemporary
 period: Contemporary
 country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/12/1211.jpg" length="0" type="image/jpg"/>
@@ -615,7 +615,7 @@ country: Japan]]></description>
             <guid>https://stoop.jp/collection/81686</guid>
             <pubDate>Mon, 30 Nov 2026 16:53:00 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
-genre2: VINTAGE
+genre2: Vintage
 period: 2000s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0028_20261201-NEW-main-0380.jpg" length="0" type="image/jpg"/>
@@ -627,7 +627,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 16:50:25 GMT</pubDate>
             <description><![CDATA[genre: DINING TABLE, TABLE
 creator: George Nelson
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0005_20261201-NEW-main-08903432.jpg" length="0" type="image/jpg"/>
@@ -638,7 +638,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82105</guid>
             <pubDate>Mon, 30 Nov 2026 16:45:50 GMT</pubDate>
             <description><![CDATA[genre: TABLEWARE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-28.jpg" length="0" type="image/jpg"/>
@@ -650,7 +650,7 @@ country: Spain]]></description>
             <pubDate>Mon, 30 Nov 2026 16:44:25 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
 creator: Charles & Ray Eames
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1940s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0031_20261201-NEW-main-0316.jpg" length="0" type="image/jpg"/>
@@ -663,7 +663,7 @@ country: United States]]></description>
             <description><![CDATA[genre: STORAGE
 maker: Mobles 114
 creator: Miguel Milá
-genre2: NEW EDITION
+genre2: New Edition
 period: 1990s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/72.jpg" length="0" type="image/jpg"/>
@@ -674,7 +674,7 @@ country: Spain]]></description>
             <guid>https://stoop.jp/collection/81713</guid>
             <pubDate>Mon, 30 Nov 2026 16:37:36 GMT</pubDate>
             <description><![CDATA[genre: CONSOLE TABLE, TABLE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/112121.jpg" length="0" type="image/jpg"/>
@@ -685,7 +685,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81680</guid>
             <pubDate>Mon, 30 Nov 2026 16:32:55 GMT</pubDate>
             <description><![CDATA[genre: CEILING LAMP, LIGHTING
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-292.jpg" length="0" type="image/jpg"/>
@@ -696,7 +696,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82016</guid>
             <pubDate>Mon, 30 Nov 2026 16:32:21 GMT</pubDate>
             <description><![CDATA[genre: SIDE TABLE, TABLE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0021_20261201-NEW-main-0501.jpg" length="0" type="image/jpg"/>
@@ -707,7 +707,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82100</guid>
             <pubDate>Mon, 30 Nov 2026 16:31:49 GMT</pubDate>
             <description><![CDATA[genre: TABLEWARE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-27.jpg" length="0" type="image/jpg"/>
@@ -718,7 +718,7 @@ country: Italy]]></description>
             <guid>https://stoop.jp/collection/82072</guid>
             <pubDate>Mon, 30 Nov 2026 16:28:08 GMT</pubDate>
             <description><![CDATA[genre: DECOR, OBJECT
-genre2: VINTAGE
+genre2: American Modern Design, Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-20.jpg" length="0" type="image/jpg"/>
@@ -731,7 +731,7 @@ country: United States]]></description>
             <description><![CDATA[genre: LIGHTING, TABLE LAMP
 maker: Established & Sons
 creator: Carlo Nason
-genre2: NEW EDITION
+genre2: New Edition
 period: Contemporary
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-222.jpg" length="0" type="image/jpg"/>
@@ -743,7 +743,7 @@ country: Italy]]></description>
             <pubDate>Mon, 30 Nov 2026 16:17:26 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
 creator: Charles & Ray Eames
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1940s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0033_20261201-NEW-main-0283.jpg" length="0" type="image/jpg"/>
@@ -755,7 +755,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 16:17:23 GMT</pubDate>
             <description><![CDATA[maker: Mobles 114
 creator: JM Massana & JM Tremoleda
-genre2: NEW EDITION
+genre2: New Edition
 period: 1970s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-31.jpg" length="0" type="image/jpg"/>
@@ -766,7 +766,7 @@ country: Spain]]></description>
             <guid>https://stoop.jp/collection/81743</guid>
             <pubDate>Mon, 30 Nov 2026 16:14:48 GMT</pubDate>
             <description><![CDATA[genre: DINING TABLE, TABLE
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0012_20261201-NEW-main-06492.jpg" length="0" type="image/jpg"/>
@@ -777,7 +777,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81740</guid>
             <pubDate>Mon, 30 Nov 2026 16:13:48 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1930s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0027_20261201-NEW-main-0391.jpg" length="0" type="image/jpg"/>
@@ -788,7 +788,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82068</guid>
             <pubDate>Mon, 30 Nov 2026 16:10:52 GMT</pubDate>
             <description><![CDATA[genre: DECOR, OBJECT
-genre2: MINIMAL & POSTMODERN, VINTAGE
+genre2: American Modern Design, Minimal & Postmodern, Vintage
 period: 1980s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-16.jpg" length="0" type="image/jpg"/>
@@ -800,7 +800,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 16:09:42 GMT</pubDate>
             <description><![CDATA[genre: STORAGE
 creator: Paul McCobb
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0001_20261201-NEW-main-1029.jpg" length="0" type="image/jpg"/>
@@ -813,7 +813,7 @@ country: United States]]></description>
             <description><![CDATA[genre: SIDE TABLE, TABLE
 maker: Cassina
 creator: Gianfranco Frattini
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-0457.jpg" length="0" type="image/jpg"/>
@@ -827,7 +827,7 @@ country: Italy]]></description>
 maker: Knoll
 creator: Harry Bertoia
 focus_on: Permanent Exhibition "Chair"
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0026_20261201-NEW-main-0420.jpg" length="0" type="image/jpg"/>
@@ -838,7 +838,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81725</guid>
             <pubDate>Mon, 30 Nov 2026 16:07:30 GMT</pubDate>
             <description><![CDATA[genre: SEATING, STOOL
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0017_20261201-NEW-main-0560.jpg" length="0" type="image/jpg"/>
@@ -849,7 +849,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81746</guid>
             <pubDate>Mon, 30 Nov 2026 16:06:41 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0013_20261201-NEW-main-0619.jpg" length="0" type="image/jpg"/>
@@ -862,7 +862,7 @@ country: United States]]></description>
             <description><![CDATA[genre: LIGHTING, TABLE LAMP
 maker: Mobles 114
 creator: Álvaro Siza Vieira
-genre2: NEW EDITION
+genre2: New Edition
 period: 1990s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-045762.jpg" length="0" type="image/jpg"/>
@@ -875,7 +875,7 @@ country: Spain]]></description>
             <description><![CDATA[genre: SIDE TABLE, TABLE
 maker: Mobles 114
 creator: Miguel Milá
-genre2: NEW EDITION
+genre2: New Edition
 period: 1960s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/8.jpg" length="0" type="image/jpg"/>
@@ -888,7 +888,7 @@ country: Spain]]></description>
             <description><![CDATA[genre: LIGHTING, TABLE LAMP
 maker: Established & Sons
 creator: Carlo Nason
-genre2: NEW EDITION
+genre2: New Edition
 period: 1960s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-04575.jpg" length="0" type="image/jpg"/>
@@ -901,7 +901,7 @@ country: Italy]]></description>
             <description><![CDATA[genre: FLOOR LAMP, LIGHTING
 maker: pallucco
 creator: Sergio Calatroni
-genre2: NEW EDITION
+genre2: New Edition
 period: 1980s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/9.jpg" length="0" type="image/jpg"/>
@@ -911,7 +911,7 @@ country: Italy]]></description>
             <link>https://stoop.jp/collection/81650</link>
             <guid>https://stoop.jp/collection/81650</guid>
             <pubDate>Mon, 30 Nov 2026 01:30:34 GMT</pubDate>
-            <description><![CDATA[genre2: VINTAGE
+            <description><![CDATA[genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-101.jpg" length="0" type="image/jpg"/>
@@ -922,7 +922,7 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/81644</guid>
             <pubDate>Mon, 30 Nov 2026 01:26:56 GMT</pubDate>
             <description><![CDATA[genre: SIDE TABLE, TABLE
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0025_20261201-NEW-main-0437.jpg" length="0" type="image/jpg"/>
@@ -932,7 +932,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/82860</link>
             <guid>https://stoop.jp/collection/82860</guid>
             <pubDate>Mon, 30 Nov 2026 00:56:54 GMT</pubDate>
-            <description><![CDATA[genre2: VINTAGE
+            <description><![CDATA[genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/11-2.jpg" length="0" type="image/jpg"/>
@@ -942,7 +942,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/81677</link>
             <guid>https://stoop.jp/collection/81677</guid>
             <pubDate>Mon, 30 Nov 2026 00:49:25 GMT</pubDate>
-            <description><![CDATA[genre2: VINTAGE
+            <description><![CDATA[genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0010_20261201-NEW-main-0715.jpg" length="0" type="image/jpg"/>
@@ -954,7 +954,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 00:46:52 GMT</pubDate>
             <description><![CDATA[maker: Mobles 114
 creator: André Ricard
-genre2: NEW EDITION
+genre2: New Edition
 period: 1960s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-04574.jpg" length="0" type="image/jpg"/>
@@ -966,7 +966,7 @@ country: Spain]]></description>
             <pubDate>Mon, 30 Nov 2026 00:38:45 GMT</pubDate>
             <description><![CDATA[maker: Mobles 114
 creator: André Ricard
-genre2: NEW EDITION
+genre2: New Edition
 period: 1960s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-0457333.jpg" length="0" type="image/jpg"/>
@@ -978,7 +978,7 @@ country: Spain]]></description>
             <pubDate>Mon, 30 Nov 2026 00:37:34 GMT</pubDate>
             <description><![CDATA[maker: Mobles 114
 creator: Carles Riart
-genre2: NEW EDITION
+genre2: New Edition
 period: 1990s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/2.jpg" length="0" type="image/jpg"/>
@@ -988,7 +988,7 @@ country: Spain]]></description>
             <link>https://stoop.jp/collection/81656</link>
             <guid>https://stoop.jp/collection/81656</guid>
             <pubDate>Mon, 30 Nov 2026 00:37:23 GMT</pubDate>
-            <description><![CDATA[genre2: VINTAGE
+            <description><![CDATA[genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-922.jpg" length="0" type="image/jpg"/>
@@ -999,9 +999,9 @@ country: United States]]></description>
             <guid>https://stoop.jp/collection/82102</guid>
             <pubDate>Mon, 30 Nov 2026 00:23:11 GMT</pubDate>
             <description><![CDATA[genre: TABLEWARE
-genre2: VINTAGE
+genre2: Vintage
 period: 1970s
-country: United States]]></description>
+country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-26.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
@@ -1009,7 +1009,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/81639</link>
             <guid>https://stoop.jp/collection/81639</guid>
             <pubDate>Mon, 30 Nov 2026 00:14:01 GMT</pubDate>
-            <description><![CDATA[genre2: MID-CENTURY MODERN, VINTAGE
+            <description><![CDATA[genre2: Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-5.jpg" length="0" type="image/jpg"/>
@@ -1021,7 +1021,7 @@ country: United States]]></description>
             <pubDate>Wed, 04 Nov 2026 23:58:36 GMT</pubDate>
             <description><![CDATA[genre: COFFEE TABLE, TABLE
 creator: Lella and Massimo Vignelli
-genre2: Italian Modern Design, MINIMAL & POSTMODERN, VINTAGE
+genre2: Minimal & Postmodern, Vintage
 period: 1980s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-101.jpg" length="0" type="image/jpg"/>
@@ -1033,7 +1033,7 @@ country: Italy]]></description>
             <pubDate>Wed, 04 Nov 2026 23:55:24 GMT</pubDate>
             <description><![CDATA[genre: STORAGE
 creator: George Nelson
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/ame1.jpg" length="0" type="image/jpg"/>
@@ -1046,7 +1046,7 @@ country: United States]]></description>
             <description><![CDATA[genre: ART, DECOR
 artists: Akari Uragami
 focus_on: Unformed Meaning
-genre2: CONTEMPORARY
+genre2: Contemporary
 period: Contemporary
 country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/003-1.jpg" length="0" type="image/jpg"/>
@@ -1058,7 +1058,7 @@ country: Japan]]></description>
             <pubDate>Wed, 04 Nov 2026 23:52:58 GMT</pubDate>
             <description><![CDATA[genre: SEATING, STOOL
 creator: Pierre Chapo
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: France]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/139.jpg" length="0" type="image/jpg"/>
@@ -1071,7 +1071,7 @@ country: France]]></description>
             <description><![CDATA[genre: SEATING, SOFA
 maker: Artifort
 creator: Pierre Paulin
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: Netherlands]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-1082.jpg" length="0" type="image/jpg"/>
@@ -1083,7 +1083,7 @@ country: Netherlands]]></description>
             <pubDate>Wed, 04 Nov 2026 23:16:45 GMT</pubDate>
             <description><![CDATA[genre: DINING TABLE, TABLE
 maker: Up&Up
-genre2: Italian Modern Design, VINTAGE
+genre2: Italian Modern Design, Vintage
 period: 1970s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/1382.jpg" length="0" type="image/jpg"/>
@@ -1095,7 +1095,7 @@ country: Italy]]></description>
             <pubDate>Thu, 15 Oct 2026 23:34:18 GMT</pubDate>
             <description><![CDATA[creator: Isamu Kenmochi
 focus_on: Japanese Design Meets Spanish Design
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Japanese Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/j17.jpg" length="0" type="image/jpg"/>
@@ -1106,7 +1106,7 @@ country: Japan]]></description>
             <guid>https://stoop.jp/collection/76278</guid>
             <pubDate>Thu, 15 Oct 2026 22:00:37 GMT</pubDate>
             <description><![CDATA[focus_on: Japanese Design Meets Spanish Design
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-632.jpg" length="0" type="image/jpg"/>
@@ -1118,7 +1118,7 @@ country: Spain]]></description>
             <pubDate>Thu, 15 Oct 2026 22:00:07 GMT</pubDate>
             <description><![CDATA[creator: George Nakashima
 focus_on: Japanese Design Meets Spanish Design
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/130-333.jpg" length="0" type="image/jpg"/>
@@ -1130,7 +1130,7 @@ country: United States]]></description>
             <pubDate>Thu, 15 Oct 2026 21:40:18 GMT</pubDate>
             <description><![CDATA[creator: Jordi Vilanova i Bosch
 focus_on: Japanese Design Meets Spanish Design
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/20260928-103-22.jpg" length="0" type="image/jpg"/>
@@ -1142,7 +1142,7 @@ country: Spain]]></description>
             <pubDate>Thu, 15 Oct 2026 21:00:25 GMT</pubDate>
             <description><![CDATA[creator: George Nakashima
 focus_on: Japanese Design Meets Spanish Design
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1940s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/130−443.jpg" length="0" type="image/jpg"/>
@@ -1154,7 +1154,7 @@ country: United States]]></description>
             <pubDate>Thu, 15 Oct 2026 20:46:15 GMT</pubDate>
             <description><![CDATA[creator: Miguel Milá
 focus_on: Japanese Design Meets Spanish Design
-genre2: MID-CENTURY MODERN, VINTAGE
+genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-57-22.jpg" length="0" type="image/jpg"/>
