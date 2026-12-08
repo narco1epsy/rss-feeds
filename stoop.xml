@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Mon, 07 Dec 2026 11:37:18 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 02:03:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -610,15 +610,18 @@ country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/12/1211.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Real Good Chair for Blu Dot in Copper-Plated Steel]]></title>
-            <link>https://stoop.jp/collection/81686</link>
-            <guid>https://stoop.jp/collection/81686</guid>
-            <pubDate>Mon, 30 Nov 2026 16:53:00 GMT</pubDate>
+            <title><![CDATA[Wendy Wright Side Chair by Philippe Starck for Disform in Metal and Steel]]></title>
+            <link>https://stoop.jp/collection/76399</link>
+            <guid>https://stoop.jp/collection/76399</guid>
+            <pubDate>Mon, 30 Nov 2026 16:55:31 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
-genre2: Vintage
-period: 2000s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0028_20261201-NEW-main-0380.jpg" length="0" type="image/jpg"/>
+maker: Disform
+creator: Philippe Starck
+focus_on: ELEMENTS OF BLACK, Permanent Exhibition "Chair"
+genre2: Minimal & Postmodern, Vintage
+period: 1980s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/202609288.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[EOG Dining Table by George Nelson for Herman Miller in Wood and Steel]]></title>
@@ -663,7 +666,7 @@ country: United States]]></description>
             <description><![CDATA[genre: STORAGE
 maker: Mobles 114
 creator: Miguel Milá
-genre2: New Edition
+genre2: New Edition, Spanish Modern Design
 period: 1990s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/72.jpg" length="0" type="image/jpg"/>
@@ -713,6 +716,17 @@ country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-27.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[Real Good Chair for Blu Dot in Copper-Plated Steel]]></title>
+            <link>https://stoop.jp/collection/81686</link>
+            <guid>https://stoop.jp/collection/81686</guid>
+            <pubDate>Mon, 30 Nov 2026 16:31:00 GMT</pubDate>
+            <description><![CDATA[genre: CHAIR, SEATING
+genre2: Vintage
+period: 2000s
+country: United States]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0028_20261201-NEW-main-0380.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Kinetic Sculpture by John W. Anderson in Aluminium and Wood]]></title>
             <link>https://stoop.jp/collection/82072</link>
             <guid>https://stoop.jp/collection/82072</guid>
@@ -724,6 +738,19 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-20.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[Greene Street Armchair by Gaetano Pesce for Vitra in Resin, Steel and Rubber]]></title>
+            <link>https://stoop.jp/collection/76401</link>
+            <guid>https://stoop.jp/collection/76401</guid>
+            <pubDate>Mon, 30 Nov 2026 16:19:19 GMT</pubDate>
+            <description><![CDATA[genre: CHAIR, SEATING
+creator: Gaetano Pesce
+focus_on: ELEMENTS OF BLACK, Permanent Exhibition "Chair"
+genre2: Minimal & Postmodern, Vintage
+period: 1980s
+country: Switzerland]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/202609282.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Gelato Table Lamp by Carlo Nason for Established & Sons in Glass]]></title>
             <link>https://stoop.jp/collection/81931</link>
             <guid>https://stoop.jp/collection/81931</guid>
@@ -731,7 +758,7 @@ country: United States]]></description>
             <description><![CDATA[genre: LIGHTING, TABLE LAMP
 maker: Established & Sons
 creator: Carlo Nason
-genre2: New Edition
+genre2: Italian Modern Design, New Edition
 period: Contemporary
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-222.jpg" length="0" type="image/jpg"/>
@@ -755,7 +782,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 16:17:23 GMT</pubDate>
             <description><![CDATA[maker: Mobles 114
 creator: JM Massana & JM Tremoleda
-genre2: New Edition
+genre2: New Edition, Spanish Modern Design
 period: 1970s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-31.jpg" length="0" type="image/jpg"/>
@@ -813,7 +840,7 @@ country: United States]]></description>
             <description><![CDATA[genre: SIDE TABLE, TABLE
 maker: Cassina
 creator: Gianfranco Frattini
-genre2: Mid-Century Modern, Vintage
+genre2: Italian Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-0457.jpg" length="0" type="image/jpg"/>
@@ -875,7 +902,7 @@ country: Spain]]></description>
             <description><![CDATA[genre: SIDE TABLE, TABLE
 maker: Mobles 114
 creator: Miguel Milá
-genre2: New Edition
+genre2: New Edition, Spanish Modern Design
 period: 1960s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/8.jpg" length="0" type="image/jpg"/>
@@ -888,7 +915,7 @@ country: Spain]]></description>
             <description><![CDATA[genre: LIGHTING, TABLE LAMP
 maker: Established & Sons
 creator: Carlo Nason
-genre2: New Edition
+genre2: Italian Modern Design, New Edition
 period: 1960s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-04575.jpg" length="0" type="image/jpg"/>
@@ -928,6 +955,17 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0025_20261201-NEW-main-0437.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[Triennale Floor Lamp by Angelo Lelii for Arredoluce in Chrome and Aluminum]]></title>
+            <link>https://stoop.jp/collection/75128</link>
+            <guid>https://stoop.jp/collection/75128</guid>
+            <pubDate>Mon, 30 Nov 2026 01:16:04 GMT</pubDate>
+            <description><![CDATA[genre: FLOOR LAMP, LIGHTING
+genre2: Italian Modern Design, Mid-Century Modern, Vintage
+period: 1950s
+country: Italy]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/08/08202.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Table Lamp in Fabric and Ceramic]]></title>
             <link>https://stoop.jp/collection/82860</link>
             <guid>https://stoop.jp/collection/82860</guid>
@@ -954,7 +992,7 @@ country: United States]]></description>
             <pubDate>Mon, 30 Nov 2026 00:46:52 GMT</pubDate>
             <description><![CDATA[maker: Mobles 114
 creator: André Ricard
-genre2: New Edition
+genre2: New Edition, Spanish Modern Design
 period: 1960s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-04574.jpg" length="0" type="image/jpg"/>
@@ -966,7 +1004,7 @@ country: Spain]]></description>
             <pubDate>Mon, 30 Nov 2026 00:38:45 GMT</pubDate>
             <description><![CDATA[maker: Mobles 114
 creator: André Ricard
-genre2: New Edition
+genre2: New Edition, Spanish Modern Design
 period: 1960s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-0457333.jpg" length="0" type="image/jpg"/>
@@ -978,7 +1016,7 @@ country: Spain]]></description>
             <pubDate>Mon, 30 Nov 2026 00:37:34 GMT</pubDate>
             <description><![CDATA[maker: Mobles 114
 creator: Carles Riart
-genre2: New Edition
+genre2: New Edition, Spanish Modern Design
 period: 1990s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/2.jpg" length="0" type="image/jpg"/>
@@ -1021,7 +1059,7 @@ country: United States]]></description>
             <pubDate>Wed, 04 Nov 2026 23:58:36 GMT</pubDate>
             <description><![CDATA[genre: COFFEE TABLE, TABLE
 creator: Lella and Massimo Vignelli
-genre2: Minimal & Postmodern, Vintage
+genre2: Italian Modern Design, Minimal & Postmodern, Vintage
 period: 1980s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-101.jpg" length="0" type="image/jpg"/>
@@ -1106,7 +1144,7 @@ country: Japan]]></description>
             <guid>https://stoop.jp/collection/76278</guid>
             <pubDate>Thu, 15 Oct 2026 22:00:37 GMT</pubDate>
             <description><![CDATA[focus_on: Japanese Design Meets Spanish Design
-genre2: Mid-Century Modern, Vintage
+genre2: Mid-Century Modern, Spanish Modern Design, Vintage
 period: 1960s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-632.jpg" length="0" type="image/jpg"/>
@@ -1122,42 +1160,6 @@ genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/130-333.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Dining Table by Jordi Vilanova i Bosch in Wood and Brass]]></title>
-            <link>https://stoop.jp/collection/76214</link>
-            <guid>https://stoop.jp/collection/76214</guid>
-            <pubDate>Thu, 15 Oct 2026 21:40:18 GMT</pubDate>
-            <description><![CDATA[creator: Jordi Vilanova i Bosch
-focus_on: Japanese Design Meets Spanish Design
-genre2: Mid-Century Modern, Vintage
-period: 1960s
-country: Spain]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/20260928-103-22.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Grass-Seated Chair by George Nakashima in Wood and Seagrass]]></title>
-            <link>https://stoop.jp/collection/75228</link>
-            <guid>https://stoop.jp/collection/75228</guid>
-            <pubDate>Thu, 15 Oct 2026 21:00:25 GMT</pubDate>
-            <description><![CDATA[creator: George Nakashima
-focus_on: Japanese Design Meets Spanish Design
-genre2: American Modern Design, Mid-Century Modern, Vintage
-period: 1940s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/130−443.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[TMM Floor Lamp by Miguel Milá for Santa & Cole in Fabric and Wood]]></title>
-            <link>https://stoop.jp/collection/76052</link>
-            <guid>https://stoop.jp/collection/76052</guid>
-            <pubDate>Thu, 15 Oct 2026 20:46:15 GMT</pubDate>
-            <description><![CDATA[creator: Miguel Milá
-focus_on: Japanese Design Meets Spanish Design
-genre2: Mid-Century Modern, Vintage
-period: 1960s
-country: Spain]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-57-22.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
