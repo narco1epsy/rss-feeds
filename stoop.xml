@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Tue, 08 Dec 2026 02:03:53 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 13:17:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -89,6 +89,19 @@ genre2: Vintage
 period: 1980s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/15.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A Way of Communication : 20 by Akari Uragami]]></title>
+            <link>https://stoop.jp/collection/76360</link>
+            <guid>https://stoop.jp/collection/76360</guid>
+            <pubDate>Mon, 30 Nov 2026 23:00:12 GMT</pubDate>
+            <description><![CDATA[genre: ART, DECOR
+artists: Akari Uragami
+focus_on: Unformed Meaning
+genre2: Contemporary
+period: Contemporary
+country: Japan]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-223.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Shelf in Wood and Glass]]></title>
@@ -353,17 +366,6 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0019_20261201-NEW-main-0532.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Flower Vase in Ceramic]]></title>
-            <link>https://stoop.jp/collection/82096</link>
-            <guid>https://stoop.jp/collection/82096</guid>
-            <pubDate>Mon, 30 Nov 2026 19:57:03 GMT</pubDate>
-            <description><![CDATA[genre: TABLEWARE
-genre2: Vintage
-period: 1970s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-14.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Coffee Table in Wood and Steel]]></title>
             <link>https://stoop.jp/collection/81695</link>
             <guid>https://stoop.jp/collection/81695</guid>
@@ -454,17 +456,6 @@ country: Denmark]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0036_20261201-NEW-main-0241.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Sculpture in Steel and Wood]]></title>
-            <link>https://stoop.jp/collection/82070</link>
-            <guid>https://stoop.jp/collection/82070</guid>
-            <pubDate>Mon, 30 Nov 2026 19:26:18 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR, OBJECT
-genre2: Vintage
-period: 1970s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-21.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Cansado Bench by Charlotte Perriand for Steph Simon in Fabric , Mahogany and Steel]]></title>
             <link>https://stoop.jp/collection/81858</link>
             <guid>https://stoop.jp/collection/81858</guid>
@@ -498,6 +489,17 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/111111.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[Dining Chair by Clifford Pascoe for Modernmasters in Fabric , Steel and Wood]]></title>
+            <link>https://stoop.jp/collection/81606</link>
+            <guid>https://stoop.jp/collection/81606</guid>
+            <pubDate>Mon, 30 Nov 2026 19:22:18 GMT</pubDate>
+            <description><![CDATA[genre: CHAIR, SEATING
+genre2: American Modern Design, Mid-Century Modern, Vintage
+period: 1950s
+country: United States]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0030_20261201-NEW-main-0334.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Model 540 Sideboard by Florence Knoll for Knoll in Wood and Steel]]></title>
             <link>https://stoop.jp/collection/81689</link>
             <guid>https://stoop.jp/collection/81689</guid>
@@ -508,17 +510,6 @@ genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0009_20261201-NEW-main-0751-1222.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Dining Chair by Clifford Pascoe for Modernmasters in Fabric , Steel and Wood]]></title>
-            <link>https://stoop.jp/collection/81606</link>
-            <guid>https://stoop.jp/collection/81606</guid>
-            <pubDate>Mon, 30 Nov 2026 19:15:18 GMT</pubDate>
-            <description><![CDATA[genre: CHAIR, SEATING
-genre2: American Modern Design, Mid-Century Modern, Vintage
-period: 1950s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0030_20261201-NEW-main-0334.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Side Table in Wood]]></title>
@@ -694,17 +685,6 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-292.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Side Table in Metal]]></title>
-            <link>https://stoop.jp/collection/82016</link>
-            <guid>https://stoop.jp/collection/82016</guid>
-            <pubDate>Mon, 30 Nov 2026 16:32:21 GMT</pubDate>
-            <description><![CDATA[genre: SIDE TABLE, TABLE
-genre2: Vintage
-period: 1970s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0021_20261201-NEW-main-0501.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Serving Tray in Rattan , Metal and Acrylic]]></title>
             <link>https://stoop.jp/collection/82100</link>
             <guid>https://stoop.jp/collection/82100</guid>
@@ -714,17 +694,6 @@ genre2: Vintage
 period: 1970s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-27.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Real Good Chair for Blu Dot in Copper-Plated Steel]]></title>
-            <link>https://stoop.jp/collection/81686</link>
-            <guid>https://stoop.jp/collection/81686</guid>
-            <pubDate>Mon, 30 Nov 2026 16:31:00 GMT</pubDate>
-            <description><![CDATA[genre: CHAIR, SEATING
-genre2: Vintage
-period: 2000s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0028_20261201-NEW-main-0380.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Kinetic Sculpture by John W. Anderson in Aluminium and Wood]]></title>
@@ -749,19 +718,6 @@ genre2: Minimal & Postmodern, Vintage
 period: 1980s
 country: Switzerland]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/202609282.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Gelato Table Lamp by Carlo Nason for Established & Sons in Glass]]></title>
-            <link>https://stoop.jp/collection/81931</link>
-            <guid>https://stoop.jp/collection/81931</guid>
-            <pubDate>Mon, 30 Nov 2026 16:17:50 GMT</pubDate>
-            <description><![CDATA[genre: LIGHTING, TABLE LAMP
-maker: Established & Sons
-creator: Carlo Nason
-genre2: Italian Modern Design, New Edition
-period: Contemporary
-country: Italy]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-222.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[DCM by Charles & Ray Eames for Herman Miller in Plywood and Steel]]></title>
@@ -833,19 +789,6 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0001_20261201-NEW-main-1029.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Marema Nesting Table by Gianfranco Frattini for Cassina in Plastic]]></title>
-            <link>https://stoop.jp/collection/81731</link>
-            <guid>https://stoop.jp/collection/81731</guid>
-            <pubDate>Mon, 30 Nov 2026 16:09:03 GMT</pubDate>
-            <description><![CDATA[genre: SIDE TABLE, TABLE
-maker: Cassina
-creator: Gianfranco Frattini
-genre2: Italian Modern Design, Mid-Century Modern, Vintage
-period: 1960s
-country: Italy]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-0457.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Large Diamond Chair by Harry Bertoia for Knoll in Fabric and Steel]]></title>
             <link>https://stoop.jp/collection/81728</link>
             <guid>https://stoop.jp/collection/81728</guid>
@@ -895,19 +838,6 @@ country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-045762.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[MMS 1963 Side Table by Miguel Milá for Mobles 114 in Oak]]></title>
-            <link>https://stoop.jp/collection/81935</link>
-            <guid>https://stoop.jp/collection/81935</guid>
-            <pubDate>Mon, 30 Nov 2026 15:33:37 GMT</pubDate>
-            <description><![CDATA[genre: SIDE TABLE, TABLE
-maker: Mobles 114
-creator: Miguel Milá
-genre2: New Edition, Spanish Modern Design
-period: 1960s
-country: Spain]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/8.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Medusa Table Lamp by Carlo Nason for Established & Sons in Grass and Alminium]]></title>
             <link>https://stoop.jp/collection/81929</link>
             <guid>https://stoop.jp/collection/81929</guid>
@@ -919,19 +849,6 @@ genre2: Italian Modern Design, New Edition
 period: 1960s
 country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-04575.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Papiro Floor Lamp by Sergio Calatroni for pallucco in Metal]]></title>
-            <link>https://stoop.jp/collection/81922</link>
-            <guid>https://stoop.jp/collection/81922</guid>
-            <pubDate>Mon, 30 Nov 2026 13:30:26 GMT</pubDate>
-            <description><![CDATA[genre: FLOOR LAMP, LIGHTING
-maker: pallucco
-creator: Sergio Calatroni
-genre2: New Edition
-period: 1980s
-country: Italy]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/9.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Sculpture in Wood]]></title>
@@ -1127,6 +1044,19 @@ country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/1382.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[MMS 1963 Side Table by Miguel Milá for Mobles 114 in Oak]]></title>
+            <link>https://stoop.jp/collection/81935</link>
+            <guid>https://stoop.jp/collection/81935</guid>
+            <pubDate>Fri, 30 Oct 2026 15:33:37 GMT</pubDate>
+            <description><![CDATA[genre: SIDE TABLE, TABLE
+maker: Mobles 114
+creator: Miguel Milá
+genre2: New Edition, Spanish Modern Design
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/8.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[C-3150-L Loveseat , C-3160-Chair and S-3020 Stool by Isamu Kenmochi for Yamakawa Japan in bamboo and Fabric]]></title>
             <link>https://stoop.jp/collection/79056</link>
             <guid>https://stoop.jp/collection/79056</guid>
@@ -1160,6 +1090,78 @@ genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/130-333.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Dining Table by Jordi Vilanova i Bosch in Wood and Brass]]></title>
+            <link>https://stoop.jp/collection/76214</link>
+            <guid>https://stoop.jp/collection/76214</guid>
+            <pubDate>Thu, 15 Oct 2026 21:40:18 GMT</pubDate>
+            <description><![CDATA[creator: Jordi Vilanova i Bosch
+focus_on: Japanese Design Meets Spanish Design
+genre2: Mid-Century Modern, Spanish Modern Design, Vintage
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/20260928-103-22.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Grass-Seated Chair by George Nakashima in Wood and Seagrass]]></title>
+            <link>https://stoop.jp/collection/75228</link>
+            <guid>https://stoop.jp/collection/75228</guid>
+            <pubDate>Thu, 15 Oct 2026 21:00:25 GMT</pubDate>
+            <description><![CDATA[creator: George Nakashima
+focus_on: Japanese Design Meets Spanish Design
+genre2: American Modern Design, Mid-Century Modern, Vintage
+period: 1940s
+country: United States]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/130−443.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[TMM Floor Lamp by Miguel Milá for Santa & Cole in Fabric and Wood]]></title>
+            <link>https://stoop.jp/collection/76052</link>
+            <guid>https://stoop.jp/collection/76052</guid>
+            <pubDate>Thu, 15 Oct 2026 20:46:15 GMT</pubDate>
+            <description><![CDATA[creator: Miguel Milá
+focus_on: Japanese Design Meets Spanish Design
+genre2: Mid-Century Modern, Spanish Modern Design, Vintage
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-57-22.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Billar Dining Chair by Jordi Vilanova i Bosch in Wood and Rush Seat]]></title>
+            <link>https://stoop.jp/collection/76208</link>
+            <guid>https://stoop.jp/collection/76208</guid>
+            <pubDate>Thu, 15 Oct 2026 20:28:57 GMT</pubDate>
+            <description><![CDATA[creator: Jordi Vilanova i Bosch
+focus_on: Japanese Design Meets Spanish Design
+genre2: Mid-Century Modern, Spanish Modern Design, Vintage
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/2026092811.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Cesta Table Lamp by Miguel Mila in Plastic and Rattan]]></title>
+            <link>https://stoop.jp/collection/76162</link>
+            <guid>https://stoop.jp/collection/76162</guid>
+            <pubDate>Thu, 15 Oct 2026 20:06:13 GMT</pubDate>
+            <description><![CDATA[creator: Miguel Milá
+focus_on: Japanese Design Meets Spanish Design
+genre2: Mid-Century Modern, Spanish Modern Design, Vintage
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-47.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Side Table by Ubunji Kidokoro for Chikkosha in Wood]]></title>
+            <link>https://stoop.jp/collection/79155</link>
+            <guid>https://stoop.jp/collection/79155</guid>
+            <pubDate>Thu, 15 Oct 2026 19:52:22 GMT</pubDate>
+            <description><![CDATA[creator: Ubunji Kidokoro
+focus_on: Japanese Design Meets Spanish Design
+genre2: Japanese Modern Design, Mid-Century Modern, Vintage
+period: 1930s
+country: Japan]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/j13.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>

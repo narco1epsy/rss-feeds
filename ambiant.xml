@@ -4,10 +4,26 @@
         <title>ambiant</title>
         <link>https://ambiant.jp/collections/antiques</link>
         <description>ambiant の新着商品フィード</description>
-        <lastBuildDate>Tue, 08 Dec 2026 02:03:03 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 13:16:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
+        <item>
+            <title><![CDATA[イタリア プーリア アンティーク 小型双耳ポット AN-8202]]></title>
+            <link>https://checkout.ambiant.jp/products/8202</link>
+            <guid>https://checkout.ambiant.jp/products/8202</guid>
+            <pubDate>Tue, 08 Dec 2026 02:36:16 GMT</pubDate>
+            <description><![CDATA[南イタリア、プーリア地方の小さな双耳の保存壺、Vasetto。 少量の食材を保存するために用いられてきた器形で、グロッターリエでは Vasettu とも呼ばれています。 高さ10cmの小さな胴に、左右に添えられた把手。 乳白色の釉面に伸びやかに描かれた赤褐色の文様と、下部に残された赤土の素地。 素朴な造形と、どこか長閑な風景を思わせる、軽やかで奔放な筆致に惹かれました。 — 19,800JPY / 売切れ]]></description>
+            <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/L1071011_b0a32475-6442-4b35-8e2e-46d7bc6b7bc1.jpg?v=1796432142" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[イタリア プーリア アンティーク 斑点文様 ボウル AN-8224]]></title>
+            <link>https://checkout.ambiant.jp/products/8224</link>
+            <guid>https://checkout.ambiant.jp/products/8224</guid>
+            <pubDate>Tue, 08 Dec 2026 02:36:06 GMT</pubDate>
+            <description><![CDATA[南イタリア、プーリア地方で作られたと考えられる陶製のボウル。 赤褐色の素地に、わずかに赤みを帯びた乳白色の化粧が施され、内側には濃淡のある褐色の斑点文様が散りばめられています。 こうしたおおらかな彩色や部分的な施釉は、グロッターリエをはじめとするサレント地方の民衆陶器にも見られる特徴です。 素朴な造形と、風に舞う木の葉のような軽やかな筆致が微笑ましい。 — 50JPY / 売切れ]]></description>
+            <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/L1070981.jpg?v=1796428216" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[イタリア プーリア アンティーク マーブルカップ AN-8195]]></title>
             <link>https://checkout.ambiant.jp/products/8195</link>
@@ -1991,22 +2007,6 @@
             <pubDate>Mon, 17 Mar 2025 12:34:03 GMT</pubDate>
             <description><![CDATA[19世紀イタリア、マヨリカ焼の水切り容器 — 50JPY / 売切れ]]></description>
             <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/DSCF9846.jpg?v=1714111132" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[19世紀 イタリア カラブリア 緑釉保存壺]]></title>
-            <link>https://checkout.ambiant.jp/products/an-24048</link>
-            <guid>https://checkout.ambiant.jp/products/an-24048</guid>
-            <pubDate>Mon, 17 Mar 2025 12:34:03 GMT</pubDate>
-            <description><![CDATA[19世紀イタリア、食糧保存用壺 — 50JPY / 売切れ]]></description>
-            <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/DSCF9829.jpg?v=1714111018" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[19世紀 イタリア 酒瓶入れ ウィッカーボトル]]></title>
-            <link>https://checkout.ambiant.jp/products/at-24023</link>
-            <guid>https://checkout.ambiant.jp/products/at-24023</guid>
-            <pubDate>Mon, 17 Mar 2025 12:34:03 GMT</pubDate>
-            <description><![CDATA[南イタリアで見つけた19世紀酒瓶入れ籐とは異なり手に馴染む柔らかさ、故に瓶の傾きの風景が佳い — 50JPY / 売切れ]]></description>
-            <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/DSCF9481.jpg?v=1714110835" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
