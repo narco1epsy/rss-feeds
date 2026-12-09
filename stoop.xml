@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Tue, 08 Dec 2026 13:17:03 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 00:44:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -572,7 +572,8 @@ country: Italy]]></description>
             <link>https://stoop.jp/collection/81630</link>
             <guid>https://stoop.jp/collection/81630</guid>
             <pubDate>Mon, 30 Nov 2026 18:39:07 GMT</pubDate>
-            <description><![CDATA[genre2: Vintage
+            <description><![CDATA[genre: Secondhand
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/10.jpg" length="0" type="image/jpg"/>
@@ -855,7 +856,8 @@ country: Italy]]></description>
             <link>https://stoop.jp/collection/81650</link>
             <guid>https://stoop.jp/collection/81650</guid>
             <pubDate>Mon, 30 Nov 2026 01:30:34 GMT</pubDate>
-            <description><![CDATA[genre2: Vintage
+            <description><![CDATA[genre: Secondhand
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-101.jpg" length="0" type="image/jpg"/>
@@ -887,7 +889,8 @@ country: Italy]]></description>
             <link>https://stoop.jp/collection/82860</link>
             <guid>https://stoop.jp/collection/82860</guid>
             <pubDate>Mon, 30 Nov 2026 00:56:54 GMT</pubDate>
-            <description><![CDATA[genre2: Vintage
+            <description><![CDATA[genre: Secondhand
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/11-2.jpg" length="0" type="image/jpg"/>
@@ -897,7 +900,8 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/81677</link>
             <guid>https://stoop.jp/collection/81677</guid>
             <pubDate>Mon, 30 Nov 2026 00:49:25 GMT</pubDate>
-            <description><![CDATA[genre2: Vintage
+            <description><![CDATA[genre: Secondhand
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0010_20261201-NEW-main-0715.jpg" length="0" type="image/jpg"/>
@@ -943,7 +947,8 @@ country: Spain]]></description>
             <link>https://stoop.jp/collection/81656</link>
             <guid>https://stoop.jp/collection/81656</guid>
             <pubDate>Mon, 30 Nov 2026 00:37:23 GMT</pubDate>
-            <description><![CDATA[genre2: Vintage
+            <description><![CDATA[genre: Secondhand
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-922.jpg" length="0" type="image/jpg"/>
@@ -964,7 +969,8 @@ country: Spain]]></description>
             <link>https://stoop.jp/collection/81639</link>
             <guid>https://stoop.jp/collection/81639</guid>
             <pubDate>Mon, 30 Nov 2026 00:14:01 GMT</pubDate>
-            <description><![CDATA[genre2: Mid-Century Modern, Vintage
+            <description><![CDATA[genre: Secondhand
+genre2: Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-5.jpg" length="0" type="image/jpg"/>
