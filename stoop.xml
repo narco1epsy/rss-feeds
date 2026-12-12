@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Fri, 11 Dec 2026 10:17:10 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 04:13:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -56,7 +56,7 @@ country: France]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0003_20261201-NEW-main-0966.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Sculpture by Andrew Y. Chembers]]></title>
+            <title><![CDATA[Sculpture by Andrew Y. Chembers in Steel and Stone]]></title>
             <link>https://stoop.jp/collection/82076</link>
             <guid>https://stoop.jp/collection/82076</guid>
             <pubDate>Mon, 30 Nov 2026 23:21:10 GMT</pubDate>
@@ -127,7 +127,7 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-622.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Planner Group Coffee Table by Paul McCobb for Winchendon Furniture Company in Wood , Steel and Bamboo]]></title>
+            <title><![CDATA[Planner Group Coffee Table by Paul McCobb for Winchendon Furniture Company in Wood and Steel]]></title>
             <link>https://stoop.jp/collection/82011</link>
             <guid>https://stoop.jp/collection/82011</guid>
             <pubDate>Mon, 30 Nov 2026 22:53:56 GMT</pubDate>
@@ -322,7 +322,7 @@ country: Sweden]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-18.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Floor Lamp in Steel]]></title>
+            <title><![CDATA[Floor Lamp in Steel , Brass and Aluminum]]></title>
             <link>https://stoop.jp/collection/81668</link>
             <guid>https://stoop.jp/collection/81668</guid>
             <pubDate>Mon, 30 Nov 2026 20:45:24 GMT</pubDate>
@@ -355,7 +355,7 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0035_20261201-NEW-main-0249.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Coffee Table in Tile and Wood]]></title>
+            <title><![CDATA[Coffee Table in Ceramic and Wood]]></title>
             <link>https://stoop.jp/collection/81710</link>
             <guid>https://stoop.jp/collection/81710</guid>
             <pubDate>Mon, 30 Nov 2026 20:02:28 GMT</pubDate>
