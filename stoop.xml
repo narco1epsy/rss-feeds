@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Sat, 12 Dec 2026 19:47:07 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 08:36:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -61,7 +61,7 @@ country: France]]></description>
             <guid>https://stoop.jp/collection/82076</guid>
             <pubDate>Mon, 30 Nov 2026 23:21:10 GMT</pubDate>
             <description><![CDATA[genre: ART, DECOR, OBJECT
-genre2: American Modern Design, Vintage
+genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-7.jpg" length="0" type="image/jpg"/>
@@ -562,7 +562,7 @@ country: Italy]]></description>
             <guid>https://stoop.jp/collection/81625</guid>
             <pubDate>Mon, 30 Nov 2026 18:30:54 GMT</pubDate>
             <description><![CDATA[genre: FLOOR LAMP, LIGHTING
-genre2: American Modern Design, Minimal & Postmodern, Vintage
+genre2: Minimal & Postmodern, Vintage
 period: 1990s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0011_20261201-NEW-main-06901.jpg" length="0" type="image/jpg"/>
@@ -689,39 +689,6 @@ country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-31.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Dining Table in Glass and Steel]]></title>
-            <link>https://stoop.jp/collection/81743</link>
-            <guid>https://stoop.jp/collection/81743</guid>
-            <pubDate>Mon, 30 Nov 2026 16:14:48 GMT</pubDate>
-            <description><![CDATA[genre: DINING TABLE, TABLE
-genre2: Mid-Century Modern, Vintage
-period: 1960s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0012_20261201-NEW-main-06492.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Dining Chair for Warren McArthur Corporation in Leather and Steel]]></title>
-            <link>https://stoop.jp/collection/81740</link>
-            <guid>https://stoop.jp/collection/81740</guid>
-            <pubDate>Mon, 30 Nov 2026 16:13:48 GMT</pubDate>
-            <description><![CDATA[genre: CHAIR, SEATING
-genre2: American Modern Design, Mid-Century Modern, Vintage
-period: 1930s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0027_20261201-NEW-main-0391.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Candle Holder by David Zelman for Prologue 2000 Inc. in Steel and Aluminum]]></title>
-            <link>https://stoop.jp/collection/82068</link>
-            <guid>https://stoop.jp/collection/82068</guid>
-            <pubDate>Mon, 30 Nov 2026 16:10:52 GMT</pubDate>
-            <description><![CDATA[genre: DECOR, OBJECT
-genre2: American Modern Design, Minimal & Postmodern, Vintage
-period: 1980s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-16.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Planner Group Modular Shelf by Paul McCobb for Winchendon Furniture Company in Wood]]></title>
             <link>https://stoop.jp/collection/81599</link>
             <guid>https://stoop.jp/collection/81599</guid>
@@ -732,20 +699,6 @@ genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0001_20261201-NEW-main-1029.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Large Diamond Chair by Harry Bertoia for Knoll in Fabric and Steel]]></title>
-            <link>https://stoop.jp/collection/81728</link>
-            <guid>https://stoop.jp/collection/81728</guid>
-            <pubDate>Mon, 30 Nov 2026 16:08:24 GMT</pubDate>
-            <description><![CDATA[genre: CHAIR, SEATING
-maker: Knoll
-creator: Harry Bertoia
-focus_on: Permanent Exhibition "Chair"
-genre2: American Modern Design, Mid-Century Modern, Vintage
-period: 1950s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0026_20261201-NEW-main-0420.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Stacking Stool in Wood and Metal]]></title>
@@ -1077,7 +1030,7 @@ country: Japan]]></description>
             <pubDate>Thu, 15 Oct 2026 19:51:56 GMT</pubDate>
             <description><![CDATA[creator: SANAA
 focus_on: Japanese Design Meets Spanish Design
-genre2: Japanese Modern Design, Minimal & Postmodern
+genre2: Minimal & Postmodern
 period: 2010s
 country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/ja003.jpg" length="0" type="image/jpg"/>
@@ -1177,6 +1130,52 @@ genre2: Japanese Modern Design, Mid-Century Modern, Vintage
 period: 1940s
 country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/07/IMG_8748.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Akari BB2-S1 by Isamu Noguchi in Paper , Bamboo and Steel]]></title>
+            <link>https://stoop.jp/collection/71849</link>
+            <guid>https://stoop.jp/collection/71849</guid>
+            <pubDate>Thu, 15 Oct 2026 17:48:45 GMT</pubDate>
+            <description><![CDATA[focus_on: Japanese Design Meets Spanish Design
+genre2: Japanese Modern Design, Vintage
+period: 1970s
+country: Japan]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/m92.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[No. S7391 Table Lamp by Togo Murano in Paper and Steel]]></title>
+            <link>https://stoop.jp/collection/79373</link>
+            <guid>https://stoop.jp/collection/79373</guid>
+            <pubDate>Thu, 15 Oct 2026 17:43:48 GMT</pubDate>
+            <description><![CDATA[focus_on: Japanese Design Meets Spanish Design
+genre2: Japanese Modern Design, Vintage
+period: 1980s
+country: Japan]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/j1.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Butterfly Stool by Sori Yanagi for Tendo Mokko in Wood]]></title>
+            <link>https://stoop.jp/collection/79664</link>
+            <guid>https://stoop.jp/collection/79664</guid>
+            <pubDate>Thu, 15 Oct 2026 17:35:56 GMT</pubDate>
+            <description><![CDATA[maker: Tendo Mokko
+creator: Sori Yanagi
+focus_on: Japanese Design Meets Spanish Design
+genre2: Japanese Modern Design, Mid-Century Modern, Vintage
+period: 1950s
+country: Japan]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/sj02.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Model 871 ArmChair by Gregorio Vicente Cortes for H Muebles in Oak Wood , Leather and Rush Seat]]></title>
+            <link>https://stoop.jp/collection/76202</link>
+            <guid>https://stoop.jp/collection/76202</guid>
+            <pubDate>Thu, 15 Oct 2026 16:25:44 GMT</pubDate>
+            <description><![CDATA[focus_on: Japanese Design Meets Spanish Design
+genre2: Mid-Century Modern, Spanish Modern Design, Vintage
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/202609287222.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
