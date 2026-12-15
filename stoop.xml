@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Mon, 14 Dec 2026 15:41:49 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 12:41:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -665,6 +665,17 @@ country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-27.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[Slopes Mirror by Neal Small in Glass , Wood and Expanded Polystyrene]]></title>
+            <link>https://stoop.jp/collection/83484</link>
+            <guid>https://stoop.jp/collection/83484</guid>
+            <pubDate>Mon, 30 Nov 2026 16:31:37 GMT</pubDate>
+            <description><![CDATA[genre: DECOR, MIRROR
+genre2: American Modern Design, Vintage
+period: 1970s
+country: United States]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/12/2-1.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Greene Street Armchair by Gaetano Pesce for Vitra in Resin, Steel and Rubber]]></title>
             <link>https://stoop.jp/collection/76401</link>
             <guid>https://stoop.jp/collection/76401</guid>
@@ -1167,17 +1178,6 @@ genre2: Japanese Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/sj02.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Model 871 ArmChair by Gregorio Vicente Cortes for H Muebles in Oak Wood , Leather and Rush Seat]]></title>
-            <link>https://stoop.jp/collection/76202</link>
-            <guid>https://stoop.jp/collection/76202</guid>
-            <pubDate>Thu, 15 Oct 2026 16:25:44 GMT</pubDate>
-            <description><![CDATA[focus_on: Japanese Design Meets Spanish Design
-genre2: Mid-Century Modern, Spanish Modern Design, Vintage
-period: 1960s
-country: Spain]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/202609287222.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
