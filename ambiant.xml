@@ -4,10 +4,18 @@
         <title>ambiant</title>
         <link>https://ambiant.jp/collections/antiques</link>
         <description>ambiant の新着商品フィード</description>
-        <lastBuildDate>Sun, 20 Dec 2026 22:26:18 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 02:09:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
+        <item>
+            <title><![CDATA[イタリア プーリア グロッターリエ アンティーク 深皿（Piatteddu） AN-8158]]></title>
+            <link>https://checkout.ambiant.jp/products/8158</link>
+            <guid>https://checkout.ambiant.jp/products/8158</guid>
+            <pubDate>Sun, 20 Dec 2026 23:15:03 GMT</pubDate>
+            <description><![CDATA[19世紀、南イタリア・プーリア州グロッターリエで作られた、Robba Bianca（ロッバ・ビアンカ）と呼ばれる伝統的な白釉陶器の深皿。現地では Piatteddu と呼ばれる大きさの皿です。 滑らかな白釉の上に、霧のように広がる極めて細かな茶褐色の粒子。 かつてグロッターリエで用いられていた薪窯は、炎や煙、灰が焼成室へと流れ込む構造で、窯内の温度や焼成条件によって、釉面には予期せぬさまざま... — 38,500JPY / 在庫あり]]></description>
+            <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/IMG_0674.jpg?v=1797666228" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[イタリア グロッターリエ ロッバ・ビアンカ 小型片口 AN-8219]]></title>
             <link>https://checkout.ambiant.jp/products/8219</link>
@@ -1999,14 +2007,6 @@
             <pubDate>Mon, 17 Mar 2025 12:34:04 GMT</pubDate>
             <description><![CDATA[19世紀とされる南イタリア・プーリア州グロッターリエの古陶。現地の器形名はCiarla（チャルラ）。本品の具体的な用途は未確認です。 — 50JPY / 売切れ]]></description>
             <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/DSCF9280.jpg?v=1716529435" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[イタリア アンティーク 木製 ボウル]]></title>
-            <link>https://checkout.ambiant.jp/products/24025</link>
-            <guid>https://checkout.ambiant.jp/products/24025</guid>
-            <pubDate>Mon, 17 Mar 2025 12:34:04 GMT</pubDate>
-            <description><![CDATA[南イタリア、プーリア州にて見つけた木製のボウル — 50JPY / 売切れ]]></description>
-            <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/DSCF0252.jpg?v=1716528397" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
