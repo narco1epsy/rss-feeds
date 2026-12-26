@@ -4,10 +4,18 @@
         <title>ambiant</title>
         <link>https://ambiant.jp/collections/antiques</link>
         <description>ambiant の新着商品フィード</description>
-        <lastBuildDate>Sat, 26 Dec 2026 00:01:43 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 05:56:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
+        <item>
+            <title><![CDATA[イタリア プーリア グロッターリエ ロッバ・ビアンカ 輪花皿 AN-8174]]></title>
+            <link>https://checkout.ambiant.jp/products/8174</link>
+            <guid>https://checkout.ambiant.jp/products/8174</guid>
+            <pubDate>Sat, 26 Dec 2026 03:52:52 GMT</pubDate>
+            <description><![CDATA[19世紀、南イタリア・プーリア州グロッターリエで作られた、Robba Bianca（ロッバ・ビアンカ）と呼ばれる伝統的な白釉陶器の深皿。 細かく波打つ輪花の縁を持つこの手の皿は、これまでも何度か紹介してきました。 これまで扱ってきたグロッターリエのロッバ・ビアンカでは、細かな貫入が見られるものは比較的少ないように感じます。 そうした中で、本品のように釉面全体に貫入が広がる個体は、とりわけ印象... — 44,000JPY / 在庫あり]]></description>
+            <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/IMG_0870.jpg?v=1798255899" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[イタリア プーリア グロッターリエ アンティーク 深皿（Piatteddu） AN-8158]]></title>
             <link>https://checkout.ambiant.jp/products/8158</link>
@@ -1999,14 +2007,6 @@
             <pubDate>Mon, 17 Mar 2025 12:34:04 GMT</pubDate>
             <description><![CDATA[スペインより、古い石膏の装飾片 立体的なレリーフはオブジェとして眺めるだけでも愉しめます — 50JPY / 売切れ]]></description>
             <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/DSCF2026.jpg?v=1721982500" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[19世紀 イタリア グロッターリエの陶器 Ciarla AN-4085]]></title>
-            <link>https://checkout.ambiant.jp/products/4085</link>
-            <guid>https://checkout.ambiant.jp/products/4085</guid>
-            <pubDate>Mon, 17 Mar 2025 12:34:04 GMT</pubDate>
-            <description><![CDATA[19世紀とされる南イタリア・プーリア州グロッターリエの古陶。現地の器形名はCiarla（チャルラ）。本品の具体的な用途は未確認です。 — 50JPY / 売切れ]]></description>
-            <enclosure url="https://cdn.shopify.com/s/files/1/0568/6204/8303/files/DSCF9280.jpg?v=1716529435" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>

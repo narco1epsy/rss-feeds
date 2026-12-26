@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Sat, 26 Dec 2026 00:02:25 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 05:57:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -1029,7 +1029,8 @@ country: Spain]]></description>
             <link>https://stoop.jp/collection/79155</link>
             <guid>https://stoop.jp/collection/79155</guid>
             <pubDate>Thu, 15 Oct 2026 19:52:22 GMT</pubDate>
-            <description><![CDATA[creator: Ubunji Kidokoro
+            <description><![CDATA[genre: SIDE TABLE, TABLE
+creator: Ubunji Kidokoro
 focus_on: Japanese Design Meets Spanish Design
 genre2: Japanese Modern Design, Mid-Century Modern, Vintage
 period: 1930s
@@ -1077,7 +1078,8 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/79330</link>
             <guid>https://stoop.jp/collection/79330</guid>
             <pubDate>Thu, 15 Oct 2026 19:24:46 GMT</pubDate>
-            <description><![CDATA[creator: Junzo Sakakura
+            <description><![CDATA[genre: CHAIR, SEATING
+creator: Junzo Sakakura
 focus_on: Japanese Design Meets Spanish Design
 genre2: Japanese Modern Design, Mid-Century Modern, Vintage
 period: 1960s
@@ -1137,7 +1139,8 @@ country: Spain]]></description>
             <link>https://stoop.jp/collection/72328</link>
             <guid>https://stoop.jp/collection/72328</guid>
             <pubDate>Thu, 15 Oct 2026 17:57:24 GMT</pubDate>
-            <description><![CDATA[creator: Sori Yanagi
+            <description><![CDATA[genre: TABLEWARE
+creator: Sori Yanagi
 focus_on: Japanese Design Meets Spanish Design
 genre2: Japanese Modern Design, Mid-Century Modern, Vintage
 period: 1940s
@@ -1149,7 +1152,8 @@ country: Japan]]></description>
             <link>https://stoop.jp/collection/71849</link>
             <guid>https://stoop.jp/collection/71849</guid>
             <pubDate>Thu, 15 Oct 2026 17:48:45 GMT</pubDate>
-            <description><![CDATA[focus_on: Japanese Design Meets Spanish Design
+            <description><![CDATA[genre: LIGHTING, TABLE LAMP
+focus_on: Japanese Design Meets Spanish Design
 genre2: Japanese Modern Design, Vintage
 period: 1970s
 country: Japan]]></description>
