@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Mon, 28 Dec 2026 01:09:51 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 08:11:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -174,17 +174,6 @@ country: Italy]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-045711.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Wall Mirror in Glass and Wood]]></title>
-            <link>https://stoop.jp/collection/81641</link>
-            <guid>https://stoop.jp/collection/81641</guid>
-            <pubDate>Mon, 30 Nov 2026 22:16:48 GMT</pubDate>
-            <description><![CDATA[genre: DECOR, MIRROR
-genre2: Mid-Century Modern, Vintage
-period: 1960s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/5.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Cansado Bench by Charlotte Perriand for Steph Simon in Fabric , Mahogany and Steel]]></title>
             <link>https://stoop.jp/collection/82111</link>
             <guid>https://stoop.jp/collection/82111</guid>
@@ -217,18 +206,6 @@ genre2: Vintage
 period: 1970s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/13.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Two Become One Sculpture by Louise Hederström for IKEA in Metal]]></title>
-            <link>https://stoop.jp/collection/82078</link>
-            <guid>https://stoop.jp/collection/82078</guid>
-            <pubDate>Mon, 30 Nov 2026 21:59:30 GMT</pubDate>
-            <description><![CDATA[genre: DECOR, OBJECT
-maker: IKEA
-genre2: Vintage
-period: 1990s
-country: Sweden]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-17.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Dining Table by John McGuire in Glass and Bamboo]]></title>
@@ -290,17 +267,6 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/14.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Side Table in Glass and Bamboo]]></title>
-            <link>https://stoop.jp/collection/81737</link>
-            <guid>https://stoop.jp/collection/81737</guid>
-            <pubDate>Mon, 30 Nov 2026 21:11:51 GMT</pubDate>
-            <description><![CDATA[genre: SIDE TABLE, TABLE
-genre2: Vintage
-period: 1970s
-country: United States]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0023_20261201-NEW-main-0457103.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Sideboard by Edward Wormley for Dunbar in Wood]]></title>
             <link>https://stoop.jp/collection/81617</link>
             <guid>https://stoop.jp/collection/81617</guid>
@@ -310,17 +276,6 @@ genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0008_20261201-NEW-main-0789.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Candle Stand by Ehlén Johansson for IKEA in Brass and Stone]]></title>
-            <link>https://stoop.jp/collection/82107</link>
-            <guid>https://stoop.jp/collection/82107</guid>
-            <pubDate>Mon, 30 Nov 2026 20:48:15 GMT</pubDate>
-            <description><![CDATA[genre: DECOR, OBJECT, TABLEWARE
-genre2: Vintage
-period: 1980s
-country: Sweden]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-18.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Floor Lamp in Steel , Brass and Aluminum]]></title>
@@ -536,17 +491,6 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0032_20261201-NEW-main-02971.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Coffee Table in Glass and Wood]]></title>
-            <link>https://stoop.jp/collection/81707</link>
-            <guid>https://stoop.jp/collection/81707</guid>
-            <pubDate>Mon, 30 Nov 2026 18:42:21 GMT</pubDate>
-            <description><![CDATA[genre: COFFEE TABLE, TABLE
-genre2: Mid-Century Modern, Vintage
-period: 1960s
-country: Denmark]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/113.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Pendant Lamp in Brass]]></title>
             <link>https://stoop.jp/collection/81633</link>
             <guid>https://stoop.jp/collection/81633</guid>
@@ -735,7 +679,7 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1201main_0013_20261201-NEW-main-0619.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Fil 1991 Table Lamp by Alvaro Siza for Mobles 114 in Steel]]></title>
+            <title><![CDATA[Fil 1991 Table Lamp by Álvaro Siza for Mobles 114 in Steel]]></title>
             <link>https://stoop.jp/collection/81919</link>
             <guid>https://stoop.jp/collection/81919</guid>
             <pubDate>Mon, 30 Nov 2026 16:02:23 GMT</pubDate>
@@ -829,17 +773,6 @@ genre2: New Edition, Spanish Modern Design
 period: 1990s
 country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/2.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Tray in Metal and Wood]]></title>
-            <link>https://stoop.jp/collection/82102</link>
-            <guid>https://stoop.jp/collection/82102</guid>
-            <pubDate>Mon, 30 Nov 2026 00:23:11 GMT</pubDate>
-            <description><![CDATA[genre: TABLEWARE
-genre2: Vintage
-period: 1970s
-country: Spain]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/11/1-26.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[Kono Coffee Table by Lella and Massimo Vignelli for Casigliani in Marble , Copper and Glass]]></title>
@@ -946,7 +879,8 @@ country: Japan]]></description>
             <link>https://stoop.jp/collection/76278</link>
             <guid>https://stoop.jp/collection/76278</guid>
             <pubDate>Thu, 15 Oct 2026 22:00:37 GMT</pubDate>
-            <description><![CDATA[focus_on: Japanese Design Meets Spanish Design
+            <description><![CDATA[genre: FLOOR LAMP, LIGHTING
+focus_on: Japanese Design Meets Spanish Design
 genre2: Mid-Century Modern, Spanish Modern Design, Vintage
 period: 1960s
 country: Spain]]></description>
@@ -1025,19 +959,6 @@ country: Spain]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-47.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Side Table by Ubunji Kidokoro for Chikkosha in Wood]]></title>
-            <link>https://stoop.jp/collection/79155</link>
-            <guid>https://stoop.jp/collection/79155</guid>
-            <pubDate>Thu, 15 Oct 2026 19:52:22 GMT</pubDate>
-            <description><![CDATA[genre: SIDE TABLE, TABLE
-creator: Ubunji Kidokoro
-focus_on: Japanese Design Meets Spanish Design
-genre2: Japanese Modern Design, Mid-Century Modern, Vintage
-period: 1930s
-country: Japan]]></description>
-            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/j13.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Osaka Stools by Kazuyo Sejima Associates (KSA) in Aluminum]]></title>
             <link>https://stoop.jp/collection/79540</link>
             <guid>https://stoop.jp/collection/79540</guid>
@@ -1054,7 +975,8 @@ country: Japan]]></description>
             <link>https://stoop.jp/collection/79344</link>
             <guid>https://stoop.jp/collection/79344</guid>
             <pubDate>Thu, 15 Oct 2026 19:32:17 GMT</pubDate>
-            <description><![CDATA[creator: Ubunji Kidokoro
+            <description><![CDATA[genre: BENCH, SEATING
+creator: Ubunji Kidokoro
 focus_on: Japanese Design Meets Spanish Design
 genre2: Japanese Modern Design, Mid-Century Modern, Vintage
 period: 1930s
@@ -1074,15 +996,16 @@ country: United States]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/j19.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[Koisu Side Chair by Junzo Sakakura in Wood]]></title>
+            <title><![CDATA[Koisu Side Chair by Junzo Sakakura for Tendo Mokko in Wood]]></title>
             <link>https://stoop.jp/collection/79330</link>
             <guid>https://stoop.jp/collection/79330</guid>
             <pubDate>Thu, 15 Oct 2026 19:24:46 GMT</pubDate>
             <description><![CDATA[genre: CHAIR, SEATING
+maker: Tendo Mokko
 creator: Junzo Sakakura
-focus_on: Japanese Design Meets Spanish Design
+focus_on: Japanese Design Meets Spanish Design, Permanent Exhibition "Chair"
 genre2: Japanese Modern Design, Mid-Century Modern, Vintage
-period: 1960s
+period: 1950s
 country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/j162.jpg" length="0" type="image/jpg"/>
         </item>
@@ -1182,6 +1105,91 @@ genre2: Japanese Modern Design, Mid-Century Modern, Vintage
 period: 1950s
 country: Japan]]></description>
             <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/sj02.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Model 871 ArmChair by Gregorio Vicente Cortes for H Muebles in Oak Wood , Leather and Rush Seat]]></title>
+            <link>https://stoop.jp/collection/76202</link>
+            <guid>https://stoop.jp/collection/76202</guid>
+            <pubDate>Thu, 15 Oct 2026 16:25:44 GMT</pubDate>
+            <description><![CDATA[genre: CHAIR, SEATING
+focus_on: Japanese Design Meets Spanish Design
+genre2: Mid-Century Modern, Spanish Modern Design, Vintage
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/202609287222.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Pendant Lamp in Wood and Plastic]]></title>
+            <link>https://stoop.jp/collection/76416</link>
+            <guid>https://stoop.jp/collection/76416</guid>
+            <pubDate>Thu, 15 Oct 2026 15:52:47 GMT</pubDate>
+            <description><![CDATA[focus_on: Japanese Design Meets Spanish Design
+genre2: Mid-Century Modern, Vintage
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/1013.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[TMC Floor Lamp by Miguel Milá for Polinax in Chrome , Steel and Plastic]]></title>
+            <link>https://stoop.jp/collection/76234</link>
+            <guid>https://stoop.jp/collection/76234</guid>
+            <pubDate>Thu, 15 Oct 2026 15:16:37 GMT</pubDate>
+            <description><![CDATA[genre: FLOOR LAMP, LIGHTING
+creator: Miguel Milá
+focus_on: Japanese Design Meets Spanish Design
+genre2: Mid-Century Modern, Spanish Modern Design, Vintage
+period: 1960s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/20260928-58.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Conoid Lounge Chair by George Nakashima in Walnut]]></title>
+            <link>https://stoop.jp/collection/76260</link>
+            <guid>https://stoop.jp/collection/76260</guid>
+            <pubDate>Thu, 15 Oct 2026 15:00:22 GMT</pubDate>
+            <description><![CDATA[creator: George Nakashima
+focus_on: Japanese Design Meets Spanish Design
+genre2: American Modern Design, Mid-Century Modern, Vintage
+period: 1970s
+country: United States]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/130-223.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Rabbit Chair by Kazuyo Sejima and Ryue Nishizawa / SANAA (SANAA) in Aluminum]]></title>
+            <link>https://stoop.jp/collection/79539</link>
+            <guid>https://stoop.jp/collection/79539</guid>
+            <pubDate>Thu, 15 Oct 2026 14:04:05 GMT</pubDate>
+            <description><![CDATA[creator: SANAA
+focus_on: Japanese Design Meets Spanish Design
+genre2: Minimal & Postmodern
+period: 2000s
+country: Japan]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/ja002.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[CN114 Green Rock Stool by George Nakashima for Sakura Seisakusho in Solid walnut and Leather]]></title>
+            <link>https://stoop.jp/collection/79324</link>
+            <guid>https://stoop.jp/collection/79324</guid>
+            <pubDate>Thu, 15 Oct 2026 13:21:45 GMT</pubDate>
+            <description><![CDATA[genre: SEATING, STOOL
+creator: George Nakashima
+focus_on: Japanese Design Meets Spanish Design
+genre2: American Modern Design, Vintage
+period: 1970s
+country: United States]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/10/j15.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Sèrie R Wall Unit by Jordi Casablancas for Mobles i Decoració Casablancas in Oak]]></title>
+            <link>https://stoop.jp/collection/76188</link>
+            <guid>https://stoop.jp/collection/76188</guid>
+            <pubDate>Thu, 15 Oct 2026 13:18:42 GMT</pubDate>
+            <description><![CDATA[creator: Jordi Casablancas
+focus_on: Japanese Design Meets Spanish Design
+genre2: Spanish Modern Design, Vintage
+period: 1970s
+country: Spain]]></description>
+            <enclosure url="https://stoop.jp/wp-content/uploads/2026/09/022.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
