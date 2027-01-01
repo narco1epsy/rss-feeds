@@ -18,6 +18,16 @@ on:
 permissions:
   contents: write
 
+# gh-pages へのpushの衝突と、ショップへの同時アクセスを防ぐ。実行中のものは止めずに待つ
+concurrency:
+  group: update-rss
+  cancel-in-progress: false
+
+# bash を明示すると -e と pipefail が付き、途中で失敗したらそのステップが止まる
+defaults:
+  run:
+    shell: bash
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,16 +39,12 @@ jobs:
         with:
           node-version: '24'
           cache: 'npm'
-          cache-dependency-path: 'package-lock.json'
 
-      - run: npm ci
+      - run: npm ci --omit=dev
 
       # 前回のフィードを docs に置く。日付の引き継ぎと、取得失敗時の維持に使う
       - name: Restore previous feeds
-        shell: bash
         run: |
-          set -e
-
           mkdir -p docs
 
           # 終了コード 2 はブランチがない場合 (初回)。通信エラーなら公開せずに止める
@@ -50,8 +56,8 @@ jobs:
             exit "$status"
           fi
 
-          git fetch --depth=1 origin gh-pages
-          git archive FETCH_HEAD | tar -x -C docs
+          git fetch --depth=1 origin +gh-pages:refs/remotes/origin/gh-pages
+          git archive origin/gh-pages | tar -x -C docs
 
           # 対応するスクレイパーがなくなったフィードは引き継がない
           for xml in docs/*.xml; do
@@ -65,49 +71,41 @@ jobs:
       # 失敗が何日も続いたショップがあれば run.js が失敗する。公開を先に済ませるため、ここでは止めない
       - name: Run scrapers
         id: scrape
-        shell: bash
         run: |
           failed=0
           node run.js || failed=1
           echo "failed=${failed}" >> "$GITHUB_OUTPUT"
 
+      # 復元した時点の gh-pages を別フォルダに開き、中身を入れ替える
       - name: Publish to gh-pages root
-        shell: bash
         run: |
-          set -e
+          site="$RUNNER_TEMP/site"
+          if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
+            git worktree add -B gh-pages "$site" origin/gh-pages
+            git -C "$site" rm -rq --ignore-unmatch .
+          else
+            git worktree add --orphan -b gh-pages "$site"
+          fi
+
+          cp docs/*.xml "$site/"
+          touch "$site/.nojekyll"
+          # 連続失敗の開始時刻。次回の実行に引き継ぐ
+          [ ! -e docs/failures.json ] || cp docs/failures.json "$site/"
+
+          cd "$site"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
 
           git config user.name "GitHub Actions"
           git config user.email "actions@github.com"
-
-          mkdir -p "$RUNNER_TEMP/rss"
-          find docs -maxdepth 1 -name '*.xml' -exec cp {} "$RUNNER_TEMP/rss/" \;
-          # 連続失敗の開始時刻。次回の実行に引き継ぐ
-          [ ! -e docs/failures.json ] || cp docs/failures.json "$RUNNER_TEMP/rss/"
-          touch "$RUNNER_TEMP/rss/.nojekyll"
-
-          git fetch origin gh-pages || true
-
-          if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
-            git checkout -B gh-pages origin/gh-pages
-          else
-            git checkout --orphan gh-pages
-          fi
-
-          find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
-
-          cp "$RUNNER_TEMP/rss"/*.xml ./
-          cp "$RUNNER_TEMP/rss/.nojekyll" ./
-          [ ! -e "$RUNNER_TEMP/rss/failures.json" ] || cp "$RUNNER_TEMP/rss/failures.json" ./
-
-          git add -A .
-
-          if ! git diff --cached --quiet; then
-            git commit -m "Update RSS feeds: $(date +'%Y-%m-%d %H:%M')"
-            git push origin gh-pages
-          fi
+          git commit -m "Update RSS feeds: $(date +'%Y-%m-%d %H:%M')"
+          git push origin gh-pages
 
       - name: Finalize status
-        if: ${{ always() && steps.scrape.outputs.failed == '1' }}
+        if: steps.scrape.outputs.failed == '1'
         run: |
-          echo "Some scrapers have been failing for days. See Annotations."
+          echo "run.js failed. See annotations and the log of 'Run scrapers'."
           exit 1
