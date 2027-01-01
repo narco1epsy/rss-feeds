@@ -6,6 +6,11 @@ on:
 permissions:
   contents: read
 
+# 同じPRに続けてpushしたら、古いほうの実行は止める
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -17,7 +22,6 @@ jobs:
         with:
           node-version: '24'
           cache: 'npm'
-          cache-dependency-path: 'package-lock.json'
 
       - run: npm ci
       - run: npm run lint
