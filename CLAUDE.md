@@ -39,7 +39,7 @@
 
 ## 守ること
 
-- **検証で本物の `gh-pages` にpushしない。** 公開処理の確認には `test/publish.test.js` を使う。このテストは `scrape.yaml` の各ステップを、一時フォルダのbareリポジトリに対して実行する。手元で公開ステップを直接実行しない(作業ツリーのファイルも消える)
+- **検証で本物の `gh-pages` にpushしない。** 公開処理の確認には `test/publish.test.js` を使う。このテストは `scrape.yaml` の各ステップを、一時フォルダのbareリポジトリに対して実行する。手元で公開ステップを直接実行しない
 - `scrape.yaml` の「Restore previous feeds」「Run scrapers」「Publish to gh-pages root」は、テストが名前で探す。名前を変えるときはテストも直す。中に `${{ }}` は書かない
 - テストで本物のサイトに接続しない。`fetch` は差し替える
 - テストファイルは `test/<対象>.test.js` とする。`test` で始まる `.js` は手元用として `.gitignore` で除外しているため、コミットされない
