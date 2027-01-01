@@ -22,6 +22,9 @@ const IMAGE_TYPES = {
 // RSS の enclosure は type が必須。拡張子がない、または不明なら、最も多い JPEG とみなす
 const DEFAULT_IMAGE_TYPE = 'image/jpeg';
 
+// 一覧から外れた商品は、フィード全体がこの件数になるまで残す。一覧にある商品は、超えていても削らない
+const FEED_LIMIT = 150;
+
 export function createFeed({ title, link }) {
     return new Feed({
         title,
@@ -68,27 +71,70 @@ function assertValidXml(xml, fileName) {
     }
 }
 
+function parseItem($, el) {
+    const child = (name) => $(el).children(name);
+    const enclosure = child('enclosure');
+    return {
+        title: child('title').text(),
+        link: child('link').text(),
+        id: child('guid').text(),
+        date: normalizeDate(child('pubDate').text()),
+        description: child('description').text(),
+        content: child('content\\:encoded').text() || undefined,
+        image: enclosure.length
+            ? { url: enclosure.attr('url'), type: enclosure.attr('type') }
+            : undefined,
+    };
+}
+
 async function readPreviousFeed(filePath) {
     let xml;
     try {
         xml = await fs.readFile(filePath, 'utf-8');
     } catch (err) {
-        if (err.code === 'ENOENT') return { xml: '', updated: undefined, dates: new Map() };
+        if (err.code === 'ENOENT') return { xml: '', updated: undefined, items: [] };
         throw err;
     }
 
     const $ = cheerio.load(xml, { xml: true });
-    const dates = new Map();
-    $('item').each((_, el) => {
-        const date = normalizeDate($(el).children('pubDate').text());
-        if (date) dates.set($(el).children('guid').text(), date);
-    });
-    return { xml, updated: normalizeDate($('channel > lastBuildDate').text()), dates };
+    const items = $('item')
+        .toArray()
+        .map((el) => parseItem($, el))
+        .filter(({ id, date }) => id && date);
+    return { xml, updated: normalizeDate($('channel > lastBuildDate').text()), items };
+}
+
+/** 前回のフィードに載っている商品のURL。一覧から外れて残している商品も含む */
+export async function readKnownLinks(docsDir, fileName) {
+    const { items } = await readPreviousFeed(path.join(docsDir, fileName));
+    return new Set(items.map(({ id }) => id));
+}
+
+// 既知の商品がすべて前にある新顔は、削除された商品の分だけ繰り上がった古い商品とみなし、
+// 直前の既知の商品の日付を付ける。一覧の途中に現れた商品は、登録順に並ぶ店で
+// 後から公開されたものなので、新着として扱う
+function fillDates(items, previousItems, now) {
+    const dates = new Map(previousItems.map(({ id, date }) => [id, date]));
+    const lastKnown = items.findLastIndex(({ id }) => dates.has(id));
+    for (const item of items) item.date ??= dates.get(item.id);
+
+    const oldDate = items[lastKnown]?.date ?? now;
+    for (const [i, item] of items.entries()) {
+        item.date ??= i > lastKnown ? oldDate : now;
+    }
+}
+
+// 前回のフィードは「一覧の商品、外れた商品(新しく外れた順)」の並びなので、後ろほど先に消える
+function keepDelistedItems(feed, previousItems) {
+    const listed = new Set(feed.items.map(({ id }) => id));
+    previousItems
+        .filter(({ id }) => !listed.has(id))
+        .slice(0, Math.max(0, FEED_LIMIT - feed.items.length))
+        .forEach((item) => feed.addItem(item));
 }
 
 export async function writeFeed(docsDir, fileName, feed) {
-    const count = feed.items.length;
-    if (count === 0) {
+    if (feed.items.length === 0) {
         throw new Error(`商品が0件のため ${fileName} を更新しません`);
     }
 
@@ -96,9 +142,8 @@ export async function writeFeed(docsDir, fileName, feed) {
     const previous = await readPreviousFeed(outPath);
     const now = new Date();
 
-    for (const item of feed.items) {
-        item.date ??= previous.dates.get(item.id) ?? now;
-    }
+    fillDates(feed.items, previous.items, now);
+    keepDelistedItems(feed, previous.items);
 
     // 前回と同じ更新日時で出力して一致すれば、中身は変わっていない
     feed.options.updated = previous.updated ?? now;
@@ -112,6 +157,6 @@ export async function writeFeed(docsDir, fileName, feed) {
 
     await fs.mkdir(path.dirname(outPath), { recursive: true });
     await fs.writeFile(outPath, xml, 'utf-8');
-    console.log(`✅ ${count}件 → ${outPath}`);
+    console.log(`✅ ${feed.items.length}件 → ${outPath}`);
     return outPath;
 }

@@ -168,3 +168,47 @@ test('店を指定すると、その店だけを実行し、記録には触れ�
     assert.deepEqual(await feeds(), ['a.xml']);
     await assert.rejects(fs.access(failuresPath), { code: 'ENOENT' });
 });
+
+test('BASE: 24件を超える追加も、上限ページ内ならすべてフィードに載る', async (t) => {
+    const lib = new URL('../scrapers/lib/scrapeBaseShop.js', import.meta.url).href;
+    const { options } = await setup(t, {
+        base: `
+import { defineBaseShop } from '${lib}';
+export default defineBaseShop({
+    title: 'BASE', siteUrl: 'https://base.example', feedFile: 'base.xml', pageInterval: 0,
+});`,
+    });
+    let newest = 30;
+    t.mock.method(globalThis, 'fetch', async (url) => {
+        const page = Number(/load_items\/(\d+)/.exec(url)[1]);
+        const ids = Array.from({ length: newest }, (_, i) => newest - i);
+        return Response.json(
+            ids
+                .slice((page - 1) * 24, page * 24)
+                .map((id) => ({ title: `商品${id}`, url: `https://base.example/items/${id}` }))
+        );
+    });
+    const read = async () => {
+        const xml = await fs.readFile(path.join(options.docsDir, 'base.xml'), 'utf-8');
+        return [...xml.matchAll(/<guid[^>]*>.*?\/items\/(\d+)<[\s\S]*?<pubDate>(.*?)</g)].map(
+            ([, id, date]) => ({ id: Number(id), date: new Date(date).getTime() })
+        );
+    };
+    t.mock.timers.enable({ apis: ['Date'], now: START });
+    assert.equal(await runAll(options), true);
+    assert.equal((await read()).length, 24); // 30〜7
+
+    newest = 100; // 70件の追加
+    const later = START.getTime() + DAY_MS;
+    t.mock.timers.setTime(later);
+    assert.equal(await runAll(options), true);
+
+    const items = await read();
+    assert.deepEqual(
+        items.filter(({ date }) => date === later).map(({ id }) => id),
+        Array.from({ length: 70 }, (_, i) => 100 - i)
+    );
+    // 3ページ目(52〜29)で前回の商品に届く。一覧から外れた 28〜7 も残る
+    assert.equal(items.length, 94);
+    assert.ok(items.filter(({ id }) => id <= 30).every(({ date }) => date === START.getTime()));
+});
