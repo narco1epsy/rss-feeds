@@ -45,18 +45,15 @@ export function defineWixStore({ title, shopUrl, siteUrl, feedFile }) {
         async fetchItems() {
             const html = await fetchText(shopUrl);
             const rawProducts = extractWixProducts(html);
-            const seen = new Set();
 
-            return rawProducts
-                .map((p) => ({
-                    title: normalizeText(p.name),
-                    link: `${siteUrl}/product-page/${p.urlPart}`,
-                    image: p.media?.[0]?.fullUrl ?? undefined,
-                    description: normalizeText(
-                        p.isInStock === false ? 'SOLD OUT' : (p.formattedPrice ?? '')
-                    ),
-                }))
-                .filter(({ link }) => !seen.has(link) && seen.add(link));
+            return rawProducts.map((p) => ({
+                title: normalizeText(p.name),
+                link: `${siteUrl}/product-page/${p.urlPart}`,
+                image: p.media?.[0]?.fullUrl ?? undefined,
+                description: normalizeText(
+                    p.isInStock === false ? 'SOLD OUT' : (p.formattedPrice ?? '')
+                ),
+            }));
         },
     };
 }

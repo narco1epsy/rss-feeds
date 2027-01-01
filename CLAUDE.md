@@ -18,7 +18,7 @@
 - `scrapers/*.js`: ショップごとのスクレイパー。1ファイルが1フィードに対応し、ショップ情報と `fetchItems` を default export する
 - `scrapers/lib/`: 共通処理
   - `runner.js`: 並列実行、失敗の集計と記録。BASEのショップは同時にアクセスせず、間隔を空ける
-  - `feedBuilder.js`: 取得した商品からのフィードの組み立て
+  - `feedBuilder.js`: 取得した商品からのフィードの組み立て。商品名の空白の整理、重複の除去、商品名やURLのない商品と不正な画像URLの除外もここで行い、除いたら警告する
   - `previousFeed.js`: 前回のフィードの読み込み、日付の引き継ぎ、一覧から外れた商品の保持(全体で150件まで)
   - `feedWriter.js`: 前回のフィードとの統合、検証、書き出し
   - `httpClient.js`: タイムアウトとリトライ付きの通信
@@ -76,7 +76,8 @@ URLを渡されたら、コードを書く前に必ず次の順で調べる。
 - ES Modulesで書き、`{ title, link, feedFile, fetchItems }` を default export する。`fetchItems` は商品の配列を、ショップの一覧と同じ順で返す。引数の `knownLinks`(前回のフィードにある商品URLのSet)と `warn`(失敗にせず警告を出す関数)は、複数ページを取得するときに使う。import しただけで通信しないようにする
 - BASE、Wix、WordPressのショップでは `scrapers/lib/` の共通スクレイパーを使う
 - 通信は `httpClient.js` を通す。フィードの作成と書き出しは `runner.js` が行う
-- 商品名、商品URL、画像URLを必ず取得する
+- 商品名、商品URL、画像URLを必ず取得する。URLは絶対URLにする(`normalizeUrl`)
+- 重複の除去や、商品名やURLが空の商品の除外は `feedBuilder.js` に任せる。スクレイパーで黙って捨てると、セレクタが壊れても気づけない
 - `title` には商品名だけを入れる
 - `description` には、価格や在庫など一覧から取れる情報をまとめる。画像URLは `image` に渡す
 - 日付は、ショップから取れるときだけ `date` に渡す。なければ `writeFeed` が初めて見つけた日付を補い、次回以降も引き継ぐ。既知の商品より後ろに初めて現れた商品は、繰り上がった古い商品とみなし、直前の既知の商品の日付を付ける

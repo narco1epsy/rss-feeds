@@ -1,6 +1,6 @@
 import path from 'node:path';
 import { Feed } from 'feed';
-import { stripInvalidXmlChars } from './normalize.js';
+import { normalizeText, normalizeUrl, stripInvalidXmlChars } from './normalize.js';
 
 const IMAGE_TYPES = {
     jpg: 'image/jpeg',
@@ -33,13 +33,28 @@ function buildImage(url) {
     return { url, type: IMAGE_TYPES[ext] ?? DEFAULT_IMAGE_TYPE };
 }
 
-export function addFeedItems(feed, items) {
+/**
+ * 商品をフィードに加える。商品名の空白の整理、重複の除去、使えない値の除外は、ここでまとめて行う。
+ * セレクタなどが一部だけ壊れたときに気づけるよう、除いたものがあれば warn で知らせる
+ */
+export function addFeedItems(feed, items, warn = console.warn) {
+    const seen = new Set();
+    const incomplete = [];
+    const badImages = [];
+
     for (const item of items) {
-        const title = stripInvalidXmlChars(item?.title);
+        const title = normalizeText(stripInvalidXmlChars(item?.title));
         const link = stripInvalidXmlChars(item?.link);
-        if (!title || !link) continue;
+        if (!title || !link) {
+            incomplete.push({ title, link });
+            continue;
+        }
+        if (seen.has(link)) continue;
+        seen.add(link);
 
         const image = stripInvalidXmlChars(item.image);
+        const validImage = normalizeUrl(image) !== '';
+        if (image && !validImage) badImages.push({ link, image: image.slice(0, 100) });
 
         feed.addItem({
             title,
@@ -48,9 +63,15 @@ export function addFeedItems(feed, items) {
             id: link,
             description: stripInvalidXmlChars(item.description),
             content: stripInvalidXmlChars(item.content) || undefined,
-            image: image ? buildImage(image) : undefined,
+            image: validImage ? buildImage(image) : undefined,
         });
     }
 
+    if (incomplete.length > 0) {
+        warn(`商品名かURLのない商品を${incomplete.length}件除きました`, incomplete.slice(0, 3));
+    }
+    if (badImages.length > 0) {
+        warn(`画像URLが不正な商品が${badImages.length}件あります`, badImages.slice(0, 3));
+    }
     return feed;
 }

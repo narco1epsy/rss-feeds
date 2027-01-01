@@ -26,7 +26,11 @@ async function setup(t) {
         read: () => fs.readFile(outPath, 'utf-8'),
         write: (items) => {
             const feed = createFeed({ title: 'SHOP', link: 'https://shop.example' });
-            return writeFeed(docsDir, FEED_FILE, addFeedItems(feed, items));
+            return writeFeed(
+                docsDir,
+                FEED_FILE,
+                addFeedItems(feed, items, () => {})
+            );
         },
     };
 }
