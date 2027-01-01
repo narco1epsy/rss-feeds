@@ -8,6 +8,9 @@ on:
       - main
     paths:
       - 'scrapers/*.js'
+      - 'scrapers/lib/**'
+      - 'package.json'
+      - 'package-lock.json'
       - '.github/workflows/scrape.yaml'
   workflow_dispatch:
 

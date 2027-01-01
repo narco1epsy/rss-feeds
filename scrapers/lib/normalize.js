@@ -4,6 +4,14 @@ export function normalizeText(text = '') {
     return String(text).replace(/\s+/g, ' ').trim();
 }
 
+// XML 1.0 で使えない文字 (タブと改行以外の制御文字、対になっていないサロゲートなど) を取り除く
+export function stripInvalidXmlChars(text) {
+    return String(text ?? '').replace(
+        /[^\t\n\r\u{20}-\u{D7FF}\u{E000}-\u{FFFD}\u{10000}-\u{10FFFF}]/gu,
+        ''
+    );
+}
+
 export function normalizeUrl(rawUrl, baseUrl) {
     if (!rawUrl) return '';
     try {
