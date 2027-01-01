@@ -101,9 +101,9 @@ jobs:
           git config user.name "GitHub Actions"
           git config user.email "actions@github.com"
 
-          mkdir -p /tmp/rss
-          find docs -maxdepth 1 -name '*.xml' -exec cp {} /tmp/rss/ \;
-          touch /tmp/rss/.nojekyll
+          mkdir -p "$RUNNER_TEMP/rss"
+          find docs -maxdepth 1 -name '*.xml' -exec cp {} "$RUNNER_TEMP/rss/" \;
+          touch "$RUNNER_TEMP/rss/.nojekyll"
 
           git fetch origin gh-pages || true
 
@@ -115,8 +115,8 @@ jobs:
 
           find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
 
-          cp /tmp/rss/*.xml ./
-          cp /tmp/rss/.nojekyll ./
+          cp "$RUNNER_TEMP/rss"/*.xml ./
+          cp "$RUNNER_TEMP/rss/.nojekyll" ./
 
           git add -A .
 
