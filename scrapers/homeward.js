@@ -15,11 +15,7 @@ async function fetchItems() {
         const a = $(el).find('div.item_image a').first();
         const rawHref = a.attr('href') || '';
         const link = normalizeUrl(rawHref, SITE_URL);
-        if (!link) return;
-
         const title = normalizeText($(el).find('h3 a').text());
-        if (!title) return;
-
         const image = normalizeUrl($(el).find('div.item_image img').attr('src') || '', SITE_URL);
 
         const priceEl = $(el).find('span[id^="price02_default"]').first();

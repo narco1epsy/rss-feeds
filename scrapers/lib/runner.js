@@ -3,8 +3,10 @@ import path from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { pathToFileURL } from 'node:url';
 import { inspect } from 'node:util';
-import { addFeedItems, createFeed, readKnownLinks, writeFeed } from './feedWriter.js';
+import { addFeedItems, createFeed } from './feedBuilder.js';
+import { writeFeed } from './feedWriter.js';
 import { normalizeDate } from './normalize.js';
+import { readKnownLinks } from './previousFeed.js';
 
 const CONCURRENCY = 4;
 const GROUP_INTERVAL_MS = 2000; // 同じ accessGroup のショップへ続けてアクセスするときの間隔
@@ -33,13 +35,14 @@ async function loadScraper(scrapersDir, name) {
 async function runShop({ name, shop, error }, docsDir) {
     try {
         if (error) throw error;
+        // 失敗にはせず、取れた分を配信するときの警告
+        const warn = (title, detail) => report('warning', name, title, detail);
         const feed = createFeed({ title: shop.title, link: shop.link });
         const items = await shop.fetchItems({
             knownLinks: await readKnownLinks(docsDir, shop.feedFile),
-            // 失敗にはせず、取れた分を配信するときの警告
-            warn: (title, detail) => report('warning', name, title, detail),
+            warn,
         });
-        addFeedItems(feed, items);
+        addFeedItems(feed, items, warn);
         await writeFeed(docsDir, shop.feedFile, feed);
         return { name };
     } catch (error) {

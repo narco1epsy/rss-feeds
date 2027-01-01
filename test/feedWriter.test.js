@@ -3,7 +3,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { test } from 'node:test';
 import * as cheerio from 'cheerio';
-import { addFeedItems, createFeed, writeFeed } from '../scrapers/lib/feedWriter.js';
+import { addFeedItems, createFeed } from '../scrapers/lib/feedBuilder.js';
+import { writeFeed } from '../scrapers/lib/feedWriter.js';
 import { makeTempDir } from './helpers.js';
 
 const FEED_FILE = 'shop.xml';
@@ -25,7 +26,11 @@ async function setup(t) {
         read: () => fs.readFile(outPath, 'utf-8'),
         write: (items) => {
             const feed = createFeed({ title: 'SHOP', link: 'https://shop.example' });
-            return writeFeed(docsDir, FEED_FILE, addFeedItems(feed, items));
+            return writeFeed(
+                docsDir,
+                FEED_FILE,
+                addFeedItems(feed, items, () => {})
+            );
         },
     };
 }

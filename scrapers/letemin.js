@@ -22,7 +22,10 @@ async function fetchItems() {
             .filter(Boolean)
             .pop();
         const rawSrc = imgEl.attr('src') ?? '';
-        const image = lastSrcset ?? rawSrc.replace(/-\d+x\d+(\.\w+)$/, '$1');
+        const image = normalizeUrl(
+            lastSrcset ?? rawSrc.replace(/-\d+x\d+(\.\w+)$/, '$1'),
+            SHOP_URL
+        );
         const title = normalizeText(figure.find('figcaption p').eq(0).text());
         const priceText = normalizeText(figure.find('figcaption p').eq(1).text());
 
