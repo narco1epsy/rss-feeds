@@ -1,7 +1,7 @@
 import * as cheerio from 'cheerio';
 import { createFeed, addFeedItems, writeFeed } from './feedWriter.js';
 import { fetchJson } from './httpClient.js';
-import { stripHtml } from './normalize.js';
+import { normalizeDate, stripHtml } from './normalize.js';
 
 export function getFeaturedImage(item) {
     const media = item?._embedded?.['wp:featuredmedia']?.[0];
@@ -41,7 +41,7 @@ export async function runWordpressFeed({
     buildDescription = () => '',
     buildContent = () => undefined,
     mapLink = (item) => item?.link || '',
-    mapDate = (item) => new Date(item?.date || item?.modified || Date.now()),
+    mapDate = (item) => normalizeDate(item?.date || item?.modified),
 }) {
     const rows = await fetchJson(apiUrl, requestHeaders);
     const feed = createFeed({ title: shopName, link: siteUrl });

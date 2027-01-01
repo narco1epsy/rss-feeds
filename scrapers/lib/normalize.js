@@ -16,9 +16,9 @@ export function normalizeUrl(rawUrl, baseUrl) {
 }
 
 export function normalizeDate(value) {
-    if (!value) return new Date();
+    if (!value) return undefined;
     const d = new Date(value);
-    return isNaN(d.getTime()) ? new Date() : d;
+    return isNaN(d.getTime()) ? undefined : d;
 }
 
 export function stripHtml(html = '') {

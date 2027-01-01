@@ -28,6 +28,35 @@ jobs:
 
       - run: npm ci
 
+      # 前回のフィードを docs に置く。日付の引き継ぎと、取得失敗時の維持に使う
+      - name: Restore previous feeds
+        shell: bash
+        run: |
+          set -e
+
+          mkdir -p docs
+
+          # 終了コード 2 はブランチがない場合 (初回)。通信エラーなら公開せずに止める
+          status=0
+          git ls-remote --exit-code --heads origin gh-pages > /dev/null || status=$?
+          if [ "$status" -eq 2 ]; then
+            exit 0
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
+
+          git fetch --depth=1 origin gh-pages
+          git archive FETCH_HEAD | tar -x -C docs
+
+          # 対応するスクレイパーがなくなったフィードは引き継がない
+          for xml in docs/*.xml; do
+            [ -e "$xml" ] || continue
+            if ! grep -qF "'$(basename "$xml")'" scrapers/*.js; then
+              echo "Drop ${xml}"
+              rm "$xml"
+            fi
+          done
+
       - name: Run scrapers
         id: scrape
         shell: bash
