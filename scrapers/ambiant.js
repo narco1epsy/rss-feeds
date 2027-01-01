@@ -1,4 +1,3 @@
-import { createFeed, addFeedItems, writeFeed } from './lib/feedWriter.js';
 import { postGraphQL } from './lib/httpClient.js';
 import { normalizeText, normalizeDate } from './lib/normalize.js';
 
@@ -28,29 +27,33 @@ const QUERY = `{
   }
 }`;
 
-const data = await postGraphQL(API_URL, QUERY, STOREFRONT_TOKEN);
-const nodes = data?.collection?.products?.nodes ?? [];
+async function fetchItems() {
+    const data = await postGraphQL(API_URL, QUERY, STOREFRONT_TOKEN);
+    const nodes = data?.collection?.products?.nodes ?? [];
 
-const feed = createFeed({ title: SHOP_NAME, link: COLLECTION_URL });
+    return nodes.map((node) => {
+        const link = node.onlineStoreUrl ?? `${SITE_URL}/products/${node.handle}`;
+        const amount = node.priceRange?.minVariantPrice?.amount ?? '0';
+        const currencyCode = node.priceRange?.minVariantPrice?.currencyCode ?? 'JPY';
+        const price = `${Number(amount).toLocaleString('ja-JP')}${currencyCode}`;
+        const stock = node.availableForSale ? '在庫あり' : '売切れ';
+        const description = [normalizeText(node.description), `${price} / ${stock}`]
+            .filter(Boolean)
+            .join(' — ');
 
-const items = nodes.map((node) => {
-    const link = node.onlineStoreUrl ?? `${SITE_URL}/products/${node.handle}`;
-    const amount = node.priceRange?.minVariantPrice?.amount ?? '0';
-    const currencyCode = node.priceRange?.minVariantPrice?.currencyCode ?? 'JPY';
-    const price = `${Number(amount).toLocaleString('ja-JP')}${currencyCode}`;
-    const stock = node.availableForSale ? '在庫あり' : '売切れ';
-    const description = [normalizeText(node.description), `${price} / ${stock}`]
-        .filter(Boolean)
-        .join(' — ');
+        return {
+            title: normalizeText(node.title),
+            link,
+            date: normalizeDate(node.publishedAt),
+            description,
+            image: node.featuredImage?.url || undefined,
+        };
+    });
+}
 
-    return {
-        title: normalizeText(node.title),
-        link,
-        date: normalizeDate(node.publishedAt),
-        description,
-        image: node.featuredImage?.url || undefined,
-    };
-});
-
-addFeedItems(feed, items);
-await writeFeed(import.meta.url, 'ambiant.xml', feed);
+export default {
+    title: SHOP_NAME,
+    link: COLLECTION_URL,
+    feedFile: 'ambiant.xml',
+    fetchItems,
+};

@@ -1,12 +1,7 @@
-import { runBaseShopFeed } from './lib/scrapeBaseShop.js';
+import { defineBaseShop } from './lib/scrapeBaseShop.js';
 
-const SHOP_NAME = '偏集舎';
-const SITE_URL = 'https://henshusha.theshop.jp';
-
-await runBaseShopFeed({
-    metaUrl: import.meta.url,
-    shopName: SHOP_NAME,
-    siteUrl: SITE_URL,
-    apiUrl: `${SITE_URL}/load_items/1?response_type=json`,
+export default defineBaseShop({
+    title: '偏集舎',
+    siteUrl: 'https://henshusha.theshop.jp',
     feedFile: 'henshusha.xml',
 });

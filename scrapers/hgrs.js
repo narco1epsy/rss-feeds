@@ -1,8 +1,7 @@
-import { runWixStoreFeed } from './lib/scrapeWixStore.js';
+import { defineWixStore } from './lib/scrapeWixStore.js';
 
-await runWixStoreFeed({
-    metaUrl: import.meta.url,
-    shopName: 'higurashi',
+export default defineWixStore({
+    title: 'higurashi',
     shopUrl: 'https://www.hgrs.jp/online-shop',
     siteUrl: 'https://www.hgrs.jp',
     feedFile: 'hgrs.xml',

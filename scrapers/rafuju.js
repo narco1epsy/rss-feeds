@@ -1,12 +1,10 @@
 import * as cheerio from 'cheerio';
-import { createFeed, addFeedItems, writeFeed } from './lib/feedWriter.js';
 import { fetchText } from './lib/httpClient.js';
 import { normalizeText, normalizeUrl } from './lib/normalize.js';
 
 const SHOP_NAME = 'アンティーク家具ラフジュ工房';
 const SITE_URL = 'https://rafuju.jp';
 const LIST_URL = `${SITE_URL}/products/list.php?orderby=date&disp_number=200&pageno=1`;
-const FEED_FILE = 'rafuju.xml';
 
 function extractJsonLd(html) {
     const $ = cheerio.load(html);
@@ -31,7 +29,7 @@ function extractJsonLd(html) {
         try {
             return [tryParse(block)];
         } catch (error) {
-            console.warn('JSON.parse に失敗した block をスキップします:', error.message);
+            console.warn('rafuju: JSON.parse に失敗した block をスキップします:', error.message);
             return [];
         }
     });
@@ -43,34 +41,41 @@ function extractJsonLd(html) {
     return parsed;
 }
 
-const html = await fetchText(LIST_URL);
-const jsonLdList = extractJsonLd(html);
+async function fetchItems() {
+    const html = await fetchText(LIST_URL);
+    const jsonLdList = extractJsonLd(html);
 
-const items = jsonLdList
-    .filter((node) => node && !Array.isArray(node) && node['@type'] === 'ItemList')
-    .flatMap((node) => node.itemListElement ?? [])
-    .map((entry) => {
-        const product = entry?.item ?? {};
-        const offer = product?.offers ?? {};
-        const link = normalizeUrl(product?.url, LIST_URL);
-        const image = normalizeUrl(product?.image, LIST_URL);
-        const title = normalizeText(product?.name ?? product?.sku ?? '');
-        const price = offer?.price ? `¥${offer.price}` : '';
-        const condition = offer?.itemCondition
-            ? offer.itemCondition.replace('https://schema.org/', '')
-            : '';
-        const availability = offer?.availability
-            ? offer.availability.replace('https://schema.org/', '')
-            : '';
+    return jsonLdList
+        .filter((node) => node && !Array.isArray(node) && node['@type'] === 'ItemList')
+        .flatMap((node) => node.itemListElement ?? [])
+        .map((entry) => {
+            const product = entry?.item ?? {};
+            const offer = product?.offers ?? {};
+            const link = normalizeUrl(product?.url, LIST_URL);
+            const image = normalizeUrl(product?.image, LIST_URL);
+            const title = normalizeText(product?.name ?? product?.sku ?? '');
+            const price = offer?.price ? `¥${offer.price}` : '';
+            const condition = offer?.itemCondition
+                ? offer.itemCondition.replace('https://schema.org/', '')
+                : '';
+            const availability = offer?.availability
+                ? offer.availability.replace('https://schema.org/', '')
+                : '';
 
-        return {
-            title,
-            link,
-            description: [product?.sku, price, condition, availability].filter(Boolean).join(' / '),
-            image,
-        };
-    });
+            return {
+                title,
+                link,
+                description: [product?.sku, price, condition, availability]
+                    .filter(Boolean)
+                    .join(' / '),
+                image,
+            };
+        });
+}
 
-const feed = createFeed({ title: SHOP_NAME, link: SITE_URL });
-addFeedItems(feed, items);
-await writeFeed(import.meta.url, FEED_FILE, feed);
+export default {
+    title: SHOP_NAME,
+    link: SITE_URL,
+    feedFile: 'rafuju.xml',
+    fetchItems,
+};
