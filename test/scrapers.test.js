@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import { test } from 'node:test';
 import ambiant from '../scrapers/ambiant.js';
+import elephant from '../scrapers/elephant.js';
 import ideot from '../scrapers/ideot.js';
 import letemin from '../scrapers/letemin.js';
 import { defineBaseShop } from '../scrapers/lib/scrapeBaseShop.js';
@@ -151,4 +152,62 @@ test('ambiant: 200でも errors があれば失敗にする', async (t) => {
         Response.json({ errors: [{ message: 'bad query' }] })
     );
     await assert.rejects(ambiant.fetchItems(), /GraphQL errors: bad query/);
+});
+
+test('ambiant: 全ページを取得し、公開日の新しい順に並べる', async (t) => {
+    const pages = new Map([
+        [null, { ids: { a: '2026-12-26', b: '2026-05-01' }, next: 'cursor1' }],
+        ['cursor1', { ids: { c: '2026-06-05' }, next: null }],
+    ]);
+    t.mock.method(globalThis, 'fetch', async (_, { body }) => {
+        const { ids, next } = pages.get(JSON.parse(body).variables.after);
+        const nodes = Object.entries(ids).map(([handle, publishedAt]) => ({
+            title: handle,
+            handle,
+            publishedAt,
+        }));
+        const pageInfo = { hasNextPage: next !== null, endCursor: next ?? 'last' };
+        return Response.json({ data: { collection: { products: { pageInfo, nodes } } } });
+    });
+    const items = await ambiant.fetchItems();
+    assert.deepEqual(
+        items.map(({ title }) => title),
+        ['a', 'c', 'b']
+    );
+});
+
+// pages の要素が数値なら、そのステータスコードを返す
+function mockElephant(t, pages) {
+    return t.mock.method(globalThis, 'fetch', async (url) => {
+        const page = pages[Number(new URL(url).searchParams.get('page')) - 1] ?? {};
+        if (typeof page === 'number') return new Response('', { status: page });
+        const products = Object.entries(page).map(([handle, published_at]) => ({
+            title: handle,
+            handle,
+            published_at,
+        }));
+        return Response.json({ products });
+    });
+}
+
+test('ELEPHANT: 空のページまで取得し、公開日の新しい順に並べる', async (t) => {
+    const fetchMock = mockElephant(t, [{ a: '2026-12-22', b: '2025-10-09' }, { c: '2026-12-21' }]);
+    const items = await elephant.fetchItems();
+    assert.deepEqual(
+        items.map(({ title }) => title),
+        ['a', 'c', 'b']
+    );
+    assert.equal(fetchMock.mock.callCount(), 3);
+});
+
+test('ELEPHANT: 途中のページが失敗したら、一部だけで配信せず失敗にする', async (t) => {
+    mockElephant(t, [{ a: '2026-12-22' }, 404]);
+    await assert.rejects(elephant.fetchItems(), /404/);
+});
+
+test('ELEPHANT: 同じページが返り続けたら失敗にする', async (t) => {
+    t.mock.method(globalThis, 'fetch', async () =>
+        Response.json({ products: [{ title: 'a', handle: 'a' }] })
+    );
+    await assert.rejects(elephant.fetchItems(), /一覧が終わりません/);
 });
