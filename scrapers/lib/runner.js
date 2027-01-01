@@ -3,8 +3,10 @@ import path from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { pathToFileURL } from 'node:url';
 import { inspect } from 'node:util';
-import { addFeedItems, createFeed, readKnownLinks, writeFeed } from './feedWriter.js';
+import { addFeedItems, createFeed } from './feedBuilder.js';
+import { writeFeed } from './feedWriter.js';
 import { normalizeDate } from './normalize.js';
+import { readKnownLinks } from './previousFeed.js';
 
 const CONCURRENCY = 4;
 const GROUP_INTERVAL_MS = 2000; // 同じ accessGroup のショップへ続けてアクセスするときの間隔

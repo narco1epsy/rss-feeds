@@ -18,7 +18,9 @@
 - `scrapers/*.js`: ショップごとのスクレイパー。1ファイルが1フィードに対応し、ショップ情報と `fetchItems` を default export する
 - `scrapers/lib/`: 共通処理
   - `runner.js`: 並列実行、失敗の集計と記録。BASEのショップは同時にアクセスせず、間隔を空ける
-  - `feedWriter.js`: フィードの作成、日付の引き継ぎ、一覧から外れた商品の保持(全体で150件まで)、検証、書き出し
+  - `feedBuilder.js`: 取得した商品からのフィードの組み立て
+  - `previousFeed.js`: 前回のフィードの読み込み、日付の引き継ぎ、一覧から外れた商品の保持(全体で150件まで)
+  - `feedWriter.js`: 前回のフィードとの統合、検証、書き出し
   - `httpClient.js`: タイムアウトとリトライ付きの通信
   - `normalize.js`: 文字列、URL、日付の整形
   - `scrapeBaseShop.js` / `scrapeWixStore.js` / `scrapeWordpress.js`: BASE / Wix / WordPress の共通スクレイパー
