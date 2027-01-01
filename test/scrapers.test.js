@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import { test } from 'node:test';
+import ideot from '../scrapers/ideot.js';
+import letemin from '../scrapers/letemin.js';
 import { defineBaseShop } from '../scrapers/lib/scrapeBaseShop.js';
 
 const SCRAPERS = new URL('../scrapers/', import.meta.url);
@@ -112,4 +114,33 @@ test('BASE: 2ページ目以降の失敗は警告し、取れた分を返す。1
     assert.match(partial.warnings.join(), /^3ページ目/);
 
     await assert.rejects(setupBaseShop(t, [403]).fetchTitles('a'), /403/);
+});
+
+test('letemin / ideot: 相対URLの画像を絶対URLにする', async (t) => {
+    const pages = [
+        [
+            letemin,
+            `<ul id="shopArchive"><li><figure class="shopArchiveThumb">
+                <p class="shopArchiveThumbLink"><a href="/shopping/1"></a></p>
+                <img src="/img/a-300x200.jpg">
+                <figcaption><p>椅子</p><p>¥100</p></figcaption>
+            </figure></li></ul>`,
+            'https://letemin.jp/img/a.jpg',
+        ],
+        [
+            ideot,
+            `<ul class="item_index"><li><article><a href="/item/1">
+                <figure><img src="/img/a.jpg"></figure><p class="txt_ttl">椅子</p>
+            </a></article></li></ul>`,
+            'https://ideot.net/img/a.jpg',
+        ],
+    ];
+    for (const [shop, html, image] of pages) {
+        t.mock.method(globalThis, 'fetch', async () => new Response(html));
+        const items = await shop.fetchItems();
+        assert.deepEqual(
+            items.map((item) => [item.title, item.image]),
+            [['椅子', image]]
+        );
+    }
 });

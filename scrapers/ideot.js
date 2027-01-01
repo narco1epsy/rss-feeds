@@ -21,10 +21,8 @@ async function fetchItems() {
         const article = $(li).children('article').first();
         const mainLink = article.children('a').first();
         const link = normalizeUrl(mainLink.attr('href'), SITE_URL);
-        const image =
-            mainLink.find('figure img').attr('src')?.trim() ||
-            mainLink.find('figure img').attr('data-src')?.trim() ||
-            '';
+        const imgEl = mainLink.find('figure img');
+        const image = normalizeUrl(imgEl.attr('src') || imgEl.attr('data-src'), SITE_URL);
         const title = normalizeText(mainLink.find('.txt_ttl').first().text());
         const categories = article
             .find('.item_category a')
@@ -36,7 +34,7 @@ async function fetchItems() {
             .toArray()
             .map((a) => normalizeText($(a).text()))
             .filter(Boolean);
-        const alt = mainLink.find('figure img').attr('alt')?.trim() || '';
+        const alt = imgEl.attr('alt')?.trim() || '';
         const description = [
             categories.length ? `カテゴリ: ${categories.join(', ')}` : '',
             brands.length ? `ブランド: ${brands.join(', ')}` : '',
