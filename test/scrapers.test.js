@@ -118,33 +118,47 @@ test('BASE: 2ページ目以降の失敗は警告し、取れた分を返す。1
     await assert.rejects(setupBaseShop(t, [403]).fetchTitles('a'), /403/);
 });
 
-test('letemin / ideot: 相対URLの画像を絶対URLにする', async (t) => {
-    const pages = [
-        [
-            letemin,
-            `<ul id="shopArchive"><li><figure class="shopArchiveThumb">
-                <p class="shopArchiveThumbLink"><a href="/shopping/1"></a></p>
-                <img src="/img/a-300x200.jpg">
-                <figcaption><p>椅子</p><p>¥100</p></figcaption>
-            </figure></li></ul>`,
-            'https://letemin.jp/img/a.jpg',
-        ],
-        [
-            ideot,
-            `<ul class="item_index"><li><article><a href="/item/1">
-                <figure><img src="/img/a.jpg"></figure><p class="txt_ttl">椅子</p>
-            </a></article></li></ul>`,
-            'https://ideot.net/img/a.jpg',
-        ],
-    ];
-    for (const [shop, html, image] of pages) {
-        t.mock.method(globalThis, 'fetch', async () => new Response(html));
-        const items = await shop.fetchItems();
-        assert.deepEqual(
-            items.map((item) => [item.title, item.image]),
-            [['椅子', image]]
-        );
-    }
+test('letemin: 相対URLの画像を絶対URLにする', async (t) => {
+    const html = `<ul id="shopArchive"><li><figure class="shopArchiveThumb">
+        <p class="shopArchiveThumbLink"><a href="/shopping/1"></a></p>
+        <img src="/img/a-300x200.jpg">
+        <figcaption><p>椅子</p><p>¥100</p></figcaption>
+    </figure></li></ul>`;
+    t.mock.method(globalThis, 'fetch', async () => new Response(html));
+    const items = await letemin.fetchItems();
+    assert.deepEqual(
+        items.map((item) => [item.title, item.image]),
+        [['椅子', 'https://letemin.jp/img/a.jpg']]
+    );
+});
+
+test('ideot: REST APIの応答を商品にし、日付は date_gmt をUTCとして読む', async (t) => {
+    const link = 'https://ideot.net/online_shop/la1/';
+    const image = 'https://ideot.net/img/a.webp';
+    t.mock.method(globalThis, 'fetch', async () =>
+        Response.json([
+            {
+                date: '2026-12-24T14:41:13',
+                date_gmt: '2026-12-24T05:41:13',
+                link,
+                title: { rendered: 'Lamp &#8211; 60s' },
+                _embedded: {
+                    'wp:featuredmedia': [{ source_url: image, alt_text: '照明' }],
+                    'wp:term': [[{ taxonomy: 'item_category', name: 'lighting' }]],
+                },
+            },
+        ])
+    );
+    assert.deepEqual(await ideot.fetchItems(), [
+        {
+            title: 'Lamp – 60s',
+            link,
+            date: new Date('2026-12-24T05:41:13Z'),
+            description: 'カテゴリ: lighting / 照明',
+            content: undefined,
+            image,
+        },
+    ]);
 });
 
 test('ambiant: 200でも errors があれば失敗にする', async (t) => {

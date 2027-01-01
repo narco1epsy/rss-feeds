@@ -30,6 +30,11 @@ export function getTerms(item, taxonomy) {
         .map((term) => stripHtml(term.name));
 }
 
+// date はサイトの現地時刻で、時差の情報がない。UTC の date_gmt を優先する
+function getDate(item) {
+    return normalizeDate(item?.date_gmt ? `${item.date_gmt}Z` : item?.date || item?.modified);
+}
+
 export function defineWordpressShop({
     title,
     link,
@@ -48,7 +53,7 @@ export function defineWordpressShop({
             return rows.map((item) => ({
                 title: stripHtml(item?.title?.rendered || ''),
                 link: item?.link || '',
-                date: normalizeDate(item?.date || item?.modified),
+                date: getDate(item),
                 description: buildDescription(item),
                 content: buildContent(item),
                 image: getImage(item),

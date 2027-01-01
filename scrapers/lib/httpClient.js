@@ -54,18 +54,6 @@ export async function fetchJson(url, headers = {}) {
     return parseJson(text, url);
 }
 
-export async function postForm(url, body, headers = {}) {
-    return await fetchTextWithRetry(url, {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
-            'User-Agent': USER_AGENT,
-            ...headers,
-        },
-        body: body instanceof URLSearchParams ? body : new URLSearchParams(body),
-    });
-}
-
 export async function postJson(url, body, headers = {}) {
     const text = await fetchTextWithRetry(url, {
         method: 'POST',
