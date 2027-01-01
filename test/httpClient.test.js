@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { setImmediate as nextTick } from 'node:timers/promises';
-import { fetchJson, fetchText, postGraphQL } from '../scrapers/lib/httpClient.js';
+import { fetchJson, fetchText, postJson } from '../scrapers/lib/httpClient.js';
 
 const URL = 'https://shop.example/';
 
@@ -95,7 +95,15 @@ test('fetchJson: JSONでなければ、応答の先頭をエラーに含める',
     await assert.rejects(fetchJson(URL), /JSONではない応答 .*<html>\\nメンテナンス中/);
 });
 
-test('postGraphQL: 200でも errors があれば失敗にする', async (t) => {
-    mockFetch(t, Response.json({ errors: [{ message: 'bad query' }] }));
-    await assert.rejects(postGraphQL(URL, '{}', 'token'), /GraphQL errors: bad query/);
+test('postJson: 本文とヘッダーを送り、JSONを返す。JSONでなければエラーにする', async (t) => {
+    const fetchMock = mockFetch(t, Response.json({ id: 1 }), new Response('<html>'));
+    assert.deepEqual(await postJson(URL, { query: '{}' }, { 'X-Token': 'token' }), { id: 1 });
+
+    const { method, body, headers } = fetchMock.calls[0].arguments[1];
+    assert.equal(method, 'POST');
+    assert.equal(body, '{"query":"{}"}');
+    assert.equal(headers['Content-Type'], 'application/json');
+    assert.equal(headers['X-Token'], 'token');
+
+    await assert.rejects(postJson(URL, {}), /JSONではない応答 .*<html>/);
 });

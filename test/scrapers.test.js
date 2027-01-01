@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import { test } from 'node:test';
+import ambiant from '../scrapers/ambiant.js';
 import ideot from '../scrapers/ideot.js';
 import letemin from '../scrapers/letemin.js';
 import { defineBaseShop } from '../scrapers/lib/scrapeBaseShop.js';
@@ -143,4 +144,11 @@ test('letemin / ideot: 相対URLの画像を絶対URLにする', async (t) => {
             [['椅子', image]]
         );
     }
+});
+
+test('ambiant: 200でも errors があれば失敗にする', async (t) => {
+    t.mock.method(globalThis, 'fetch', async () =>
+        Response.json({ errors: [{ message: 'bad query' }] })
+    );
+    await assert.rejects(ambiant.fetchItems(), /GraphQL errors: bad query/);
 });

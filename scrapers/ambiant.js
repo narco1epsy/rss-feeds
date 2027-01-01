@@ -1,4 +1,4 @@
-import { postGraphQL } from './lib/httpClient.js';
+import { postJson } from './lib/httpClient.js';
 import { normalizeText, normalizeDate } from './lib/normalize.js';
 
 const SHOP_NAME = 'ambiant';
@@ -28,7 +28,16 @@ const QUERY = `{
 }`;
 
 async function fetchItems() {
-    const data = await postGraphQL(API_URL, QUERY, STOREFRONT_TOKEN);
+    const { data, errors } = await postJson(
+        API_URL,
+        { query: QUERY },
+        { 'X-Shopify-Storefront-Access-Token': STOREFRONT_TOKEN }
+    );
+    // GraphQL は失敗しても 200 を返す
+    if (errors?.length) {
+        throw new Error(`GraphQL errors: ${errors.map((e) => e.message).join(', ')}`);
+    }
+
     const nodes = data?.collection?.products?.nodes ?? [];
 
     return nodes.map((node) => {

@@ -1,3 +1,4 @@
+const USER_AGENT = 'Mozilla/5.0 (compatible; rss-feeds-bot/1.0; +GitHub Actions)';
 const RETRY_LIMIT = 3;
 const TIMEOUT_MS = 30_000; // 1回の試行ごと。本文の受信も含む
 const RETRYABLE_STATUSES = new Set([429, 500, 502, 503, 504]);
@@ -36,23 +37,7 @@ export function excerpt(text) {
     return JSON.stringify(text.slice(0, 300));
 }
 
-export async function fetchText(url, headers = {}) {
-    return await fetchTextWithRetry(url, {
-        headers: {
-            'User-Agent': 'Mozilla/5.0 (compatible; rss-feeds-bot/1.0; +GitHub Actions)',
-            ...headers,
-        },
-    });
-}
-
-export async function fetchJson(url, headers = {}) {
-    const text = await fetchTextWithRetry(url, {
-        headers: {
-            accept: 'application/json',
-            'User-Agent': 'Mozilla/5.0 (compatible; rss-feeds-bot/1.0; +GitHub Actions)',
-            ...headers,
-        },
-    });
+function parseJson(text, url) {
     try {
         return JSON.parse(text);
     } catch (err) {
@@ -60,34 +45,36 @@ export async function fetchJson(url, headers = {}) {
     }
 }
 
+export async function fetchText(url, headers = {}) {
+    return await fetchTextWithRetry(url, { headers: { 'User-Agent': USER_AGENT, ...headers } });
+}
+
+export async function fetchJson(url, headers = {}) {
+    const text = await fetchText(url, { accept: 'application/json', ...headers });
+    return parseJson(text, url);
+}
+
 export async function postForm(url, body, headers = {}) {
     return await fetchTextWithRetry(url, {
         method: 'POST',
         headers: {
             'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
-            'User-Agent': 'Mozilla/5.0 (compatible; rss-feeds-bot/1.0; +GitHub Actions)',
+            'User-Agent': USER_AGENT,
             ...headers,
         },
         body: body instanceof URLSearchParams ? body : new URLSearchParams(body),
     });
 }
 
-export async function postGraphQL(url, query, token) {
+export async function postJson(url, body, headers = {}) {
     const text = await fetchTextWithRetry(url, {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json',
-            'X-Shopify-Storefront-Access-Token': token,
-            'User-Agent': 'Mozilla/5.0 (compatible; rss-feeds-bot/1.0; +GitHub Actions)',
+            'User-Agent': USER_AGENT,
+            ...headers,
         },
-        body: JSON.stringify({ query }),
+        body: JSON.stringify(body),
     });
-
-    const json = JSON.parse(text);
-
-    if (json.errors?.length) {
-        throw new Error(`GraphQL errors: ${json.errors.map((e) => e.message).join(', ')}`);
-    }
-
-    return json.data;
+    return parseJson(text, url);
 }
