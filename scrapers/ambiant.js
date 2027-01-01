@@ -4,12 +4,13 @@ import { normalizeText, normalizeDate } from './lib/normalize.js';
 const SHOP_NAME = 'ambiant';
 const SITE_URL = 'https://ambiant.jp';
 const COLLECTION_URL = `${SITE_URL}/collections/antiques`;
-const API_URL = `${SITE_URL}/api/2024-01/graphql.json`;
+const API_URL = `${SITE_URL}/api/2026-10/graphql.json`;
 const STOREFRONT_TOKEN = '9ae7f5d83648ec4d45654360be9a86fb';
 
-const QUERY = `{
+const QUERY = `query ($after: String) {
   collection(handle: "antiques") {
-    products(first: 250) {
+    products(first: 250, after: $after) {
+      pageInfo { hasNextPage endCursor }
       nodes {
         id
         title
@@ -27,18 +28,31 @@ const QUERY = `{
   }
 }`;
 
-async function fetchItems() {
+async function fetchPage(after) {
     const { data, errors } = await postJson(
         API_URL,
-        { query: QUERY },
+        { query: QUERY, variables: { after } },
         { 'X-Shopify-Storefront-Access-Token': STOREFRONT_TOKEN }
     );
     // GraphQL は失敗しても 200 を返す
     if (errors?.length) {
         throw new Error(`GraphQL errors: ${errors.map((e) => e.message).join(', ')}`);
     }
+    const products = data?.collection?.products;
+    if (!products) throw new Error('コレクション antiques の商品が応答にありません');
+    return products;
+}
 
-    const nodes = data?.collection?.products?.nodes ?? [];
+// 登録から時間がたって公開される商品は一覧の後ろに入るため、全ページを取得して公開日順に並べる
+async function fetchItems() {
+    const nodes = [];
+    let after = null;
+    do {
+        const products = await fetchPage(after);
+        nodes.push(...products.nodes);
+        after = products.pageInfo.hasNextPage ? products.pageInfo.endCursor : null;
+    } while (after);
+    nodes.sort((a, b) => new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0));
 
     return nodes.map((node) => {
         const link = node.onlineStoreUrl ?? `${SITE_URL}/products/${node.handle}`;
