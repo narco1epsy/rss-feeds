@@ -4,7 +4,7 @@
         <title>アンティーク家具ラフジュ工房</title>
         <link>https://rafuju.jp/</link>
         <description>アンティーク家具ラフジュ工房 の新着商品フィード</description>
-        <lastBuildDate>Fri, 01 Jan 2027 04:09:59 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 17:28:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -1153,14 +1153,6 @@
             <enclosure length="0" type="image/jpeg" url="https://img.rafuju.jp/images/product/R-093202/12241022_6b2c73ea6f2d0_s.jpg?v=20261224102827"/>
         </item>
         <item>
-            <title><![CDATA[中古 希少な廃番品 IDC大塚家具取り扱い WITTMANN(ヴィットマン) Materassi(マテラッシー) 布青・CU赤 赤と青のコントラストが際立つソファベッド 定価約57万円 (R-093201)]]></title>
-            <link>https://rafuju.jp/products/detail.php?product_id=836548</link>
-            <guid isPermaLink="false">https://rafuju.jp/products/detail.php?product_id=836548</guid>
-            <pubDate>Fri, 01 Jan 2027 00:40:47 GMT</pubDate>
-            <description><![CDATA[R-093201 / ¥298100 / UsedCondition / InStock]]></description>
-            <enclosure length="0" type="image/jpeg" url="https://img.rafuju.jp/images/product/R-093201/12181048_6b2490dc35a4b_s.jpg?v=20261218151514"/>
-        </item>
-        <item>
             <title><![CDATA[和製アンティーク 大正期から昭和初期 在銘 金色地の雪中鷹図と秋草図を表裏に手描きした衝立 (R-093200)]]></title>
             <link>https://rafuju.jp/products/detail.php?product_id=836547</link>
             <guid isPermaLink="false">https://rafuju.jp/products/detail.php?product_id=836547</guid>
@@ -1607,6 +1599,14 @@
             <pubDate>Fri, 01 Jan 2027 00:40:47 GMT</pubDate>
             <description><![CDATA[R-093129 / ¥99000 / UsedCondition / InStock]]></description>
             <enclosure length="0" type="image/jpeg" url="https://img.rafuju.jp/images/product/R-093129/12111513_6b1b949aa4089_s.jpg?v=20261214135839"/>
+        </item>
+        <item>
+            <title><![CDATA[《天板取り付け加工費込み》 中古 美品 葉山ガーデン(Hayama Classic) 水屋箪笥下段 上部に4杯の引き出しを配した縦格子戸のサイドボード (R-093128)]]></title>
+            <link>https://rafuju.jp/products/detail.php?product_id=836475</link>
+            <guid isPermaLink="false">https://rafuju.jp/products/detail.php?product_id=836475</guid>
+            <pubDate>Fri, 01 Jan 2027 00:40:47 GMT</pubDate>
+            <description><![CDATA[R-093128 / ¥198000 / UsedCondition / InStock]]></description>
+            <enclosure length="0" type="image/jpeg" url="https://img.rafuju.jp/images/product/R-093128/12151601_6b20e5cc7df56_s.jpg?v=20261215160527"/>
         </item>
     </channel>
 </rss>
