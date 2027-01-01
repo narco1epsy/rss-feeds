@@ -1,12 +1,7 @@
-import { runBaseShopFeed } from './lib/scrapeBaseShop.js';
+import { defineBaseShop } from './lib/scrapeBaseShop.js';
 
-const SHOP_NAME = 'antique Salon';
-const SITE_URL = 'https://antiquesalon.theshop.jp';
-
-await runBaseShopFeed({
-    metaUrl: import.meta.url,
-    shopName: SHOP_NAME,
-    siteUrl: SITE_URL,
-    apiUrl: `${SITE_URL}/load_items/1?response_type=json`,
+export default defineBaseShop({
+    title: 'antique Salon',
+    siteUrl: 'https://antiquesalon.theshop.jp',
     feedFile: 'antiquesalon.xml',
 });

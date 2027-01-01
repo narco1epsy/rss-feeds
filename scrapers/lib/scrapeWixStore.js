@@ -1,4 +1,3 @@
-import { createFeed, addFeedItems, writeFeed } from './feedWriter.js';
 import { fetchText } from './httpClient.js';
 import { normalizeText } from './normalize.js';
 
@@ -38,23 +37,26 @@ export function extractWixProducts(html) {
     return products;
 }
 
-export async function runWixStoreFeed({ metaUrl, shopName, shopUrl, siteUrl, feedFile }) {
-    const html = await fetchText(shopUrl);
-    const rawProducts = extractWixProducts(html);
-    const seen = new Set();
+export function defineWixStore({ title, shopUrl, siteUrl, feedFile }) {
+    return {
+        title,
+        link: shopUrl,
+        feedFile,
+        async fetchItems() {
+            const html = await fetchText(shopUrl);
+            const rawProducts = extractWixProducts(html);
+            const seen = new Set();
 
-    const items = rawProducts
-        .map((p) => ({
-            title: normalizeText(p.name),
-            link: `${siteUrl}/product-page/${p.urlPart}`,
-            image: p.media?.[0]?.fullUrl ?? undefined,
-            description: normalizeText(
-                p.isInStock === false ? 'SOLD OUT' : (p.formattedPrice ?? '')
-            ),
-        }))
-        .filter(({ link }) => !seen.has(link) && seen.add(link));
-
-    const feed = createFeed({ title: shopName, link: shopUrl });
-    addFeedItems(feed, items);
-    return writeFeed(metaUrl, feedFile, feed);
+            return rawProducts
+                .map((p) => ({
+                    title: normalizeText(p.name),
+                    link: `${siteUrl}/product-page/${p.urlPart}`,
+                    image: p.media?.[0]?.fullUrl ?? undefined,
+                    description: normalizeText(
+                        p.isInStock === false ? 'SOLD OUT' : (p.formattedPrice ?? '')
+                    ),
+                }))
+                .filter(({ link }) => !seen.has(link) && seen.add(link));
+        },
+    };
 }

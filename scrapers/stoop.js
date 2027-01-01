@@ -1,12 +1,11 @@
-import { runWordpressFeed, getTerms } from './lib/scrapeWordpress.js';
+import { defineWordpressShop, getTerms } from './lib/scrapeWordpress.js';
 
 const SHOP_NAME = 'stoop';
 const SITE_URL = 'https://stoop.jp';
 
-await runWordpressFeed({
-    metaUrl: import.meta.url,
-    shopName: SHOP_NAME,
-    siteUrl: `${SITE_URL}/collection`,
+export default defineWordpressShop({
+    title: SHOP_NAME,
+    link: `${SITE_URL}/collection`,
     apiUrl: `${SITE_URL}/wp-json/wp/v2/collection?_embed&per_page=100`,
     feedFile: 'stoop.xml',
     buildDescription: (item) => {

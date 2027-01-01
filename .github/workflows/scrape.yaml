@@ -7,6 +7,7 @@ on:
     branches:
       - main
     paths:
+      - 'run.js'
       - 'scrapers/*.js'
       - 'scrapers/lib/**'
       - 'package.json'
@@ -20,7 +21,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
 
@@ -61,37 +62,14 @@ jobs:
             fi
           done
 
+      # 失敗が何日も続いたショップがあれば run.js が失敗する。公開を先に済ませるため、ここでは止めない
       - name: Run scrapers
         id: scrape
         shell: bash
         run: |
-          set +e
-
           failed=0
-
-          for f in scrapers/*.js; do
-            echo "::group::${f}"
-            output="$(node "$f" 2>&1)"
-            status=$?
-
-            printf '%s\n' "$output"
-
-            if [ $status -ne 0 ]; then
-              failed=1
-
-              msg="$(printf '%s' "$output" | tail -n 20)"
-              msg="${msg//'%'/'%25'}"
-              msg="${msg//$'\n'/'%0A'}"
-              msg="${msg//$'\r'/'%0D'}"
-
-              echo "::error file=${f},title=Scraper failed::exit ${status}%0A${msg}"
-            fi
-
-            echo "::endgroup::"
-          done
-
+          node run.js || failed=1
           echo "failed=${failed}" >> "$GITHUB_OUTPUT"
-          exit 0
 
       - name: Publish to gh-pages root
         shell: bash
@@ -103,6 +81,8 @@ jobs:
 
           mkdir -p "$RUNNER_TEMP/rss"
           find docs -maxdepth 1 -name '*.xml' -exec cp {} "$RUNNER_TEMP/rss/" \;
+          # 連続失敗の開始時刻。次回の実行に引き継ぐ
+          [ ! -e docs/failures.json ] || cp docs/failures.json "$RUNNER_TEMP/rss/"
           touch "$RUNNER_TEMP/rss/.nojekyll"
 
           git fetch origin gh-pages || true
@@ -117,6 +97,7 @@ jobs:
 
           cp "$RUNNER_TEMP/rss"/*.xml ./
           cp "$RUNNER_TEMP/rss/.nojekyll" ./
+          [ ! -e "$RUNNER_TEMP/rss/failures.json" ] || cp "$RUNNER_TEMP/rss/failures.json" ./
 
           git add -A .
 
@@ -128,5 +109,5 @@ jobs:
       - name: Finalize status
         if: ${{ always() && steps.scrape.outputs.failed == '1' }}
         run: |
-          echo "One or more scrapers failed. See Annotations."
+          echo "Some scrapers have been failing for days. See Annotations."
           exit 1

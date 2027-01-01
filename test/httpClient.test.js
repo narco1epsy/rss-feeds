@@ -90,6 +90,11 @@ test('fetchJson: 既定のヘッダーを上書きでき、JSONを返す', async
     assert.equal(headers.accept, 'application/json');
 });
 
+test('fetchJson: JSONでなければ、応答の先頭をエラーに含める', async (t) => {
+    mockFetch(t, new Response('<html>\nメンテナンス中'));
+    await assert.rejects(fetchJson(URL), /JSONではない応答 .*<html>\\nメンテナンス中/);
+});
+
 test('postGraphQL: 200でも errors があれば失敗にする', async (t) => {
     mockFetch(t, Response.json({ errors: [{ message: 'bad query' }] }));
     await assert.rejects(postGraphQL(URL, '{}', 'token'), /GraphQL errors: bad query/);

@@ -40,14 +40,23 @@ function isolatedEnv(dir) {
     };
 }
 
-// 通信せず、渡された商品を書き出すスクレイパー
+// 通信せず、渡された商品を返すスクレイパー
 const scraper = (feedFile, items) => `
-import { createFeed, addFeedItems, writeFeed } from './lib/feedWriter.js';
-const feed = createFeed({ title: 'SHOP', link: 'https://shop.example' });
-addFeedItems(feed, ${JSON.stringify(items)});
-await writeFeed(import.meta.url, '${feedFile}', feed);
+export default {
+    title: 'SHOP',
+    link: 'https://shop.example',
+    feedFile: '${feedFile}',
+    fetchItems: async () => (${JSON.stringify(items)}),
+};
 `;
-const failing = (feedFile) => `throw new Error('取得に失敗: ' + '${feedFile}');\n`;
+const failing = (feedFile) => `
+export default {
+    title: 'SHOP',
+    link: 'https://shop.example',
+    feedFile: '${feedFile}',
+    fetchItems: async () => { throw new Error('取得に失敗'); },
+};
+`;
 const item = (name) => ({ title: name, link: `https://shop.example/${name}?a=1&b=2` });
 
 async function setup(t) {
@@ -93,6 +102,7 @@ async function setup(t) {
         await fs.cp(path.join(ROOT, 'scrapers/lib'), path.join(work, 'scrapers/lib'), {
             recursive: true,
         });
+        await fs.copyFile(path.join(ROOT, 'run.js'), path.join(work, 'run.js'));
         for (const [name, source] of Object.entries(scrapers)) {
             await fs.writeFile(path.join(work, 'scrapers', name), source);
         }
@@ -106,6 +116,7 @@ async function setup(t) {
         // Actionsの「shell: bash」と同じオプションで実行する
         const step = (script) =>
             exec(work, 'bash', ['--noprofile', '--norc', '-eo', 'pipefail', '-c', script], {
+                GITHUB_ACTIONS: 'true',
                 GITHUB_OUTPUT: outputFile,
                 RUNNER_TEMP: temp,
             });
@@ -125,8 +136,18 @@ async function setup(t) {
         };
     }
 
+    // 公開済みの連続失敗の記録を書き換える
+    async function setFailures(failures) {
+        const clone = path.join(dir, 'clone');
+        git(dir, 'clone', '--quiet', '--branch', 'gh-pages', remoteUrl, clone);
+        await fs.writeFile(path.join(clone, 'failures.json'), JSON.stringify(failures));
+        git(clone, 'commit', '--quiet', '-am', 'failures');
+        git(clone, 'push', '--quiet', 'origin', 'gh-pages');
+    }
+
     return {
         run,
+        setFailures,
         files: () => git(remote, 'ls-tree', '--name-only', 'gh-pages').trim().split('\n').sort(),
         read: (file) => git(remote, 'show', `gh-pages:${file}`),
         head: () => git(remote, 'rev-parse', 'gh-pages').trim(),
@@ -176,13 +197,40 @@ test('取得失敗と0件のショップは前回のフィードを残し、他�
         'b.js': failing('b.xml'),
         'c.js': scraper('c.xml', []),
     });
-    assertPublished(result, '1');
-    assert.match(result.scrape.stdout, /::error file=scrapers\/b\.js/);
-    assert.match(result.scrape.stdout, /::error file=scrapers\/c\.js/);
+    assertPublished(result, '0');
+    assert.match(result.scrape.stdout, /::warning file=scrapers\/b\.js/);
+    assert.match(result.scrape.stdout, /::warning file=scrapers\/c\.js/);
 
     assert.match(repo.read('a.xml'), /sofa/);
     assert.equal(repo.read('b.xml'), b);
     assert.equal(repo.read('c.xml'), c);
+});
+
+test('連続失敗の開始時刻を引き継ぎ、数日続いたら公開後に失敗、回復したら記録を消す', async (t) => {
+    const repo = await setup(t);
+    const a = { 'a.js': scraper('a.xml', [item('chair')]) };
+    const b = { 'b.js': scraper('b.xml', [item('desk')]) };
+    const brokenB = { 'b.js': failing('b.xml') };
+    assertPublished(await repo.run({ ...a, ...b }), '0');
+
+    assertPublished(await repo.run({ ...a, ...brokenB }), '0');
+    assert.deepEqual(Object.keys(JSON.parse(repo.read('failures.json'))), ['b']);
+
+    // 失敗が続いているだけなら、記録は変わらずコミットもしない
+    const before = repo.head();
+    assertPublished(await repo.run({ ...a, ...brokenB }), '0');
+    assert.equal(repo.head(), before);
+
+    await repo.setFailures({ b: '2026-01-01T00:00:00.000Z' });
+    const result = await repo.run({ 'a.js': scraper('a.xml', [item('sofa')]), ...brokenB });
+    assertPublished(result, '1');
+    assert.match(result.scrape.stdout, /::error file=scrapers\/b\.js/);
+    assert.match(repo.read('a.xml'), /sofa/);
+    assert.match(repo.read('b.xml'), /desk/);
+    assert.deepEqual(JSON.parse(repo.read('failures.json')), { b: '2026-01-01T00:00:00.000Z' });
+
+    assertPublished(await repo.run({ ...a, ...b }), '0');
+    assert.deepEqual(repo.files(), ['.nojekyll', 'a.xml', 'b.xml']);
 });
 
 test('スクレイパーを削除したショップのフィードは公開から外す', async (t) => {

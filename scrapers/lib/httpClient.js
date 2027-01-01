@@ -31,6 +31,11 @@ async function fetchTextWithRetry(url, options) {
     throw lastError;
 }
 
+// 想定外の応答の原因を調べるため、先頭だけを1行にしてエラーに含める
+export function excerpt(text) {
+    return JSON.stringify(text.slice(0, 300));
+}
+
 export async function fetchText(url, headers = {}) {
     return await fetchTextWithRetry(url, {
         headers: {
@@ -48,7 +53,11 @@ export async function fetchJson(url, headers = {}) {
             ...headers,
         },
     });
-    return JSON.parse(text);
+    try {
+        return JSON.parse(text);
+    } catch (err) {
+        throw new Error(`JSONではない応答 ${url}: ${excerpt(text)}`, { cause: err });
+    }
 }
 
 export async function postForm(url, body, headers = {}) {

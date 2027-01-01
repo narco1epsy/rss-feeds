@@ -1,6 +1,5 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import { Feed } from 'feed';
 import { SaxesParser } from 'saxes';
@@ -22,12 +21,6 @@ const IMAGE_TYPES = {
 
 // RSS の enclosure は type が必須。拡張子がない、または不明なら、最も多い JPEG とみなす
 const DEFAULT_IMAGE_TYPE = 'image/jpeg';
-
-export function resolveDocsPath(metaUrl, fileName) {
-    const currentFile = fileURLToPath(metaUrl);
-    const currentDir = path.dirname(currentFile);
-    return path.resolve(currentDir, '../docs', fileName);
-}
 
 export function createFeed({ title, link }) {
     return new Feed({
@@ -93,13 +86,13 @@ async function readPreviousFeed(filePath) {
     return { xml, updated: normalizeDate($('channel > lastBuildDate').text()), dates };
 }
 
-export async function writeFeed(metaUrl, fileName, feed) {
+export async function writeFeed(docsDir, fileName, feed) {
     const count = feed.items.length;
     if (count === 0) {
         throw new Error(`商品が0件のため ${fileName} を更新しません`);
     }
 
-    const outPath = resolveDocsPath(metaUrl, fileName);
+    const outPath = path.join(docsDir, fileName);
     const previous = await readPreviousFeed(outPath);
     const now = new Date();
 

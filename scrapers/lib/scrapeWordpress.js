@@ -1,5 +1,4 @@
 import * as cheerio from 'cheerio';
-import { createFeed, addFeedItems, writeFeed } from './feedWriter.js';
 import { fetchJson } from './httpClient.js';
 import { normalizeDate, stripHtml } from './normalize.js';
 
@@ -31,30 +30,29 @@ export function getTerms(item, taxonomy) {
         .map((term) => stripHtml(term.name));
 }
 
-export async function runWordpressFeed({
-    metaUrl,
-    shopName,
-    siteUrl,
+export function defineWordpressShop({
+    title,
+    link,
     apiUrl,
     feedFile,
-    requestHeaders = {},
     buildDescription = () => '',
     buildContent = () => undefined,
-    mapLink = (item) => item?.link || '',
-    mapDate = (item) => normalizeDate(item?.date || item?.modified),
 }) {
-    const rows = await fetchJson(apiUrl, requestHeaders);
-    const feed = createFeed({ title: shopName, link: siteUrl });
+    return {
+        title,
+        link,
+        feedFile,
+        async fetchItems() {
+            const rows = await fetchJson(apiUrl);
 
-    const items = rows.map((item) => ({
-        title: stripHtml(item?.title?.rendered || ''),
-        link: mapLink(item),
-        date: mapDate(item),
-        description: buildDescription(item),
-        content: buildContent(item),
-        image: getImage(item),
-    }));
-
-    addFeedItems(feed, items);
-    return await writeFeed(metaUrl, feedFile, feed);
+            return rows.map((item) => ({
+                title: stripHtml(item?.title?.rendered || ''),
+                link: item?.link || '',
+                date: normalizeDate(item?.date || item?.modified),
+                description: buildDescription(item),
+                content: buildContent(item),
+                image: getImage(item),
+            }));
+        },
+    };
 }

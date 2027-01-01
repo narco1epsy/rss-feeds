@@ -1,30 +1,25 @@
-import { createFeed, addFeedItems, writeFeed } from './feedWriter.js';
-import { fetchJson } from './httpClient.js';
+import { excerpt, fetchJson } from './httpClient.js';
 
-export async function runBaseShopFeed({
-    metaUrl,
-    shopName,
-    siteUrl,
-    apiUrl,
-    feedFile,
-    requestHeaders = {},
-    buildDescription = () => '',
-    buildContent = (item) => item?.description || undefined,
-    mapLink = (item) => item?.url || '',
-}) {
-    const rows = await fetchJson(apiUrl, requestHeaders);
-    if (!Array.isArray(rows)) throw new Error(`Unexpected response from ${apiUrl}`);
+export function defineBaseShop({ title, siteUrl, feedFile }) {
+    const apiUrl = `${siteUrl}/load_items/1?response_type=json`;
 
-    const feed = createFeed({ title: shopName, link: siteUrl });
+    return {
+        title,
+        link: siteUrl,
+        feedFile,
+        accessGroup: 'BASE', // 別ドメインでも同じBASEのサーバーなので、同時にアクセスしない
+        async fetchItems() {
+            const rows = await fetchJson(apiUrl);
+            if (!Array.isArray(rows)) {
+                throw new Error(`配列ではない応答 ${apiUrl}: ${excerpt(JSON.stringify(rows))}`);
+            }
 
-    const items = rows.map((item) => ({
-        title: item?.title || '',
-        link: mapLink(item),
-        description: buildDescription(item),
-        content: buildContent(item),
-        image: item?.images?.[0]?.origin || undefined,
-    }));
-
-    addFeedItems(feed, items);
-    return await writeFeed(metaUrl, feedFile, feed);
+            return rows.map((item) => ({
+                title: item?.title || '',
+                link: item?.url || '',
+                content: item?.description || undefined,
+                image: item?.images?.[0]?.origin || undefined,
+            }));
+        },
+    };
 }

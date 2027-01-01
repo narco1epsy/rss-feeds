@@ -2,7 +2,6 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { test } from 'node:test';
-import { pathToFileURL } from 'node:url';
 import * as cheerio from 'cheerio';
 import { addFeedItems, createFeed, writeFeed } from '../scrapers/lib/feedWriter.js';
 import { makeTempDir } from './helpers.js';
@@ -13,21 +12,20 @@ const DAY2 = new Date('2026-01-02T00:00:00Z');
 const CHAIR = { title: '椅子', link: 'https://shop.example/chair' };
 const DESK = { title: '机', link: 'https://shop.example/desk' };
 
-// 出力先が一時フォルダの docs/ になるよう、一時フォルダ内のスクレイパーとして書き出す
 async function setup(t) {
     t.mock.method(console, 'log', () => {});
     t.mock.timers.enable({ apis: ['Date'], now: DAY1 });
 
     const dir = await makeTempDir(t);
-    const metaUrl = pathToFileURL(path.join(dir, 'scrapers/shop.js')).href;
-    const outPath = path.join(dir, 'docs', FEED_FILE);
+    const docsDir = path.join(dir, 'docs');
+    const outPath = path.join(docsDir, FEED_FILE);
 
     return {
         outPath,
         read: () => fs.readFile(outPath, 'utf-8'),
         write: (items) => {
             const feed = createFeed({ title: 'SHOP', link: 'https://shop.example' });
-            return writeFeed(metaUrl, FEED_FILE, addFeedItems(feed, items));
+            return writeFeed(docsDir, FEED_FILE, addFeedItems(feed, items));
         },
     };
 }

@@ -1,12 +1,7 @@
-import { runBaseShopFeed } from './lib/scrapeBaseShop.js';
+import { defineBaseShop } from './lib/scrapeBaseShop.js';
 
-const SHOP_NAME = 'decoboco';
-const SITE_URL = 'https://shop.decobocostore.com';
-
-await runBaseShopFeed({
-    metaUrl: import.meta.url,
-    shopName: SHOP_NAME,
-    siteUrl: SITE_URL,
-    apiUrl: `${SITE_URL}/load_items/1?response_type=json`,
+export default defineBaseShop({
+    title: 'decoboco',
+    siteUrl: 'https://shop.decobocostore.com',
     feedFile: 'decoboco.xml',
 });

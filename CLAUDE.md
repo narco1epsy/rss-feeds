@@ -7,14 +7,17 @@
 - `npm ci`: 依存パッケージを入れる(Node.js 24以上)
 - `npm run lint`: ESLintとPrettierの検査。`npm run lint -- --fix` で自動修正
 - `npm test`: テスト。ショップのサイトにも本物のリモートにも接続しない
-- `node scrapers/<shop>.js`: 1ショップだけ実行し、`docs/` にXMLを出力する(ショップのサイトに接続する)
+- `node run.js <shop>`: 指定したショップだけ実行し、`docs/` にXMLを出力する(ショップのサイトに接続する)。`<shop>` は `scrapers/` のファイル名から `.js` を除いたもの
+- `node run.js`: 全ショップを実行する
 
 変更したら `npm run lint` と `npm test` を通す。PRでも `.github/workflows/test.yaml` が同じものを実行する。
 
 ## 構成
 
-- `scrapers/*.js`: ショップごとのスクレイパー。1ファイルが1フィードに対応する
+- `run.js`: 実行の入口。取得、検証、書き出しは `scrapers/lib/runner.js` がまとめて行う
+- `scrapers/*.js`: ショップごとのスクレイパー。1ファイルが1フィードに対応し、ショップ情報と `fetchItems` を default export する
 - `scrapers/lib/`: 共通処理
+  - `runner.js`: 並列実行、失敗の集計と記録。BASEのショップは同時にアクセスせず、間隔を空ける
   - `feedWriter.js`: フィードの作成、日付の引き継ぎ、検証、書き出し
   - `httpClient.js`: タイムアウトとリトライ付きの通信
   - `normalize.js`: 文字列、URL、日付の整形
@@ -27,8 +30,10 @@
 
 1. 前回のフィードを `gh-pages` から `docs/` に復元する。対応するスクレイパーがないフィードは捨てる
 2. 全スクレイパーを実行する。失敗したショップは前回のフィードが残る
-3. `docs/` のXMLを `gh-pages` に公開する。変更がなければコミットしない
-4. 1つでも失敗していれば、公開した後でジョブを失敗にする
+3. `docs/` のXMLと `failures.json` を `gh-pages` に公開する。変更がなければコミットしない
+4. 失敗が3日以上続いているショップがあれば、公開した後でジョブを失敗にする。それまでは警告だけを出す
+
+`failures.json` は、失敗が続いているショップと、その開始時刻の記録。成功すると消える。
 
 ## 守ること
 
@@ -66,8 +71,9 @@ URLを渡されたら、コードを書く前に必ず次の順で調べる。
 
 ### 3. 実装
 
-- ES Modulesで書く。BASE、Wix、WordPressのショップでは `scrapers/lib/` の共通スクレイパーを使う
-- 通信は `httpClient.js`、フィードの作成と書き出しは `feedWriter.js` を通す
+- ES Modulesで書き、`{ title, link, feedFile, fetchItems }` を default export する。`fetchItems` は商品の配列を返す。import しただけで通信しないようにする
+- BASE、Wix、WordPressのショップでは `scrapers/lib/` の共通スクレイパーを使う
+- 通信は `httpClient.js` を通す。フィードの作成と書き出しは `runner.js` が行う
 - 商品名、商品URL、画像URLを必ず取得する
 - `title` には商品名だけを入れる
 - `description` には、価格や在庫など一覧から取れる情報をまとめる。画像URLは `image` に渡す
