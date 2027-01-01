@@ -4,14 +4,14 @@
         <title>Couperin</title>
         <link>https://couperin.net/</link>
         <description>Couperin の新着商品フィード</description>
-        <lastBuildDate>Fri, 01 Jan 2027 00:40:15 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 04:09:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <item>
             <title><![CDATA[Assiette Cul Noir 23.4cm]]></title>
             <link>https://couperin.net/26110103/</link>
-            <guid>https://couperin.net/26110103/</guid>
+            <guid isPermaLink="false">https://couperin.net/26110103/</guid>
             <pubDate>Tue, 03 Nov 2026 00:09:35 GMT</pubDate>
             <description><![CDATA[質と仕立て、加えて取りまわしの軽やかさ。フランス北部、キュノワールのリム皿。]]></description>
             <content:encoded><![CDATA[
@@ -49,12 +49,12 @@
 生産｜フランス北部<br />
 寸法｜直径23.4cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/11/26110103.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/11/26110103.jpg"/>
         </item>
         <item>
             <title><![CDATA[Valentine｜Assiette à Dessert Octogonale]]></title>
             <link>https://couperin.net/26110201-1/</link>
-            <guid>https://couperin.net/26110201-1/</guid>
+            <guid isPermaLink="false">https://couperin.net/26110201-1/</guid>
             <pubDate>Sun, 01 Nov 2026 15:29:11 GMT</pubDate>
             <description><![CDATA[地方の工業製陶の一端。フランス南西部のトゥールーズ近郊、サン＝ゴーダンスのヴァランティーヌ製陶所によるオクトゴナル皿。1830〜40年代頃。]]></description>
             <content:encoded><![CDATA[
@@ -128,12 +128,12 @@
 <p>個体希望がある場合、注文時に備考欄へアルファベットを書き添えください。</p>
 <p>A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span></p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/11/26110201-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/11/26110201-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Christofle｜Couverts pour Café]]></title>
             <link>https://couperin.net/26110104-2/</link>
-            <guid>https://couperin.net/26110104-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26110104-2/</guid>
             <pubDate>Sat, 31 Oct 2026 18:54:37 GMT</pubDate>
             <description><![CDATA[モダンな印象、漂うクラシック。1950〜70年代、クリストフル社のアントルメ用ティースプーン。モデル・ダックス。]]></description>
             <content:encoded><![CDATA[
@@ -158,12 +158,12 @@
 会社｜クリストフル<br />
 寸法｜13.5cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/6110104.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/6110104.jpg"/>
         </item>
         <item>
             <title><![CDATA[Baccarat｜Verre à Eau]]></title>
             <link>https://couperin.net/2606102504-2/</link>
-            <guid>https://couperin.net/2606102504-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606102504-2/</guid>
             <pubDate>Thu, 29 Oct 2026 14:08:29 GMT</pubDate>
             <description><![CDATA[加飾のない簡潔な姿に、潔い美しさがあります。1950〜60年代頃、ヴィンテージバカラのステムグラス。]]></description>
             <content:encoded><![CDATA[
@@ -190,12 +190,12 @@
 銘　｜バカラ<br />
 寸法｜約口径6.6  高16cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606102504.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606102504.jpg"/>
         </item>
         <item>
             <title><![CDATA[Assiette en faïence du Sud]]></title>
             <link>https://couperin.net/26102602-2/</link>
-            <guid>https://couperin.net/26102602-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26102602-2/</guid>
             <pubDate>Thu, 29 Oct 2026 10:41:27 GMT</pubDate>
             <description><![CDATA[18世紀後期頃、南フランス。古色が滲むニュアンスに心惹かれた、ファイアンス焼のリム皿です。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -217,12 +217,12 @@
 寸法｜径22.3 高2.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26102602-8.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26102602-8.jpg"/>
         </item>
         <item>
             <title><![CDATA[Plavuis, 17e eeuw]]></title>
             <link>https://couperin.net/26102707-2/</link>
-            <guid>https://couperin.net/26102707-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26102707-2/</guid>
             <pubDate>Tue, 27 Oct 2026 15:45:47 GMT</pubDate>
             <description><![CDATA[もとは釉を施した作りで、床として使われるなかで表面が摩耗し、赤茶色の土肌が現れています。17世紀、オランダのタイル。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -248,12 +248,12 @@
 個体希望がある場合は、備考欄にアルファベットを書き添えください。</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26102707.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26102707.jpg"/>
         </item>
         <item>
             <title><![CDATA[Digoin Sarreguemines｜Tasse à anse]]></title>
             <link>https://couperin.net/26102706/</link>
-            <guid>https://couperin.net/26102706/</guid>
+            <guid isPermaLink="false">https://couperin.net/26102706/</guid>
             <pubDate>Tue, 27 Oct 2026 15:42:10 GMT</pubDate>
             <description><![CDATA[ロレーヌ地方の諸窯で好んで作られたかたち。無地の作は時折しか見つかりません。1920年頃、ディゴワン・サルグミンヌのタッス。]]></description>
             <content:encoded><![CDATA[
@@ -281,12 +281,12 @@
 生産｜フランス<br />
 寸法｜口径<span data-prompt-literal-paste="">7.4 奥行9.3 高5.7</span>cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26102706-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26102706-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Petit Vase en faïence]]></title>
             <link>https://couperin.net/26102705/</link>
-            <guid>https://couperin.net/26102705/</guid>
+            <guid isPermaLink="false">https://couperin.net/26102705/</guid>
             <pubDate>Tue, 27 Oct 2026 14:50:20 GMT</pubDate>
             <description><![CDATA[ふっくらとした丸胴に、段を重ねた頸部、そこからすっと立ち上がる細い口。小気味よく散らされたコバルトによる絵付け。1800年前後、フランス。ファイアンス焼の小壺。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -309,12 +309,12 @@
 寸法｜径10 高17cm程</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26102705-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26102705-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Chinese Export Porcelain Dish]]></title>
             <link>https://couperin.net/26102601/</link>
-            <guid>https://couperin.net/26102601/</guid>
+            <guid isPermaLink="false">https://couperin.net/26102601/</guid>
             <pubDate>Tue, 27 Oct 2026 14:44:12 GMT</pubDate>
             <description><![CDATA[18世紀に英国のインド会社（東インド会社）が、清朝との貿易において製作依頼し、中国国内の磁器窯で欧州輸出用として作られた染付皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -337,12 +337,12 @@
 寸法｜直径23.6 高2.3cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26102601.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26102601.jpg"/>
         </item>
         <item>
             <title><![CDATA[Petit Pichet en Faience fine]]></title>
             <link>https://couperin.net/26102704-2/</link>
-            <guid>https://couperin.net/26102704-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26102704-2/</guid>
             <pubDate>Tue, 27 Oct 2026 10:47:39 GMT</pubDate>
             <description><![CDATA[19世紀前期のフランス文化圏における工業製陶の魅力が詰まった、上品で絵になる器です。ファイアンスフィーヌの小さな水差し。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -365,12 +365,12 @@
 寸法｜幅7 奥行9 高11.8ccm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26102704.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26102704.jpg"/>
         </item>
         <item>
             <title><![CDATA[Chaise Art-populaire]]></title>
             <link>https://couperin.net/2606102506-2/</link>
-            <guid>https://couperin.net/2606102506-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606102506-2/</guid>
             <pubDate>Sun, 25 Oct 2026 16:24:11 GMT</pubDate>
             <description><![CDATA[山あいの農村に暮らした人々の日々が映し出されされたアールポピュレール。フランス、サヴォワ地方の古都シャンベリーから出てきた農村椅子。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -439,12 +439,12 @@
 送料｜見積もり <a href="https://form.008008.jp/mitumori/PKZI1100Action_doInit.action?_gl=1*1tqrtxa*_gcl_au*MTc1NTgxNjEwNS4xNzI0MjEzNjY2&amp;_ga=2.131304714.466586661.1724213667-10781337.1724213666" target="_blank" rel="noopener">Click!</a>（外部サイトに移動します）</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606102506.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606102506.jpg"/>
         </item>
         <item>
             <title><![CDATA[Windsor Side Chair]]></title>
             <link>https://couperin.net/2606102502-0/</link>
-            <guid>https://couperin.net/2606102502-0/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606102502-0/</guid>
             <pubDate>Sun, 25 Oct 2026 16:02:00 GMT</pubDate>
             <description><![CDATA[スプラットを伴わない、すっきりとしたボウバック。とろりとした艶をと細い線の取り合わせ。19世紀末頃のウィンザーサイドチェア。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -508,12 +508,12 @@
 送料｜見積もり <a href="https://form.008008.jp/mitumori/PKZI1100Action_doInit.action?_gl=1*1tqrtxa*_gcl_au*MTc1NTgxNjEwNS4xNzI0MjEzNjY2&amp;_ga=2.131304714.466586661.1724213667-10781337.1724213666" target="_blank" rel="noopener">Click!</a>（外部サイトに移動します）</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606102502-0.png" length="0" type="image/png"/>
+            <enclosure length="0" type="image/png" url="https://couperin.net/wp-content/uploads/2026/10/2606102502-0.png"/>
         </item>
         <item>
             <title><![CDATA[Petite Assiette en Étain 20.2cm]]></title>
             <link>https://couperin.net/2606102403/</link>
-            <guid>https://couperin.net/2606102403/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606102403/</guid>
             <pubDate>Sat, 24 Oct 2026 17:00:26 GMT</pubDate>
             <description><![CDATA[落ち着いた灰色と鈍い艶。ほのかな白い輝きを残していて、素朴さの奥に品の良さを感じます。18〜19世紀頃、フランスのピューター製リム小皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -537,12 +537,12 @@
 寸法｜直径20.2 高2cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606102403.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606102403.jpg"/>
         </item>
         <item>
             <title><![CDATA[Assiette Creuse en Étain 21cm]]></title>
             <link>https://couperin.net/2606102401/</link>
-            <guid>https://couperin.net/2606102401/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606102401/</guid>
             <pubDate>Sat, 24 Oct 2026 16:56:40 GMT</pubDate>
             <description><![CDATA[素朴な艶やかさに惹かれます。19世紀頃、フランスのピューター製深皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -566,12 +566,12 @@
 寸法｜直径21 高4.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606102401.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606102401.jpg"/>
         </item>
         <item>
             <title><![CDATA[Plat en Étain 28.5cm]]></title>
             <link>https://couperin.net/2606102404/</link>
-            <guid>https://couperin.net/2606102404/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606102404/</guid>
             <pubDate>Sat, 24 Oct 2026 11:46:34 GMT</pubDate>
             <description><![CDATA[銀器よりも手に入れやすく、陶器よりも割れにくい素材として、市井の人々の暮らしのなかで親しまれてきたピューター製食器。18〜19世紀頃、フランス製のリム大皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -595,12 +595,12 @@
 寸法｜直径28.5 高3cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606102404.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606102404.jpg"/>
         </item>
         <item>
             <title><![CDATA[Fragment of Delftware]]></title>
             <link>https://couperin.net/2606102101/</link>
-            <guid>https://couperin.net/2606102101/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606102101/</guid>
             <pubDate>Fri, 23 Oct 2026 13:55:50 GMT</pubDate>
             <description><![CDATA[17世紀後期頃、デルフト焼のポリッジボウル。素焼き後、施釉に至らず残された半製品の残欠。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -623,12 +623,12 @@
 <p>高22cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606102101.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606102101.jpg"/>
         </item>
         <item>
             <title><![CDATA[Petit Verre à Pied]]></title>
             <link>https://couperin.net/26101204-2/</link>
-            <guid>https://couperin.net/26101204-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26101204-2/</guid>
             <pubDate>Mon, 12 Oct 2026 19:32:04 GMT</pubDate>
             <description><![CDATA[古い吹きガラスの作りと澄んだガラス地。フランスでクリスタルの製法が広がり始めた黎明期の作と考えています。18世紀末〜19世紀初期頃の脚付きガラス酒器。]]></description>
             <content:encoded><![CDATA[
@@ -653,12 +653,12 @@
 生産｜フランス<br />
 寸法｜口径4.9 底径6 高10.7cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26101204.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26101204.jpg"/>
         </item>
         <item>
             <title><![CDATA[Montereau｜Assiette Ronde]]></title>
             <link>https://couperin.net/29092701/</link>
-            <guid>https://couperin.net/29092701/</guid>
+            <guid isPermaLink="false">https://couperin.net/29092701/</guid>
             <pubDate>Sun, 27 Sep 2026 19:48:12 GMT</pubDate>
             <description><![CDATA[日々の食卓で使われてきただけに、伝世している数が多くはありません。19世紀初期、モントロー製陶所。プレーンな丸型のリム皿です。]]></description>
             <content:encoded><![CDATA[<p><a href="https://couperin.net/wp-content/uploads/2026/09/29092701.jpg"><img loading="lazy" decoding="async" class="alignnone size-full wp-image-40064" src="https://couperin.net/wp-content/uploads/2026/09/29092701.jpg" alt="" width="1890" height="1260" /></a></p>
@@ -767,12 +767,12 @@
 個体Fは、仄かに象牙の色味を帯びています。</p>
 <p>A、B、E：<span style="color: #800000;">売約済</span>／C、D、F：在庫あり</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/09/29092701.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/09/29092701.jpg"/>
         </item>
         <item>
             <title><![CDATA[Montereau｜Assiette Octogonale]]></title>
             <link>https://couperin.net/29092702-1/</link>
-            <guid>https://couperin.net/29092702-1/</guid>
+            <guid isPermaLink="false">https://couperin.net/29092702-1/</guid>
             <pubDate>Sun, 27 Sep 2026 18:45:53 GMT</pubDate>
             <description><![CDATA[精製された白い陶土を石膏型で成形し、透明釉を施した、テール・ド・ピップとも呼ばれるファイアンス・フィーヌ。19世紀初頭、フランス。モントロー製陶所によるオクトゴナル皿。]]></description>
             <content:encoded><![CDATA[<p><a href="https://couperin.net/wp-content/uploads/2026/09/29092702-1.jpg"><img loading="lazy" decoding="async" class="alignnone size-full wp-image-40023" src="https://couperin.net/wp-content/uploads/2026/09/29092702-1.jpg" alt="" width="1890" height="1350" /></a></p>
@@ -890,12 +890,12 @@
 <p>個体希望がある場合、注文時に備考欄へアルファベットを書き添えください。</p>
 <p>A：<span style="color: #800000;">売約済</span>／在庫B、C、D、E、F：在庫あり</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/09/29092702-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/09/29092702-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Assiette à Dessert Octogonale]]></title>
             <link>https://couperin.net/29092703-1/</link>
-            <guid>https://couperin.net/29092703-1/</guid>
+            <guid isPermaLink="false">https://couperin.net/29092703-1/</guid>
             <pubDate>Sun, 27 Sep 2026 13:00:05 GMT</pubDate>
             <description><![CDATA[柔らかな滲みや、見込みにナイフで刻まれた使用痕。清潔な古色に惹かれます。19世紀初頭、フランス。デザートサイズのオクトゴナル皿。]]></description>
             <content:encoded><![CDATA[<p><a href="https://couperin.net/wp-content/uploads/2026/09/29092703-1.jpg"><img loading="lazy" decoding="async" class="alignnone size-full wp-image-40034" src="https://couperin.net/wp-content/uploads/2026/09/29092703-1.jpg" alt="" width="1890" height="1350" /></a></p>
@@ -957,12 +957,12 @@
 寸法｜幅21.7 / 22.2 / 高2cm（多少の個体差あり）</p>
 <p>個体希望がある場合、注文時に備考欄へアルファベットを書き添えください。</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/09/29092703-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/09/29092703-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Verre à Liqueur Soufflé]]></title>
             <link>https://couperin.net/26091102/</link>
-            <guid>https://couperin.net/26091102/</guid>
+            <guid isPermaLink="false">https://couperin.net/26091102/</guid>
             <pubDate>Fri, 11 Sep 2026 21:19:53 GMT</pubDate>
             <description><![CDATA[フランスでは、果実などのリキュールが家庭でも作られていました。香りや甘みのある酒を少量嗜むために作られたのでしょう。19世紀の小さなガラス酒器。]]></description>
             <content:encoded><![CDATA[
@@ -991,12 +991,12 @@ C：口径4.9 高10.6cm<br />
 D：口径4.5 高10.7cm</p>
 <p>個体希望がある場合は、ご注文時にアルファベットを書き添えください。</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/09/26091102.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/09/26091102.jpg"/>
         </item>
         <item>
             <title><![CDATA[Trätallrik, 17-1800-tal]]></title>
             <link>https://couperin.net/26090901/</link>
-            <guid>https://couperin.net/26090901/</guid>
+            <guid isPermaLink="false">https://couperin.net/26090901/</guid>
             <pubDate>Wed, 09 Sep 2026 20:03:27 GMT</pubDate>
             <description><![CDATA[生活痕と経年による水分や油気の抜けた木肌。時代の気配と乾いた潤いに惹かれます。スウェーデンの木製リム皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1018,12 +1018,12 @@ D：口径4.5 高10.7cm</p>
 寸法｜径18.5〜19.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/09/26090901.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/09/26090901.jpg"/>
         </item>
         <item>
             <title><![CDATA[Dutch Lead-Glazed Earthenware, 17th Century]]></title>
             <link>https://couperin.net/06130105/</link>
-            <guid>https://couperin.net/06130105/</guid>
+            <guid isPermaLink="false">https://couperin.net/06130105/</guid>
             <pubDate>Sun, 14 Jun 2026 01:53:42 GMT</pubDate>
             <description><![CDATA[中世後期以降、食卓や台所に寄り添ってきた長い流れのなかの、ほんの小さな点。なんでもなさに惹かれます。17世紀、オランダの鉛釉陶器。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1045,12 +1045,12 @@ D：口径4.5 高10.7cm</p>
 寸法｜径13.5 / 高7cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/06130105.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/06130105.jpg"/>
         </item>
         <item>
             <title><![CDATA[Assiette en Faience de Moustiers]]></title>
             <link>https://couperin.net/06130102/</link>
-            <guid>https://couperin.net/06130102/</guid>
+            <guid isPermaLink="false">https://couperin.net/06130102/</guid>
             <pubDate>Sat, 13 Jun 2026 10:30:21 GMT</pubDate>
             <description><![CDATA[仄かな灰みを帯びた白釉に、細かな襞をあしらった端正なリム。18世紀、ムスティエ／ヴァラージュ焼の小さめのリム皿。]]></description>
             <content:encoded><![CDATA[<p><img loading="lazy" decoding="async" class="alignnone size-full wp-image-39683" src="https://couperin.net/wp-content/uploads/2026/06/06130102.jpg" alt="" width="1890" height="1260" /></p>
@@ -1122,12 +1122,12 @@ D：口径4.5 高10.7cm</p>
 <p>在庫2点とも、背面中央に小さな穴状の痕跡があります。どちらも同じ箇所に同様の瑕疵があることから、後年に壁掛けや固定のために施されたものと思われます。非常に小さな傷で貫通することは考えられず、表面からの見え方や使用には大きく影響しませんが、状態としてあらかじめご確認ください。</p>
 <p>A → <span style="color: #ff0000;">売約済</span> / B → 在庫あり</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/06130102.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/06130102.jpg"/>
         </item>
         <item>
             <title><![CDATA[Digoin Sarreguemines｜Assiette Épaisse]]></title>
             <link>https://couperin.net/26061003-2/</link>
-            <guid>https://couperin.net/26061003-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26061003-2/</guid>
             <pubDate>Wed, 10 Jun 2026 20:15:34 GMT</pubDate>
             <description><![CDATA[ディゴワン・サルグミンヌ。ビストロや修道院、宿舎の食堂のような場所で用いられた、一般的なリム皿より胎土を厚めにして作った当時の業務用厚皿。]]></description>
             <content:encoded><![CDATA[
@@ -1229,12 +1229,12 @@ D：口径4.5 高10.7cm</p>
 <p>B → <span style="color: #ff0000;">売約済</span> / A、C、D、E → 在庫あり</p>
 </div>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26061003.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26061003.jpg"/>
         </item>
         <item>
             <title><![CDATA[St Amand｜Assiette Creuse Épaisse]]></title>
             <link>https://couperin.net/26061004-2/</link>
-            <guid>https://couperin.net/26061004-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26061004-2/</guid>
             <pubDate>Wed, 10 Jun 2026 15:18:54 GMT</pubDate>
             <description><![CDATA[厚めの陶胎に白無地の実用的な佇まい。サンタマン、ムーラン・デ・ルー製陶所のリム深皿。6枚セット。]]></description>
             <content:encoded><![CDATA[
@@ -1349,12 +1349,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 <p>備考｜6枚セット</p>
 </div>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26061004.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26061004.jpg"/>
         </item>
         <item>
             <title><![CDATA[Svenskt blåst vinglas, sent 1700-tal]]></title>
             <link>https://couperin.net/26060312/</link>
-            <guid>https://couperin.net/26060312/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060312/</guid>
             <pubDate>Sat, 06 Jun 2026 16:00:45 GMT</pubDate>
             <description><![CDATA[工業製品とも素朴な民具とも異なる、当時の北欧の暮らしと趣味を伝える一客です。18世紀末頃、スウェーデン、あるいは北欧圏で作られた吹きガラスの酒器。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1379,12 +1379,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜口縁径6 / 底径7.5 / 高15.9cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060312-2.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060312-2.jpg"/>
         </item>
         <item>
             <title><![CDATA[Digoin Sarreguemines Assiette creuse épaisse]]></title>
             <link>https://couperin.net/26031901-1/</link>
-            <guid>https://couperin.net/26031901-1/</guid>
+            <guid isPermaLink="false">https://couperin.net/26031901-1/</guid>
             <pubDate>Thu, 19 Mar 2026 14:11:59 GMT</pubDate>
             <description><![CDATA[厚めの陶胎に白無地の実用的な佇まい。カフェ、レストランといった場所を想定した、当時の食堂皿です。1920〜50年代頃、ディゴワン・サルグミンヌ。]]></description>
             <content:encoded><![CDATA[
@@ -1422,12 +1422,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 個体はお選びいただけませんことをご了承ください。</p>
 </div>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/03/26031901-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/03/26031901-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[West Country Windsor Chair C. 1800]]></title>
             <link>https://couperin.net/windsor-arm-chair/</link>
-            <guid>https://couperin.net/windsor-arm-chair/</guid>
+            <guid isPermaLink="false">https://couperin.net/windsor-arm-chair/</guid>
             <pubDate>Sun, 08 Mar 2026 14:26:24 GMT</pubDate>
             <description><![CDATA[生き延び方の美しさとも形容したくなるような、人と時間の気配がやわらかに溶け合った一脚です。1800年頃、イングランド南西部のウィンザーチェア。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1508,12 +1508,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 送料｜見積もり <a href="https://form.008008.jp/mitumori/PKZI1100Action_doInit.action?_gl=1*1tqrtxa*_gcl_au*MTc1NTgxNjEwNS4xNzI0MjEzNjY2&amp;_ga=2.131304714.466586661.1724213667-10781337.1724213666" target="_blank" rel="noopener">Click!</a>（外部サイトに移動します）</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/03/24030802.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/03/24030802.jpg"/>
         </item>
         <item>
             <title><![CDATA[16th Century Iron Knife]]></title>
             <link>https://couperin.net/26021902/</link>
-            <guid>https://couperin.net/26021902/</guid>
+            <guid isPermaLink="false">https://couperin.net/26021902/</guid>
             <pubDate>Thu, 19 Feb 2026 22:39:49 GMT</pubDate>
             <description><![CDATA[丈夫で持ち主を選ばないような作りと、僅かな見せる意識。中世から近世への移り変わりの気配を、掌のうえで伝えてくれます。16世紀頃、北西ヨーロッパで作られた鍛鉄製ナイフ。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1557,12 +1557,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜17.2cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/02/26021902.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/02/26021902.jpg"/>
         </item>
         <item>
             <title><![CDATA[17th Century Knife]]></title>
             <link>https://couperin.net/26021901-2/</link>
-            <guid>https://couperin.net/26021901-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26021901-2/</guid>
             <pubDate>Thu, 19 Feb 2026 18:46:14 GMT</pubDate>
             <description><![CDATA[都市の人々が共有したであろう節度を感じさせる、必要最小限を少しだけ超えた装飾性に心惹かれました。17世紀初期の個人携行用ナイフです。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1609,12 +1609,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜17.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/02/26021901-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/02/26021901-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Digoin Sarreguemines Petit Plat Ovale 24.3cm]]></title>
             <link>https://couperin.net/26021702-2/</link>
-            <guid>https://couperin.net/26021702-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26021702-2/</guid>
             <pubDate>Tue, 17 Feb 2026 13:29:39 GMT</pubDate>
             <description><![CDATA[決して珍しい作りではありませんが、このくらい小ぶりなオーバル皿にまとめて出会える機会は、実はなかなかありません。ディゴワン・サルグミンヌの小さなオーバル皿。]]></description>
             <content:encoded><![CDATA[
@@ -1651,12 +1651,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 ご希望がありましたら、注文時に備考欄へ該当のアルファベットを記入ください。</p>
 </div>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/02/26021702.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/02/26021702.jpg"/>
         </item>
         <item>
             <title><![CDATA[Saint-Louis Verre à Pied vers 1950-60]]></title>
             <link>https://couperin.net/26021302-2/</link>
-            <guid>https://couperin.net/26021302-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26021302-2/</guid>
             <pubDate>Sat, 14 Feb 2026 11:07:44 GMT</pubDate>
             <description><![CDATA[飾り気のない控えめな佇まい。とにかくシンプルで、「普通」であることに惹かれたサンルイのワイングラスです。1960年代〜70年代初期頃。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1690,12 +1690,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜口縁6 高14cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/02/26021302.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/02/26021302.jpg"/>
         </item>
         <item>
             <title><![CDATA[Saint-Louis Verre à Pied vers 1950-60]]></title>
             <link>https://couperin.net/26021303-2/</link>
-            <guid>https://couperin.net/26021303-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26021303-2/</guid>
             <pubDate>Sat, 14 Feb 2026 10:26:08 GMT</pubDate>
             <description><![CDATA[カクテルの似合う器は個人的に常に探しています。道具としてのよく整った設計に加えて1950〜60年代頃の、シンプルなサンルイのステムグラス。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1728,12 +1728,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜口縁7.5 高13.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/02/26021303.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/02/26021303.jpg"/>
         </item>
         <item>
             <title><![CDATA[Chaussures de Traivail 19e Siècle]]></title>
             <link>https://couperin.net/25090301-2/</link>
-            <guid>https://couperin.net/25090301-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25090301-2/</guid>
             <pubDate>Sun, 14 Sep 2025 12:59:19 GMT</pubDate>
             <description><![CDATA[ジャン＝フランソワ・ミレーが描いた農村の朝を思わせるような一足です。北フランスで見つけた、たっぷりと履き込まれた革製の作業靴。19世紀初期〜半ば頃。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1756,12 +1756,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜幅10 丈24.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/09/25090301-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/09/25090301-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Rat de Cave]]></title>
             <link>https://couperin.net/25082801/</link>
-            <guid>https://couperin.net/25082801/</guid>
+            <guid isPermaLink="false">https://couperin.net/25082801/</guid>
             <pubDate>Sun, 31 Aug 2025 11:02:40 GMT</pubDate>
             <description><![CDATA[直訳すると「地下室のねずみ」。尻尾に似た部位の形状が語源となっています。古き時代に暗がりを灯すために使われた鉄製の燭台、ラ・ド・カーヴ。18世紀、フランス。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1782,12 +1782,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 <p>幅28 / 奥行11.5 / 高17cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2021/09/25082801.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2021/09/25082801.jpg"/>
         </item>
         <item>
             <title><![CDATA[Bol à Thé en Faience]]></title>
             <link>https://couperin.net/25011503-2/</link>
-            <guid>https://couperin.net/25011503-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25011503-2/</guid>
             <pubDate>Mon, 25 Aug 2025 18:50:32 GMT</pubDate>
             <description><![CDATA[中国からヨーロッパにもたらされた把手のない茶用を想定した器形。西洋でありながら東洋とのあわいを感じられることが日本人である自分にとってはとても心地よく、常々好みの品を探しています。ファイアンス焼きのティーボウル。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1809,12 +1809,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 本来は受け皿があったものですが、欠損していたため本体のみのご紹介となります。</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/01/25011503.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/01/25011503.jpg"/>
         </item>
         <item>
             <title><![CDATA[Gien｜Petit Bol à décor de croissants et d’étoiles en relief]]></title>
             <link>https://couperin.net/26102708-2/</link>
-            <guid>https://couperin.net/26102708-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26102708-2/</guid>
             <pubDate>Tue, 15 Jul 2025 19:01:56 GMT</pubDate>
             <description><![CDATA[三日月と五芒星を組み合わせたトルコ趣味のの文様とアラベスク装飾。1900年前後、ジアン製陶所による小碗（ボル）。]]></description>
             <content:encoded><![CDATA[
@@ -1843,12 +1843,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 窯　｜ジアン<br />
 寸法｜直径8.2 高4.7 cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26102708-2.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26102708-2.jpg"/>
         </item>
         <item>
             <title><![CDATA[Bol suédois en verre soufflé]]></title>
             <link>https://couperin.net/26101205-2/</link>
-            <guid>https://couperin.net/26101205-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26101205-2/</guid>
             <pubDate>Tue, 15 Jul 2025 19:00:49 GMT</pubDate>
             <description><![CDATA[古い時代の北欧諸国らしい器形。19世紀、スウェーデンの吹きガラスのヨーグルトボウルです。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1873,12 +1873,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 <p>個体希望がある場合、アルファベットを備考欄に書き添えください。</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26101205.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26101205.jpg"/>
         </item>
         <item>
             <title><![CDATA[Plavuis, 17e eeuw]]></title>
             <link>https://couperin.net/26102702/</link>
-            <guid>https://couperin.net/26102702/</guid>
+            <guid isPermaLink="false">https://couperin.net/26102702/</guid>
             <pubDate>Tue, 15 Jul 2025 19:00:49 GMT</pubDate>
             <description><![CDATA[酸化銅由来のやわらかな薄緑の濃淡。17世紀、オランダの緑釉タイル。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1902,12 +1902,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜幅15.5/15.5 高2.3cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26102702.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26102702.jpg"/>
         </item>
         <item>
             <title><![CDATA[Assiette en faïence à bord ondulé]]></title>
             <link>https://couperin.net/2606102505-2/</link>
-            <guid>https://couperin.net/2606102505-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606102505-2/</guid>
             <pubDate>Tue, 15 Jul 2025 19:00:37 GMT</pubDate>
             <description><![CDATA[御深井焼を襞皿を思い起こさせる造形。18世紀後期頃、北フランスのファイアンス焼リム皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -1929,12 +1929,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜径22.5 高4cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606102505.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606102505.jpg"/>
         </item>
         <item>
             <title><![CDATA[Assiette Calotte de Cul Noir]]></title>
             <link>https://couperin.net/26060901/</link>
-            <guid>https://couperin.net/26060901/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060901/</guid>
             <pubDate>Tue, 15 Jul 2025 19:00:33 GMT</pubDate>
             <description><![CDATA[厚みある胎と黒い背面、素直な色絵の均衡。1900年前後頃、フランス北部。キュノワールの色絵深皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -2011,12 +2011,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 <p>A → <span style="color: #ff0000;">売約済</span> / B → 在庫あり</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060901-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060901-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Mennecy Villeroy｜Tasse en Porcelaine tendre]]></title>
             <link>https://couperin.net/26110102-2/</link>
-            <guid>https://couperin.net/26110102-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26110102-2/</guid>
             <pubDate>Tue, 15 Jul 2025 15:53:02 GMT</pubDate>
             <description><![CDATA[ルイ15世の治世下に、ヴィルロワ公爵の庇護を受けてパリ近郊で磁器を焼いたメネシー・ヴィルロワ窯による一客。18世紀の軟質磁器製タッス。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -2041,12 +2041,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜口径6.5 高6.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/11/26110102.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/11/26110102.jpg"/>
         </item>
         <item>
             <title><![CDATA[15th Century Schale]]></title>
             <link>https://couperin.net/20220101/</link>
-            <guid>https://couperin.net/20220101/</guid>
+            <guid isPermaLink="false">https://couperin.net/20220101/</guid>
             <pubDate>Tue, 15 Jul 2025 01:35:06 GMT</pubDate>
             <description><![CDATA[中世ヨーロッパ、1400〜1500年頃のライン炻器。貴族や聖職者といった当時の上流階級の家庭でワインを嗜むのに用いたとされる浅鉢型のシャーレ。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -2102,12 +2102,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜径12.5 高4cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/02/20220101.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/02/20220101.jpg"/>
         </item>
         <item>
             <title><![CDATA[Brocca Italia Meridionale XIX secolo]]></title>
             <link>https://couperin.net/2606101401/</link>
-            <guid>https://couperin.net/2606101401/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606101401/</guid>
             <pubDate>Mon, 14 Jul 2025 20:00:18 GMT</pubDate>
             <description><![CDATA[粗製のおおらかさと工業製陶における秩序が、経年の古色のなかで溶け合う姿に惹かれました。19世紀頃、南イタリア製と考えられる水差し。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -2130,12 +2130,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜幅15 奥行18 高23cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606101401-10.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606101401-10.jpg"/>
         </item>
         <item>
             <title><![CDATA[18th century Delft Vase]]></title>
             <link>https://couperin.net/2606101402-2/</link>
-            <guid>https://couperin.net/2606101402-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606101402-2/</guid>
             <pubDate>Mon, 14 Jul 2025 19:53:29 GMT</pubDate>
             <description><![CDATA[中国からもたらされたカラック磁器における区画文様の皿が、立体の器形へと翻案されました。18世紀、デルフト焼の藍絵花文壷です。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -2157,12 +2157,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜約径18 高22cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606101402-12.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606101402-12.jpg"/>
         </item>
         <item>
             <title><![CDATA[Baccarat｜Verre à Vin modèle Châteaubriant]]></title>
             <link>https://couperin.net/2606101403/</link>
-            <guid>https://couperin.net/2606101403/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606101403/</guid>
             <pubDate>Mon, 14 Jul 2025 19:34:57 GMT</pubDate>
             <description><![CDATA[状態の良い初期の作を見つけることができました。オールドバカラ、ローハンと共通する唐草文様を施したシャトーブリアンの酒器です。]]></description>
             <content:encoded><![CDATA[
@@ -2195,12 +2195,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 生産｜バカラ<br />
 寸法｜口径6.4 高8.9cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606101403.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606101403.jpg"/>
         </item>
         <item>
             <title><![CDATA[Compotier en verre soufflé]]></title>
             <link>https://couperin.net/26101203-2/</link>
-            <guid>https://couperin.net/26101203-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26101203-2/</guid>
             <pubDate>Mon, 14 Jul 2025 19:07:09 GMT</pubDate>
             <description><![CDATA[パリ、サン＝トゥアンの蚤の市で見つけた古い吹きガラスの脚付きコンポティエ。19世紀後期〜20世紀初期頃、フランス。]]></description>
             <content:encoded><![CDATA[
@@ -2226,12 +2226,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 生産｜フランス<br />
 寸法｜直径20.7 見込み経19.6 高10cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26101203.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26101203.jpg"/>
         </item>
         <item>
             <title><![CDATA[Petit Pot à Confiture]]></title>
             <link>https://couperin.net/26101202-2/</link>
-            <guid>https://couperin.net/26101202-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26101202-2/</guid>
             <pubDate>Mon, 14 Jul 2025 18:36:54 GMT</pubDate>
             <description><![CDATA[ささやかですが、古作でこのような小さいガラス鉢はなかなか見かけません。手吹きの小さなガラス鉢。]]></description>
             <content:encoded><![CDATA[
@@ -2253,12 +2253,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 <p>&nbsp;</p>
 <p>口縁径7.7 高4.5cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26101202.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26101202.jpg"/>
         </item>
         <item>
             <title><![CDATA[Crémaillère en Fer forgé]]></title>
             <link>https://couperin.net/26110105/</link>
-            <guid>https://couperin.net/26110105/</guid>
+            <guid isPermaLink="false">https://couperin.net/26110105/</guid>
             <pubDate>Mon, 14 Jul 2025 18:36:47 GMT</pubDate>
             <description><![CDATA[気の置けない、けれどこれが良いと思えるような一本です。18世紀頃、フランスの錬鉄製自在鉤。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -2295,12 +2295,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜高45〜68.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/11/26110105.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/11/26110105.jpg"/>
         </item>
         <item>
             <title><![CDATA[Creil et Montereau｜Tasse à anse vers 1844-49]]></title>
             <link>https://couperin.net/2606101902/</link>
-            <guid>https://couperin.net/2606101902/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606101902/</guid>
             <pubDate>Mon, 14 Jul 2025 17:07:49 GMT</pubDate>
             <description><![CDATA[大胆でのびのびとした筆仕事に惹かれてしまいました。クレイユ・エ・モントローによる古作の絵付けカップ。19世紀半ば、ルブッフ・ミリエ社初期。]]></description>
             <content:encoded><![CDATA[
@@ -2334,12 +2334,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜口径8 奥行10 高6.5cm<br />
 容量｜約100ml</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606101902-7.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606101902-7.jpg"/>
         </item>
         <item>
             <title><![CDATA[Maison Gustave Keller｜Théière en Metal Argenté]]></title>
             <link>https://couperin.net/2606101901-2/</link>
-            <guid>https://couperin.net/2606101901-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606101901-2/</guid>
             <pubDate>Mon, 14 Jul 2025 16:57:00 GMT</pubDate>
             <description><![CDATA[パリの工房らしい洗練された都会的印象。1900年代前期、フランス。パリのギュスターヴ・ケラーによるテイエール。]]></description>
             <content:encoded><![CDATA[
@@ -2374,12 +2374,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 寸法｜約 幅10 奥行き19 高9cm<br />
 容量｜約400ml</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606101901-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606101901-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Gobelet Normand En Verre Soufflé]]></title>
             <link>https://couperin.net/26101201-2/</link>
-            <guid>https://couperin.net/26101201-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26101201-2/</guid>
             <pubDate>Mon, 14 Jul 2025 15:27:22 GMT</pubDate>
             <description><![CDATA[シードルが日々飲まれてきた土地の食文化と結びついて、ノルマンディー地方で主だって作られたとされる器形。吹きガラス製のゴブレ。19世紀、フランス。]]></description>
             <content:encoded><![CDATA[
@@ -2405,12 +2405,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 地域｜ノルマンディー<br />
 寸法｜口径7.7 高9.2cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26101201.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26101201.jpg"/>
         </item>
         <item>
             <title><![CDATA[Baccarat｜Petit Verre Gobelet vers 1950-60]]></title>
             <link>https://couperin.net/26100202-2/</link>
-            <guid>https://couperin.net/26100202-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26100202-2/</guid>
             <pubDate>Mon, 14 Jul 2025 15:03:28 GMT</pubDate>
             <description><![CDATA[フランスの伝統を汲みつつ再解釈を経て生まれたバカラを象徴するモデル。アルクールのゴブレ。]]></description>
             <content:encoded><![CDATA[
@@ -2445,12 +2445,12 @@ Faïences et Porcelaines de Saint-Amand-Orchies-Hamage &amp; Manufacture du Moul
 <p>個体希望がある場合、注文時に備考欄へアルファベットを書き添えください。<br />
 A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span></p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26100202.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26100202.jpg"/>
         </item>
         <item>
             <title><![CDATA[Fourchettes a Gateaux en Metal Argenté]]></title>
             <link>https://couperin.net/26060305-2/</link>
-            <guid>https://couperin.net/26060305-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060305-2/</guid>
             <pubDate>Mon, 14 Jul 2025 13:52:40 GMT</pubDate>
             <description><![CDATA[フランスの古典的な共有意匠であるセンターラインハンドルの銀カトラリー。ケーキやタルトなどの菓子を食べるための小ぶりなガトーフォークです。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -2475,12 +2475,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜16.2cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060305.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060305.jpg"/>
         </item>
         <item>
             <title><![CDATA[Sarreguemines｜Petit Bol]]></title>
             <link>https://couperin.net/26091301/</link>
-            <guid>https://couperin.net/26091301/</guid>
+            <guid isPermaLink="false">https://couperin.net/26091301/</guid>
             <pubDate>Mon, 14 Jul 2025 12:46:24 GMT</pubDate>
             <description><![CDATA[茶器や酒器として、食卓に気持ちよく溶け込んでくれそうです。サルグミンヌ製陶所の小さなボウル。]]></description>
             <content:encoded><![CDATA[
@@ -2512,12 +2512,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 窯　｜サルグミンヌ製陶所<br />
 寸法｜径6.7 高3.8cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/09/26091301.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/09/26091301.jpg"/>
         </item>
         <item>
             <title><![CDATA[Couteau à Entremets en metal Argenté]]></title>
             <link>https://couperin.net/26060306/</link>
-            <guid>https://couperin.net/26060306/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060306/</guid>
             <pubDate>Mon, 14 Jul 2025 10:55:23 GMT</pubDate>
             <description><![CDATA[フランスの古典的な共有意匠である、センターラインハンドルのアントルメ用スプーン＆フォークに合わせて設計されたナイフです。]]></description>
             <content:encoded><![CDATA[
@@ -2550,12 +2550,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 生産｜フランス<br />
 寸法｜16.2cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060306.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060306.jpg"/>
         </item>
         <item>
             <title><![CDATA[Petite Assiette en Étain 20.2cm]]></title>
             <link>https://couperin.net/2606102402/</link>
-            <guid>https://couperin.net/2606102402/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606102402/</guid>
             <pubDate>Sun, 13 Jul 2025 17:19:25 GMT</pubDate>
             <description><![CDATA[落ち着いた灰色と鈍い艶。見込みのあちこちには、日々の食事のなかで刻まれたナイフ痕。素材ならではの深い味わいは魅力的です。18〜19世紀頃、フランスのピューター製リム小皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -2578,12 +2578,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜直径20.2 高3cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606102402.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606102402.jpg"/>
         </item>
         <item>
             <title><![CDATA[Creil｜Assiette Creuse Octogonale]]></title>
             <link>https://couperin.net/26060302-0/</link>
-            <guid>https://couperin.net/26060302-0/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060302-0/</guid>
             <pubDate>Sun, 13 Jul 2025 15:06:18 GMT</pubDate>
             <description><![CDATA[状態のとても良い古手の作を纏めて手にすることができました。19世紀初頭、フランス。クレイユ製陶所によるオクトゴナル皿。深皿型。]]></description>
             <content:encoded><![CDATA[
@@ -2666,12 +2666,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 窯　｜クレイユ<br />
 寸法｜幅23.3 / 25.2 / 高3cm（多少の個体差あり）</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060302-0-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060302-0-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Baccarat｜Verre à Pied]]></title>
             <link>https://couperin.net/2606102503-2/</link>
-            <guid>https://couperin.net/2606102503-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606102503-2/</guid>
             <pubDate>Sun, 13 Jul 2025 14:32:15 GMT</pubDate>
             <description><![CDATA[これ以上でもこれ以下でもない普遍的な佇まい。1950〜60年代頃、ヴィンテージバカラのステムグラス。]]></description>
             <content:encoded><![CDATA[
@@ -2700,12 +2700,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 このほか、一回り大きなサイズ（口径6.8cm・高さ16.8cm）も在庫が2点ございます。<br />
 ご希望の方は個別にお問い合わせください。</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606102503.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606102503.jpg"/>
         </item>
         <item>
             <title><![CDATA[Brocca in terraglia bianca XIX sec]]></title>
             <link>https://couperin.net/2606101404/</link>
-            <guid>https://couperin.net/2606101404/</guid>
+            <guid isPermaLink="false">https://couperin.net/2606101404/</guid>
             <pubDate>Sun, 13 Jul 2025 09:15:49 GMT</pubDate>
             <description><![CDATA[南フランスでトスカーナ地方から行商に訪れていたイタリア人から譲ってもらいました。19世紀初期〜半ば頃、イタリア中北部で作られたと考えられる軟質陶器の水差し。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -2729,12 +2729,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜幅13 奥行14.5 高17.2cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/2606101404-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/2606101404-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[English Jelly Glass, early 19th century]]></title>
             <link>https://couperin.net/26060311-6/</link>
-            <guid>https://couperin.net/26060311-6/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060311-6/</guid>
             <pubDate>Thu, 10 Jul 2025 16:37:21 GMT</pubDate>
             <description><![CDATA[食卓文化の小さな華やぎを想像させつつ、佇まいは素朴で上品です。19世紀初頭頃、英国のゼリーグラス。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -2756,12 +2756,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜口縁6 / 底部6 / 高10.3cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060311-6.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060311-6.jpg"/>
         </item>
         <item>
             <title><![CDATA[Creil｜Assiette Octogonale]]></title>
             <link>https://couperin.net/26060301-0/</link>
-            <guid>https://couperin.net/26060301-0/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060301-0/</guid>
             <pubDate>Sat, 14 Jun 2025 00:46:16 GMT</pubDate>
             <description><![CDATA[状態のとても良い古手の作を纏めて手にすることができました。19世紀初頭、フランス。クレイユ製陶所によるオクトゴナル皿。平皿型。]]></description>
             <content:encoded><![CDATA[
@@ -2885,12 +2885,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 釉の裏表で繋がっていますが、ヒビにまではなっておらず、恐らく胎土は傷ついていません。</p>
 <p>A、B、C、D、E  → <span style="color: #ff0000;">売約済</span> / F → 在庫あり</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060301-0.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060301-0.jpg"/>
         </item>
         <item>
             <title><![CDATA[Petit Plat en Faience de Moustiers]]></title>
             <link>https://couperin.net/06130104/</link>
-            <guid>https://couperin.net/06130104/</guid>
+            <guid isPermaLink="false">https://couperin.net/06130104/</guid>
             <pubDate>Fri, 13 Jun 2025 15:07:20 GMT</pubDate>
             <description><![CDATA[細かなヒダをあしらった端正なリム。18世紀、ムスティエ、あるいはヴァラージュ焼きの前菜皿。]]></description>
             <content:encoded><![CDATA[
@@ -2920,12 +2920,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 地域｜ムスティエ／ヴァラージュ<br />
 寸法｜幅28.5 / 18.6 / 高2.7cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/06130104.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/06130104.jpg"/>
         </item>
         <item>
             <title><![CDATA[Baccarat｜Verre à Pied vers 1970]]></title>
             <link>https://couperin.net/23060202/</link>
-            <guid>https://couperin.net/23060202/</guid>
+            <guid isPermaLink="false">https://couperin.net/23060202/</guid>
             <pubDate>Wed, 11 Jun 2025 14:16:19 GMT</pubDate>
             <description><![CDATA[機能性と、古いクリスタルガラスならではのマチエールが、無理なく同居した一客。196070年頃、バカラのステムグラス。]]></description>
             <content:encoded><![CDATA[
@@ -2958,12 +2958,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 生産｜バカラ社<br />
 寸法｜口径 5.2 底部径 7.1 高14cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2023/06/23060202.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2023/06/23060202.jpg"/>
         </item>
         <item>
             <title><![CDATA[Nans-sous-Sainte-Anne｜Petit Plat Carré]]></title>
             <link>https://couperin.net/26061101/</link>
-            <guid>https://couperin.net/26061101/</guid>
+            <guid isPermaLink="false">https://couperin.net/26061101/</guid>
             <pubDate>Wed, 11 Jun 2025 11:52:35 GMT</pubDate>
             <description><![CDATA[装飾を加えない面と余白だけの構成。ナン＝ス＝サンタンヌ製陶所による白釉角皿。]]></description>
             <content:encoded><![CDATA[
@@ -2988,12 +2988,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 窯　｜ナン＝ス＝サンタンヌ製陶所<br />
 寸法｜径22.5 / 22.7 / 高2cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26061101.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26061101.jpg"/>
         </item>
         <item>
             <title><![CDATA[Petit plat de Cul Noir]]></title>
             <link>https://couperin.net/26060902-2/</link>
-            <guid>https://couperin.net/26060902-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060902-2/</guid>
             <pubDate>Mon, 09 Jun 2025 20:56:22 GMT</pubDate>
             <description><![CDATA[マンガン釉の単彩による素朴な絵付けにも惹かれます。19世紀、フランス。キュノワールの前菜皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3028,12 +3028,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>背面の欠けているのように見える箇所は、作陶時の目跡です。後天的な瑕疵ではありません。</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060903-8.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060903-8.jpg"/>
         </item>
         <item>
             <title><![CDATA[Tabouret provençal]]></title>
             <link>https://couperin.net/26060310/</link>
-            <guid>https://couperin.net/26060310/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060310/</guid>
             <pubDate>Fri, 06 Jun 2025 17:36:22 GMT</pubDate>
             <description><![CDATA[1900年代初頭、プロヴァンスの山あいで使われた素朴な民具です。羊飼いや農夫が、日々の作業の合間や暮らしのなかで腰掛けた小椅子。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3098,12 +3098,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 送料｜見積もり <a href="https://form.008008.jp/mitumori/PKZI1100Action_doInit.action?_gl=1*1tqrtxa*_gcl_au*MTc1NTgxNjEwNS4xNzI0MjEzNjY2&amp;_ga=2.131304714.466586661.1724213667-10781337.1724213666" target="_blank" rel="noopener">Click!</a>（外部サイトに移動します）</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060310.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060310.jpg"/>
         </item>
         <item>
             <title><![CDATA[Verre Soufflé à Pied]]></title>
             <link>https://couperin.net/26060313/</link>
-            <guid>https://couperin.net/26060313/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060313/</guid>
             <pubDate>Fri, 06 Jun 2025 12:14:43 GMT</pubDate>
             <description><![CDATA[食卓における小さな気遣いや節度を感じます。19世紀、フランスのちいさな脚付き吹きガラス鉢。]]></description>
             <content:encoded><![CDATA[
@@ -3127,12 +3127,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 生産｜フランス<br />
 寸法｜口径10.3 / 底径 / 高7cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060313-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060313-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Nimy｜Assiette décor à la brindille]]></title>
             <link>https://couperin.net/26060303/</link>
-            <guid>https://couperin.net/26060303/</guid>
+            <guid isPermaLink="false">https://couperin.net/26060303/</guid>
             <pubDate>Thu, 05 Jun 2025 12:42:38 GMT</pubDate>
             <description><![CDATA[北方らしい素朴さに惹かれます。19世紀初頭、現在のベルギー南部、ニミー製陶所によるファイアンスフィーヌの藍絵リム皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3157,12 +3157,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜直径23.7 / 高2.3cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/06/26060303.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/06/26060303.jpg"/>
         </item>
         <item>
             <title><![CDATA[Assiette en Faïence à décor en Camaïeu Bleu]]></title>
             <link>https://couperin.net/26100301-1/</link>
-            <guid>https://couperin.net/26100301-1/</guid>
+            <guid isPermaLink="false">https://couperin.net/26100301-1/</guid>
             <pubDate>Sat, 03 May 2025 12:23:35 GMT</pubDate>
             <description><![CDATA[素朴な筆使いと、余白を生かした牧歌的な絵の美観にすっと惹かれた一枚です。18世紀、ファイアンス焼の藍絵皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3187,12 +3187,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜径24.7cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/10/26100301-7.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/10/26100301-7.jpg"/>
         </item>
         <item>
             <title><![CDATA[Huile sur Panneau Encadrée]]></title>
             <link>https://couperin.net/24030801-2/</link>
-            <guid>https://couperin.net/24030801-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/24030801-2/</guid>
             <pubDate>Sat, 08 Mar 2025 12:52:48 GMT</pubDate>
             <description><![CDATA[視界のなかで景色が溶け合い、正確なかたちというより、まとまりの気配としてこちらに届いてきます。1900年代、フランスの油彩板絵。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3216,12 +3216,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>備考｜壁掛け用の真鍮製三角カンをつけています</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/03/24030801-6.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/03/24030801-6.jpg"/>
         </item>
         <item>
             <title><![CDATA[Ancient Roman Apoon]]></title>
             <link>https://couperin.net/26012601/</link>
-            <guid>https://couperin.net/26012601/</guid>
+            <guid isPermaLink="false">https://couperin.net/26012601/</guid>
             <pubDate>Sun, 26 Jan 2025 15:35:53 GMT</pubDate>
             <description><![CDATA[世界の在り方や見ていた景色がどれほど違っても、生きるために食べるという行為は、今も昔も変わりません。古代ローマの食卓道具、スプーン。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3246,12 +3246,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜15.1cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/01/26012601.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/01/26012601.jpg"/>
         </item>
         <item>
             <title><![CDATA[Platre Ancien]]></title>
             <link>https://couperin.net/23082304-2/</link>
-            <guid>https://couperin.net/23082304-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/23082304-2/</guid>
             <pubDate>Tue, 07 Jan 2025 03:49:18 GMT</pubDate>
             <description><![CDATA[バルビゾン派の潮流を経て自然主義的な農村や田園風景に光があたり、無骨な男性の左手は、画家にとって愛で慈しむべき存在へと変わりました。かつてのアトリエの情景を思い浮かべながら。1900年頃、パリ近郊。石膏。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3268,12 +3268,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>約 幅13 / 奥行き22 / 丈9.5 センチ</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2023/08/23082304.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2023/08/23082304.jpg"/>
         </item>
         <item>
             <title><![CDATA[Couverts en Argent Massif]]></title>
             <link>https://couperin.net/25102105/</link>
-            <guid>https://couperin.net/25102105/</guid>
+            <guid isPermaLink="false">https://couperin.net/25102105/</guid>
             <pubDate>Tue, 07 Jan 2025 02:56:29 GMT</pubDate>
             <description><![CDATA[オーセンティックな伝統とモダニズムのささやき。指馴染みも自然な寸法が揃いで見つかりました。純銀製デザートカトラリー。刻印はミネルヴァ、プルミエ。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3292,12 +3292,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜16.8cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/10/25102105.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/10/25102105.jpg"/>
         </item>
         <item>
             <title><![CDATA[Petite tasse du Nord de la France]]></title>
             <link>https://couperin.net/25102104-2/</link>
-            <guid>https://couperin.net/25102104-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25102104-2/</guid>
             <pubDate>Tue, 07 Jan 2025 02:16:36 GMT</pubDate>
             <description><![CDATA[19世紀後期〜20世紀初期頃。技法的にはキュノワールの系譜にある施釉陶器です。背面をマンガン系の暗褐、内面を彩度が低い黄土の色目で仕上げた小さな把手付きカップ。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3320,12 +3320,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜口縁径7.3  把手含む奥行9.2  高5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/01/25102104.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/01/25102104.jpg"/>
         </item>
         <item>
             <title><![CDATA[Chantilly Tasse et sa sous-tasse en Porcelaine tendre]]></title>
             <link>https://couperin.net/25102102/</link>
-            <guid>https://couperin.net/25102102/</guid>
+            <guid isPermaLink="false">https://couperin.net/25102102/</guid>
             <pubDate>Tue, 07 Jan 2025 02:09:06 GMT</pubDate>
             <description><![CDATA[素地の白を生かして点在させたコバルトの小枝文ブランディーユ。18世紀後半、シャンティイ窯による軟質磁器製、藍絵のカップ＆ソーサー。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3348,12 +3348,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜カップ 口径7.3  把手含む奥行9.5 高6.4cm／ソーサー 径11.9  高3cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/10/25102102.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/10/25102102.jpg"/>
         </item>
         <item>
             <title><![CDATA[EgoÏste En Argent Massif]]></title>
             <link>https://couperin.net/25102101/</link>
-            <guid>https://couperin.net/25102101/</guid>
+            <guid isPermaLink="false">https://couperin.net/25102101/</guid>
             <pubDate>Tue, 07 Jan 2025 02:01:41 GMT</pubDate>
             <description><![CDATA[1900年代初期頃、ミネルヴァ刻印のフランス製純銀器、純度はプルミエ（1er titre＝銀950/1000）。小容量の設計からエゴイストともフランスでは呼ばれてきた一人用ポットです。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3380,12 +3380,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 容量｜約260ml20.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/10/25102101.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/10/25102101.jpg"/>
         </item>
         <item>
             <title><![CDATA[Karl Seiter｜Sitzende Frau]]></title>
             <link>https://couperin.net/25053102-2/</link>
-            <guid>https://couperin.net/25053102-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25053102-2/</guid>
             <pubDate>Mon, 06 Jan 2025 21:19:41 GMT</pubDate>
             <description><![CDATA[自然との共生と静寂という寓意。牧歌的な瞑想・休息・内省の気配は癒しを生み、省察を促してくれるように感じます。カール・ザイターによる座る女性像。ニンフ。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3421,12 +3421,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>約 高さ15cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/05/25053102.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/05/25053102.jpg"/>
         </item>
         <item>
             <title><![CDATA[Dinette Service à café en Porcelaine]]></title>
             <link>https://couperin.net/25053001/</link>
-            <guid>https://couperin.net/25053001/</guid>
+            <guid isPermaLink="false">https://couperin.net/25053001/</guid>
             <pubDate>Mon, 06 Jan 2025 16:40:51 GMT</pubDate>
             <description><![CDATA[19世紀以来、ヨーロッパの家庭で女の子たちに親しまれた玩具。パリのクリニャンクール蚤の市で見つけてきた白磁製のドールハウスコーヒーセット。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3458,12 +3458,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 カップ&amp;ソーサー 2点、コーヒーポット、ミルク差し、シュガーポット各1点、セットでの販売です。</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/05/25053001.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/05/25053001.jpg"/>
         </item>
         <item>
             <title><![CDATA[Cuillère à Cafe en Métal Argenté]]></title>
             <link>https://couperin.net/25060501-2/</link>
-            <guid>https://couperin.net/25060501-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060501-2/</guid>
             <pubDate>Sun, 05 Jan 2025 17:58:03 GMT</pubDate>
             <description><![CDATA[フランスの市民の食卓において、もっとも好んで用いられてきた、センターラインの伝統的なハンドルデザイン。これ以上もこれ以下もありません。シルバープレートのコーヒースプーン。]]></description>
             <content:encoded><![CDATA[
@@ -3493,12 +3493,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>&nbsp;</p>
 <p>約14.5cm 前後</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060501.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060501.jpg"/>
         </item>
         <item>
             <title><![CDATA[Allmogefat, 1850-tal]]></title>
             <link>https://couperin.net/25060406-2/</link>
-            <guid>https://couperin.net/25060406-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060406-2/</guid>
             <pubDate>Sat, 04 Jan 2025 17:36:58 GMT</pubDate>
             <description><![CDATA[乾いた湿度とでも形容できるような、さらりとした手触りと指の温度を受け止めてくれる柔らかさ。経年による古色。19世紀中葉、スウェーデンの木皿、転じて木地盆です。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3520,12 +3520,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>約 幅28.7 / 26.1 / 高さ3cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060406.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060406.jpg"/>
         </item>
         <item>
             <title><![CDATA[Trätallrik, 18-1900-tal]]></title>
             <link>https://couperin.net/25060407-2/</link>
-            <guid>https://couperin.net/25060407-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060407-2/</guid>
             <pubDate>Sat, 04 Jan 2025 14:33:35 GMT</pubDate>
             <description><![CDATA[リムを配しているからこそフォーマルな印象があり、そこに木工芸品の温かさと経年した乾いた表情が混じり合うことで、すてきな景色を作ってくれます。19世紀、スウェーデンのリム小皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3547,12 +3547,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>約 幅19.2 / 18.5 / 高さ1.7cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2000/06/25060407.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2000/06/25060407.jpg"/>
         </item>
         <item>
             <title><![CDATA[Rotkorg/Ostkorg]]></title>
             <link>https://couperin.net/25060405-2/</link>
-            <guid>https://couperin.net/25060405-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060405-2/</guid>
             <pubDate>Sat, 04 Jan 2025 09:04:15 GMT</pubDate>
             <description><![CDATA[古くはスカンジナビア半島のトナカイ遊牧民として知られるサーミの人々の文化に由来し、18世紀頃からスウェーデン全土の農村部の日常生活で親しまれていた根編み籠ロートコリ。オストコーリとも呼ばれるチーズ型です。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3592,12 +3592,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>約 直径17 / 高さ8.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2000/06/25060405.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2000/06/25060405.jpg"/>
         </item>
         <item>
             <title><![CDATA[Choisy le Roi｜Petite Assiette Epaisse]]></title>
             <link>https://couperin.net/25060301/</link>
-            <guid>https://couperin.net/25060301/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060301/</guid>
             <pubDate>Fri, 03 Jan 2025 18:22:02 GMT</pubDate>
             <description><![CDATA[1900年前後頃、フランス。ジョワジールロワより、窯の頭文字である「C」と「R」を組み合わせた暗緑色のモノグラムを添えた、小さめな設計の厚皿。]]></description>
             <content:encoded><![CDATA[
@@ -3669,12 +3669,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>約 直径19cm弱</p>
 <p>ご希望の個体がある場合は、ご注文時に備考欄へアルファベットを書き添えください。</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060301.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060301.jpg"/>
         </item>
         <item>
             <title><![CDATA[Creil et Montereau｜Tasse à anse]]></title>
             <link>https://couperin.net/25060302/</link>
-            <guid>https://couperin.net/25060302/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060302/</guid>
             <pubDate>Fri, 03 Jan 2025 17:02:35 GMT</pubDate>
             <description><![CDATA[控えめで品の良さを感じるいいサイズです。パリ広域圏に顧客を抱えていた窯の美意識を感じる、都会的で良質な佳品。1876年〜1884年頃。19世紀、クレイユエモントローの白釉タッス。]]></description>
             <content:encoded><![CDATA[
@@ -3703,12 +3703,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>口径7.5 / 奥行き9.5 / 高6.2cm<br />
 容量 約100ml</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060302.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060302.jpg"/>
         </item>
         <item>
             <title><![CDATA[Creil et Montereau Assiette Creuse]]></title>
             <link>https://couperin.net/25060306/</link>
-            <guid>https://couperin.net/25060306/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060306/</guid>
             <pubDate>Fri, 03 Jan 2025 16:01:11 GMT</pubDate>
             <description><![CDATA[テールドフェールの白釉皿としては古手のタイプ。殊に深型となると、そこまで数は出てこないので、見つけたときには逃さないようにしています。19世紀、クレイユエモントロー社。]]></description>
             <content:encoded><![CDATA[
@@ -3737,12 +3737,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>径21.5 / 高3.5cm</p>
 <p>それぞれ見込みに多少の古色が見られますが、ヒビや欠けはなく、掲載した写真で確認できないような目立つ瑕疵や個体差はありません。数がありますが同一の品としてのご紹介となります。ご理解のうえ注文をお願いいたします。</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060306.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060306.jpg"/>
         </item>
         <item>
             <title><![CDATA[Creil et Montereau｜Plat Ovale]]></title>
             <link>https://couperin.net/25060305-2/</link>
-            <guid>https://couperin.net/25060305-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060305-2/</guid>
             <pubDate>Fri, 03 Jan 2025 15:43:32 GMT</pubDate>
             <description><![CDATA[低音焼成のやわらかな肌合い、程よく効いたリムエッジ、濁りのない白。19世紀フランスにおける都会的な手工業品の魅力が詰まった一品です。クレイユエモントローの白釉深皿。]]></description>
             <content:encoded><![CDATA[
@@ -3770,12 +3770,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>&nbsp;</p>
 <p>幅28 / 奥行き19.7 / 高2.8cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060305.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060305.jpg"/>
         </item>
         <item>
             <title><![CDATA[Niderviller｜Plateau]]></title>
             <link>https://couperin.net/25060304/</link>
-            <guid>https://couperin.net/25060304/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060304/</guid>
             <pubDate>Fri, 03 Jan 2025 15:21:06 GMT</pubDate>
             <description><![CDATA[ホテルのレストランや瀟洒な家庭の食卓で、フロマージュやガトーを盛り付けるために活躍したサービスウェアは、フランス語ではプラトーと呼ばれます。19世紀末、フランスのシンプルな半陶半磁製トレーです。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3795,12 +3795,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>直径 31.6cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060304.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060304.jpg"/>
         </item>
         <item>
             <title><![CDATA[Sarreguemines｜Compotier sur Pied]]></title>
             <link>https://couperin.net/25060303/</link>
-            <guid>https://couperin.net/25060303/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060303/</guid>
             <pubDate>Fri, 03 Jan 2025 15:02:04 GMT</pubDate>
             <description><![CDATA[クラシックな西洋文化の気配を纏いつつ佇まいはモダンで、風通しのよさも感じられます。1920年代頃、サルグミンヌ製陶所。脚付きのコンポティエです。]]></description>
             <content:encoded><![CDATA[
@@ -3821,12 +3821,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>&nbsp;</p>
 <p>直径28 / 高9.5 cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060303.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060303.jpg"/>
         </item>
         <item>
             <title><![CDATA[Tasse en Faience de l’Auxerrois]]></title>
             <link>https://couperin.net/25060201/</link>
-            <guid>https://couperin.net/25060201/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060201/</guid>
             <pubDate>Thu, 02 Jan 2025 16:57:24 GMT</pubDate>
             <description><![CDATA[ガーランドのように輪線状に描かれた牧歌的で楽しげな色絵。どこか垢抜けない大らかな筆致に心和らぎます。19世紀、ブルゴーニュ地方オーセロワ焼のタッス（カップ）です。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3850,12 +3850,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>約 口縁径9 / 奥行き12.5 / 高8.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060201-10.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060201-10.jpg"/>
         </item>
         <item>
             <title><![CDATA[Gobelet en Argent Massif]]></title>
             <link>https://couperin.net/25060105-2/</link>
-            <guid>https://couperin.net/25060105-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060105-2/</guid>
             <pubDate>Wed, 01 Jan 2025 15:53:26 GMT</pubDate>
             <description><![CDATA[堆積した時間を手を加えることなく受け止めたいと自然に思え、磨いたりはせず、そのままの姿形で紹介します。パリの蚤の市で見つけた純銀のゴブレです。]]></description>
             <content:encoded><![CDATA[
@@ -3890,12 +3890,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>&nbsp;</p>
 <p>約 口径7.3 / 高8cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060105.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060105.jpg"/>
         </item>
         <item>
             <title><![CDATA[Petit Pichet de Cul Noir]]></title>
             <link>https://couperin.net/25102702/</link>
-            <guid>https://couperin.net/25102702/</guid>
+            <guid isPermaLink="false">https://couperin.net/25102702/</guid>
             <pubDate>Wed, 01 Jan 2025 15:34:25 GMT</pubDate>
             <description><![CDATA[ノルマンディー地方のキュノワールの陶器より、19世紀末頃のカップ&ソーサー。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3930,12 +3930,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜カップ口径7  把手含む奥行8.8  高6cm／ソーサー径14.2  高3.1cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/10/25102702.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/10/25102702.jpg"/>
         </item>
         <item>
             <title><![CDATA[18-19th Century Valkbräda]]></title>
             <link>https://couperin.net/25060402/</link>
-            <guid>https://couperin.net/25060402/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060402/</guid>
             <pubDate>Wed, 01 Jan 2025 09:50:08 GMT</pubDate>
             <description><![CDATA[乾いた松材の肌合いと凹凸が生む陰影に吸い込まれるようにして心惹かれました。18世紀末〜19世紀初期頃のスウェーデンの縮絨板。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3957,12 +3957,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜約 幅22 / 奥行3.5 /  高さ62.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060402.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060402.jpg"/>
         </item>
         <item>
             <title><![CDATA[Petite Tasse de France/Espagne]]></title>
             <link>https://couperin.net/25060804-2/</link>
-            <guid>https://couperin.net/25060804-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/25060804-2/</guid>
             <pubDate>Sun, 08 Dec 2024 12:42:58 GMT</pubDate>
             <description><![CDATA[素朴さと品の良さが混じり合った実用的な把手付きのタッスは意外と数を見かけませんね。ちいさな褐釉のタッス。フランス南西部、あるいはスペイン北部。1900年代初期頃。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -3982,12 +3982,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 <p>口縁径8 / 奥行6.5 / 高5.3cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/06/25060804.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/06/25060804.jpg"/>
         </item>
         <item>
             <title><![CDATA[Vernacular Arm Chair]]></title>
             <link>https://couperin.net/25102602/</link>
-            <guid>https://couperin.net/25102602/</guid>
+            <guid isPermaLink="false">https://couperin.net/25102602/</guid>
             <pubDate>Sat, 26 Oct 2024 16:53:49 GMT</pubDate>
             <description><![CDATA[南フランスの骨董市で、ドイツ人ディーラーから譲ってもらいました。英国のスモーカーズチェアを手本に、在地の素材と素朴な技で仕立てた大陸製の肘掛けチェア。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -4062,12 +4062,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2025/10/25102602.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2025/10/25102602.jpg"/>
         </item>
         <item>
             <title><![CDATA[Chantilly｜Assiette Octogonale Patinée]]></title>
             <link>https://couperin.net/26091501-2/</link>
-            <guid>https://couperin.net/26091501-2/</guid>
+            <guid isPermaLink="false">https://couperin.net/26091501-2/</guid>
             <pubDate>Sat, 14 Sep 2024 17:46:18 GMT</pubDate>
             <description><![CDATA[深まった表情と、そこに残る穏当なノーブルの余韻。シャンティイのファイアンスフィーヌ、古作のオクトゴナル皿。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -4092,12 +4092,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜幅24.3/23 高2.5cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/09/26091501-1.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/09/26091501-1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Boch Frères｜Petit Bol a Café]]></title>
             <link>https://couperin.net/26091305/</link>
-            <guid>https://couperin.net/26091305/</guid>
+            <guid isPermaLink="false">https://couperin.net/26091305/</guid>
             <pubDate>Fri, 13 Sep 2024 11:38:02 GMT</pubDate>
             <description><![CDATA[半球を思わせる自然な丸み。幾何学的な形が気負いなく日用品に収まっているところに惹かれます。ベルギー、ボッホ・フレールのちいさなカフェオレボウル。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -4125,12 +4125,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 </div>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/09/26091305.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/09/26091305.jpg"/>
         </item>
         <item>
             <title><![CDATA[Plateau en Terre de Fer]]></title>
             <link>https://couperin.net/26091302/</link>
-            <guid>https://couperin.net/26091302/</guid>
+            <guid isPermaLink="false">https://couperin.net/26091302/</guid>
             <pubDate>Fri, 13 Sep 2024 10:58:16 GMT</pubDate>
             <description><![CDATA[すっきりとした丸い輪郭と、広く平らな白い面。プレゼントワール、或いはプラトーとも呼ばれる、菓子やチーズなどを載せて食卓に出す、日本の盆にも通ずる器です。]]></description>
             <content:encoded><![CDATA[
@@ -4153,12 +4153,12 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 生産｜フランス<br />
 寸法｜径 25cm</p>
 ]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/09/26091302.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/09/26091302.jpg"/>
         </item>
         <item>
             <title><![CDATA[6 Petites Assiettes (Dinettes)]]></title>
             <link>https://couperin.net/26091304/</link>
-            <guid>https://couperin.net/26091304/</guid>
+            <guid isPermaLink="false">https://couperin.net/26091304/</guid>
             <pubDate>Fri, 13 Sep 2024 09:45:31 GMT</pubDate>
             <description><![CDATA[古くからヨーロッパでは、大人の食卓を写した器が陶磁器製で揃えられ、子どもたちは身近な食事の場面をなぞったごっこ遊びを楽しみました。ままごと遊びのための小皿。6枚セット。]]></description>
             <content:encoded><![CDATA[<div class="loopimg">
@@ -4183,7 +4183,7 @@ A、B：在庫あり／在庫C：<span style="color: #800000;">売約済</span><
 寸法｜径6.9 高1cm</p>
 </div>
 	</div>]]></content:encoded>
-            <enclosure url="https://couperin.net/wp-content/uploads/2026/09/26091304.jpg" length="0" type="image/jpg"/>
+            <enclosure length="0" type="image/jpeg" url="https://couperin.net/wp-content/uploads/2026/09/26091304.jpg"/>
         </item>
     </channel>
 </rss>
