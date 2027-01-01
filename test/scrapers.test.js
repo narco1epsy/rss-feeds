@@ -40,3 +40,76 @@ test('BASE: 配列以外が返ったら、応答の先頭をエラーに含め�
     });
     await assert.rejects(shop.fetchItems(), /配列ではない応答 https:\/\/shop\.example.*busy/);
 });
+
+// 1ページ2件。pages の要素が数値なら、そのステータスコードを返す
+function setupBaseShop(t, pages) {
+    const requested = [];
+    t.mock.method(globalThis, 'fetch', async (url) => {
+        const page = Number(/\/load_items\/(\d+)\?/.exec(url)[1]);
+        requested.push(page);
+        const ids = pages[page - 1] ?? [];
+        if (typeof ids === 'number') return new Response('', { status: ids });
+        return Response.json(ids.map((id) => ({ title: id, url: `https://shop.example/${id}` })));
+    });
+    const shop = defineBaseShop({
+        title: 'SHOP',
+        siteUrl: 'https://shop.example',
+        feedFile: 'shop.xml',
+        pageInterval: 0,
+    });
+    const warnings = [];
+    return {
+        requested,
+        warnings,
+        fetchTitles: async (...known) => {
+            const items = await shop.fetchItems({
+                knownLinks: new Set(known.map((id) => `https://shop.example/${id}`)),
+                warn: (title) => warnings.push(title),
+            });
+            return items.map(({ title }) => title);
+        },
+    };
+}
+
+test('BASE: 前回の商品が出てくるまで次のページを取得し、重複はまとめる', async (t) => {
+    const shop = setupBaseShop(t, [
+        ['f', 'e'],
+        ['e', 'd'],
+        ['c', 'b'],
+        ['a', 'z'],
+    ]);
+    assert.deepEqual(await shop.fetchTitles('c'), ['f', 'e', 'd', 'c', 'b']);
+    assert.deepEqual(shop.requested, [1, 2, 3]);
+    assert.deepEqual(shop.warnings, []);
+});
+
+test('BASE: 1ページ目に前回の商品があるか、前回のフィードがなければ、1ページだけ取得する', async (t) => {
+    const shop = setupBaseShop(t, [
+        ['d', 'c'],
+        ['b', 'a'],
+    ]);
+    assert.deepEqual(await shop.fetchTitles('c'), ['d', 'c']);
+    assert.deepEqual(await shop.fetchTitles(), ['d', 'c']);
+    assert.deepEqual(shop.requested, [1, 1]);
+});
+
+test('BASE: 5ページで打ち切って警告する。一覧が先に終われば警告しない', async (t) => {
+    const pages = [['g'], ['f'], ['e'], ['d'], ['c'], ['b']];
+    const long = setupBaseShop(t, pages);
+    assert.deepEqual(await long.fetchTitles('b'), ['g', 'f', 'e', 'd', 'c']);
+    assert.deepEqual(long.requested, [1, 2, 3, 4, 5]);
+    assert.equal(long.warnings.length, 1);
+
+    const short = setupBaseShop(t, pages.slice(0, 2));
+    assert.deepEqual(await short.fetchTitles('x'), ['g', 'f']);
+    assert.deepEqual(short.requested, [1, 2, 3]);
+    assert.deepEqual(short.warnings, []);
+});
+
+test('BASE: 2ページ目以降の失敗は警告し、取れた分を返す。1ページ目の失敗はエラー', async (t) => {
+    const partial = setupBaseShop(t, [['c'], ['b'], 403]);
+    assert.deepEqual(await partial.fetchTitles('a'), ['c', 'b']);
+    assert.match(partial.warnings.join(), /^3ページ目/);
+
+    await assert.rejects(setupBaseShop(t, [403]).fetchTitles('a'), /403/);
+});

@@ -142,3 +142,78 @@ test('& を含むURLを壊さずに出力し、日付も引き継ぐ', async (t)
     await shop.write([item]);
     assert.equal(await shop.read(), before);
 });
+
+const product = (id) => ({ title: `${id}`, link: `https://shop.example/${id}` });
+const titles = (xml) => parse(xml).items.map(({ title }) => title);
+
+test('繰り上がった古い商品には直前の既知の商品の日付を、途中に現れた商品には現在時刻を付ける', async (t) => {
+    const shop = await setup(t);
+    await shop.write(['d', 'c', 'b'].map(product));
+
+    t.mock.timers.setTime(DAY2.getTime());
+    await shop.write(['e', 'd', 'c2', 'b', 'a', 'z'].map(product));
+
+    const dates = parse(await shop.read()).items.map(({ title, date }) => [title, date]);
+    assert.deepEqual(dates, [
+        ['e', DAY2],
+        ['d', DAY1],
+        ['c2', DAY2],
+        ['b', DAY1],
+        ['a', DAY1],
+        ['z', DAY1],
+        ['c', DAY1],
+    ]);
+});
+
+test('既知の商品が1つもなければ、すべて新着とみなす', async (t) => {
+    const shop = await setup(t);
+    await shop.write(['a'].map(product));
+
+    t.mock.timers.setTime(DAY2.getTime());
+    await shop.write(['c', 'b'].map(product));
+
+    const dates = parse(await shop.read()).items.map(({ date }) => date);
+    assert.deepEqual(dates, [DAY2, DAY2, DAY1]);
+});
+
+test('一覧から外れた商品は、内容を変えずに残す', async (t) => {
+    const shop = await setup(t);
+    const full = {
+        title: '椅子 & <机>',
+        link: 'https://shop.example/item?id=1&color=red',
+        description: '¥100 & ]]> 在庫',
+        content: '<p>1行目 &amp; ]]></p>\n2行目',
+        image: 'https://shop.example/image.png?w=1&h=2',
+    };
+    const itemXml = async (title) =>
+        (await shop.read()).match(/<item>[\s\S]*?<\/item>/g).find((xml) => xml.includes(title));
+    await shop.write([full]);
+    const before = await itemXml('椅子');
+
+    for (const day of [2, 3]) {
+        t.mock.timers.setTime(new Date(`2026-01-0${day}T00:00:00Z`).getTime());
+        await shop.write([DESK]);
+        assert.equal(await itemXml('椅子'), before);
+    }
+    // 外れた商品を残していても、変更がなければ更新日時は変わらない
+    assert.deepEqual(parse(await shop.read()).updated, DAY2);
+});
+
+test('外れた商品は全体で150件まで、古く外れたものから消す。一覧の商品は削らない', async (t) => {
+    const shop = await setup(t);
+    const range = (from, to) => Array.from({ length: to - from }, (_, i) => `p${from + i}`);
+
+    await shop.write(range(0, 100).map(product));
+    await shop.write(range(100, 200).map(product));
+    assert.deepEqual(titles(await shop.read()), [...range(100, 200), ...range(0, 50)]);
+
+    await shop.write(range(200, 220).map(product));
+    assert.deepEqual(titles(await shop.read()), [
+        ...range(200, 220),
+        ...range(100, 200),
+        ...range(0, 30),
+    ]);
+
+    await shop.write(range(300, 500).map(product));
+    assert.deepEqual(titles(await shop.read()), range(300, 500));
+});

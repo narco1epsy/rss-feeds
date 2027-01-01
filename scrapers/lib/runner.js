@@ -3,7 +3,7 @@ import path from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { pathToFileURL } from 'node:url';
 import { inspect } from 'node:util';
-import { addFeedItems, createFeed, writeFeed } from './feedWriter.js';
+import { addFeedItems, createFeed, readKnownLinks, writeFeed } from './feedWriter.js';
 import { normalizeDate } from './normalize.js';
 
 const CONCURRENCY = 4;
@@ -34,7 +34,12 @@ async function runShop({ name, shop, error }, docsDir) {
     try {
         if (error) throw error;
         const feed = createFeed({ title: shop.title, link: shop.link });
-        addFeedItems(feed, await shop.fetchItems());
+        const items = await shop.fetchItems({
+            knownLinks: await readKnownLinks(docsDir, shop.feedFile),
+            // 失敗にはせず、取れた分を配信するときの警告
+            warn: (title, detail) => report('warning', name, title, detail),
+        });
+        addFeedItems(feed, items);
         await writeFeed(docsDir, shop.feedFile, feed);
         return { name };
     } catch (error) {
