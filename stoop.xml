@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Sat, 02 Jan 2027 06:25:09 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 14:31:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -60,7 +60,7 @@ country: France]]></description>
             <link>https://stoop.jp/collection/82076</link>
             <guid isPermaLink="false">https://stoop.jp/collection/82076</guid>
             <pubDate>Mon, 30 Nov 2026 14:21:10 GMT</pubDate>
-            <description><![CDATA[genre: ART, MODREN ART, OBJECT
+            <description><![CDATA[genre: ART, SCULPTURE
 genre2: Vintage
 period: 1970s
 country: United States]]></description>
@@ -95,7 +95,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/76360</link>
             <guid isPermaLink="false">https://stoop.jp/collection/76360</guid>
             <pubDate>Mon, 30 Nov 2026 14:00:12 GMT</pubDate>
-            <description><![CDATA[genre: ART, CONTEMPORARY ART
+            <description><![CDATA[genre: ART, PAINTING
 artists: Akari Uragami
 focus_on: Unformed Meaning
 genre2: Contemporary
@@ -143,7 +143,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/82098</link>
             <guid isPermaLink="false">https://stoop.jp/collection/82098</guid>
             <pubDate>Mon, 30 Nov 2026 13:52:54 GMT</pubDate>
-            <description><![CDATA[genre: DECOR, OBJECT, TABLEWARE
+            <description><![CDATA[genre: CERAMIC & VESSEL, HOME DECOR, VESSEL
 genre2: Vintage
 period: 1970s
 country: United States]]></description>
@@ -154,7 +154,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/81749</link>
             <guid isPermaLink="false">https://stoop.jp/collection/81749</guid>
             <pubDate>Mon, 30 Nov 2026 13:50:30 GMT</pubDate>
-            <description><![CDATA[genre: CEILING LAMP, LIGHTING
+            <description><![CDATA[genre: CHANDELIER & PENDANT, LIGHTING
 creator: George Nelson
 genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1950s
@@ -190,7 +190,7 @@ country: France]]></description>
             <link>https://stoop.jp/collection/81620</link>
             <guid isPermaLink="false">https://stoop.jp/collection/81620</guid>
             <pubDate>Mon, 30 Nov 2026 13:13:15 GMT</pubDate>
-            <description><![CDATA[genre: TABLEWARE
+            <description><![CDATA[genre: VESSEL
 genre2: Vintage
 period: 1970s
 country: Italy]]></description>
@@ -236,7 +236,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/79589</link>
             <guid isPermaLink="false">https://stoop.jp/collection/79589</guid>
             <pubDate>Mon, 30 Nov 2026 12:53:28 GMT</pubDate>
-            <description><![CDATA[genre: ART, CONTEMPORARY ART
+            <description><![CDATA[genre: ART, PAINTING
 artists: Akari Uragami
 focus_on: Unformed Meaning
 genre2: Contemporary
@@ -249,7 +249,7 @@ country: Japan]]></description>
             <link>https://stoop.jp/collection/82082</link>
             <guid isPermaLink="false">https://stoop.jp/collection/82082</guid>
             <pubDate>Mon, 30 Nov 2026 12:52:59 GMT</pubDate>
-            <description><![CDATA[genre: DECOR, OBJECT, TABLEWARE
+            <description><![CDATA[genre: HOME DECOR, VESSEL
 genre2: Vintage
 period: 1970s
 country: United States]]></description>
@@ -371,7 +371,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/81662</link>
             <guid isPermaLink="false">https://stoop.jp/collection/81662</guid>
             <pubDate>Mon, 30 Nov 2026 10:43:22 GMT</pubDate>
-            <description><![CDATA[genre: DECOR, MIRROR
+            <description><![CDATA[genre: HOME DECOR, MIRROR
 genre2: Vintage
 period: 1980s
 country: United States]]></description>
@@ -382,7 +382,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/82074</link>
             <guid isPermaLink="false">https://stoop.jp/collection/82074</guid>
             <pubDate>Mon, 30 Nov 2026 10:31:15 GMT</pubDate>
-            <description><![CDATA[genre: DECOR, TABLEWARE
+            <description><![CDATA[genre: HOME DECOR, VESSEL
 genre2: Vintage
 period: 1980s
 country: United States]]></description>
@@ -427,7 +427,7 @@ country: Italy]]></description>
             <link>https://stoop.jp/collection/82155</link>
             <guid isPermaLink="false">https://stoop.jp/collection/82155</guid>
             <pubDate>Mon, 30 Nov 2026 10:22:20 GMT</pubDate>
-            <description><![CDATA[genre: ART, MODREN ART, OBJECT
+            <description><![CDATA[genre: ART, SCULPTURE
 genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
@@ -484,7 +484,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/81633</link>
             <guid isPermaLink="false">https://stoop.jp/collection/81633</guid>
             <pubDate>Mon, 30 Nov 2026 09:41:40 GMT</pubDate>
-            <description><![CDATA[genre: CEILING LAMP, LIGHTING
+            <description><![CDATA[genre: CHANDELIER & PENDANT, LIGHTING
 genre2: Mid-Century Modern, Vintage
 period: 1960s
 country: Italy]]></description>
@@ -506,7 +506,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/82239</link>
             <guid isPermaLink="false">https://stoop.jp/collection/82239</guid>
             <pubDate>Mon, 30 Nov 2026 09:01:49 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR
+            <description><![CDATA[genre: ART, PAINTING
 artists: MAKINO URUSHI DESIGN
 genre2: Contemporary
 period: Contemporary
@@ -544,7 +544,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/82105</link>
             <guid isPermaLink="false">https://stoop.jp/collection/82105</guid>
             <pubDate>Mon, 30 Nov 2026 07:45:50 GMT</pubDate>
-            <description><![CDATA[genre: TABLEWARE
+            <description><![CDATA[genre: VESSEL
 genre2: Vintage
 period: 1970s
 country: Spain]]></description>
@@ -591,7 +591,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/82100</link>
             <guid isPermaLink="false">https://stoop.jp/collection/82100</guid>
             <pubDate>Mon, 30 Nov 2026 07:31:49 GMT</pubDate>
-            <description><![CDATA[genre: TABLEWARE
+            <description><![CDATA[genre: VESSEL
 genre2: Vintage
 period: 1970s
 country: Italy]]></description>
@@ -602,7 +602,7 @@ country: Italy]]></description>
             <link>https://stoop.jp/collection/83484</link>
             <guid isPermaLink="false">https://stoop.jp/collection/83484</guid>
             <pubDate>Mon, 30 Nov 2026 07:31:37 GMT</pubDate>
-            <description><![CDATA[genre: DECOR, MIRROR
+            <description><![CDATA[genre: HOME DECOR, MIRROR
 genre2: American Modern Design, Vintage
 period: 1970s
 country: United States]]></description>
@@ -793,7 +793,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/79564</link>
             <guid isPermaLink="false">https://stoop.jp/collection/79564</guid>
             <pubDate>Wed, 04 Nov 2026 14:54:13 GMT</pubDate>
-            <description><![CDATA[genre: ART, CONTEMPORARY ART
+            <description><![CDATA[genre: ART, PAINTING
 artists: Akari Uragami
 focus_on: Unformed Meaning
 genre2: Contemporary
@@ -1051,7 +1051,7 @@ country: Spain]]></description>
             <link>https://stoop.jp/collection/72328</link>
             <guid isPermaLink="false">https://stoop.jp/collection/72328</guid>
             <pubDate>Thu, 15 Oct 2026 08:57:24 GMT</pubDate>
-            <description><![CDATA[genre: TABLEWARE
+            <description><![CDATA[genre: VESSEL
 creator: Sori Yanagi
 focus_on: Japanese Design Meets Spanish Design
 genre2: Japanese Modern Design, Mid-Century Modern, Vintage
