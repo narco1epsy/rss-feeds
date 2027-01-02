@@ -4,7 +4,7 @@
         <title>stoop</title>
         <link>https://stoop.jp/collection</link>
         <description>stoop の新着商品フィード</description>
-        <lastBuildDate>Fri, 01 Jan 2027 08:25:05 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 06:25:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -60,7 +60,7 @@ country: France]]></description>
             <link>https://stoop.jp/collection/82076</link>
             <guid isPermaLink="false">https://stoop.jp/collection/82076</guid>
             <pubDate>Mon, 30 Nov 2026 14:21:10 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR, OBJECT
+            <description><![CDATA[genre: ART, MODREN ART, OBJECT
 genre2: Vintage
 period: 1970s
 country: United States]]></description>
@@ -95,7 +95,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/76360</link>
             <guid isPermaLink="false">https://stoop.jp/collection/76360</guid>
             <pubDate>Mon, 30 Nov 2026 14:00:12 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR
+            <description><![CDATA[genre: ART, CONTEMPORARY ART
 artists: Akari Uragami
 focus_on: Unformed Meaning
 genre2: Contemporary
@@ -236,7 +236,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/79589</link>
             <guid isPermaLink="false">https://stoop.jp/collection/79589</guid>
             <pubDate>Mon, 30 Nov 2026 12:53:28 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR
+            <description><![CDATA[genre: ART, CONTEMPORARY ART
 artists: Akari Uragami
 focus_on: Unformed Meaning
 genre2: Contemporary
@@ -427,7 +427,7 @@ country: Italy]]></description>
             <link>https://stoop.jp/collection/82155</link>
             <guid isPermaLink="false">https://stoop.jp/collection/82155</guid>
             <pubDate>Mon, 30 Nov 2026 10:22:20 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR, OBJECT
+            <description><![CDATA[genre: ART, MODREN ART, OBJECT
 genre2: American Modern Design, Mid-Century Modern, Vintage
 period: 1960s
 country: United States]]></description>
@@ -793,7 +793,7 @@ country: United States]]></description>
             <link>https://stoop.jp/collection/79564</link>
             <guid isPermaLink="false">https://stoop.jp/collection/79564</guid>
             <pubDate>Wed, 04 Nov 2026 14:54:13 GMT</pubDate>
-            <description><![CDATA[genre: ART, DECOR
+            <description><![CDATA[genre: ART, CONTEMPORARY ART
 artists: Akari Uragami
 focus_on: Unformed Meaning
 genre2: Contemporary
